@@ -14,3 +14,12 @@ Mount this in a pod called `log` at the location `/var/www/nginx`. This pod shou
 
 [help](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)
 
+# Q2
+Create a pod called `time-check` in the `time` namespace. This pod should run a container called `time-check` that use the `busybox` image.
+/1/ Create a config map called `time-config`  with the data `TIME_FREQ=10` in the same namespace.
+/2/ The `time-check` container should run the command: `while true; do date; sleep $TIME_FREQ; done` and write the result to the location `/opt/time/time-check.log` .
+/3/ Tha path `/opt/time` on the pod should mount a volume that lasts the lifetime of this pod.
+
+# A2
+
+
