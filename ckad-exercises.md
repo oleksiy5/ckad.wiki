@@ -24,5 +24,7 @@ Create a pod called `time-check` in the `time` namespace. This pod should run a 
 /3/ Tha path `/opt/time` on the pod should mount a volume that lasts the lifetime of this pod.
 
 ### A2
-
+`k create ns time`
+`k create cm time-config --from-literal=TIME_FREQ=10 --namespace=time`
+`k run time-check --image=busybox --namespace=time --dry-run=client -oyaml`
 
