@@ -30,4 +30,5 @@ Create a pod called `time-check` in the `time` namespace. This pod should run a 
 
 `k run time-check --image=busybox --namespace=time --dry-run=client -oyaml > pod.yaml`
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10307190/pod.txt)
 
