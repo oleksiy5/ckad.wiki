@@ -9,3 +9,5 @@ Mount this in a pod called `log` at the location `/var/www/nginx`. This pod shou
 [pv.txt](https://github.com/oleksiy5/ckad/files/10305757/pv.txt) << [help](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)
 
 [pvc.txt](https://github.com/oleksiy5/ckad/files/10305785/pvc.txt)
+
+`k run log --image=nginx:alpine --restart=Never --dry-run=client -oyaml > pod.txt`
