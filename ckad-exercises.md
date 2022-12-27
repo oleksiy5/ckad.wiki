@@ -11,4 +11,5 @@ Mount this in a pod called `log` at the location `/var/www/nginx`. This pod shou
 [pvc.txt](https://github.com/oleksiy5/ckad/files/10305785/pvc.txt)
 
 `k run log --image=nginx:alpine --restart=Never --dry-run=client -oyaml > pod.txt`
+
 [pod.txt](https://github.com/oleksiy5/ckad/files/10305868/pod.txt)
