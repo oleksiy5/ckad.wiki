@@ -94,4 +94,6 @@ Finally, once all pods are updated, undo the update and go back to the previous 
 
 [dep.txt](https://github.com/oleksiy5/ckad/files/10307771/dep.txt)
 
+`k set image deploy/ng-dep nginx=nginx:1.17 --record`
+
 help [deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
