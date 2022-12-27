@@ -1,6 +1,9 @@
 # pv, pvc
-Create PV called log-vol. It should make use of a storage class name manual. It should use RWX at the access mode and have a size of 1Gi. The volume should use the hostPath /opt/volume/nginx
+### Q1
+Create PV called `log-vol`. It should make use of a `storage class` name `manual`. It should use `RWX `at the access mode and have a size of `1Gi`. The volume should use the hostPath `/opt/volume/nginx`.
 
-Next, create a PVC called log-cla requesting minimum of 200Mi of storage. This PVC should bind to log-vol .
+Next, create a PVC called `log-cla` requesting minimum of `200Mi` of storage. This PVC should bind to `log-vol` .
 
-Mount this in a pod called log at the location /var/www/nginx. This pod should use the image nginx:alpine . 
+Mount this in a pod called log at the location `/var/www/nginx`. This pod should use the image `nginx:alpine` . 
+### A1
+...
