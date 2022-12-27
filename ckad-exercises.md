@@ -6,4 +6,4 @@ Next, create a PVC called `log-cla` requesting minimum of `200Mi` of storage. Th
 
 Mount this in a pod called log at the location `/var/www/nginx`. This pod should use the image `nginx:alpine` . 
 ### A1
-[pv.txt](https://github.com/oleksiy5/ckad/files/10305757/pv.txt)
+[pv.txt](https://github.com/oleksiy5/ckad/files/10305757/pv.txt) << [help](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)
