@@ -125,4 +125,4 @@ Create a `redis` deployment with the following parameters:
 
 ## A4
 
-...
+'k create deployment redis --image=redis:alpine --expose --port=6379 --replicas=1 --requests=cpu=2m --dry-run=client -oyaml > dep'
