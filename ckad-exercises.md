@@ -6,9 +6,7 @@ Next, create a PVC called `log-cla` requesting minimum of `200Mi` of storage. Th
 
 Mount this in a pod called `log` at the location `/var/www/nginx`. This pod should use the image `nginx:alpine` . 
 ### A1
-[pv.txt](https://github.com/oleksiy5/ckad/files/10305757/pv.txt)
-
-[pvc.txt](https://github.com/oleksiy5/ckad/files/10305785/pvc.txt)
+[pv.txt](https://github.com/oleksiy5/ckad/files/10305757/pv.txt) ; [pvc.txt](https://github.com/oleksiy5/ckad/files/10305785/pvc.txt)
 
 `k run log --image=nginx:alpine --restart=Never --dry-run=client -oyaml > pod.txt`
 
