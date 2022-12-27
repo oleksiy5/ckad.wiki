@@ -42,6 +42,6 @@ Finally, once all pods are updated, undo the update and go back to the previous 
 
 
 ## A3
-
+`kubectl create deployment ng-dep --image=nginx:1.16 --replicas=4 --dry-run=client -oyaml > dep.txt`
 
 help [deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
