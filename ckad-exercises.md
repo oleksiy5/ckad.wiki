@@ -33,3 +33,4 @@ Create a pod called `time-check` in the `time` namespace. This pod should run a 
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10307237/pod.txt)
 
+help: [volumes](https://kubernetes.io/docs/concepts/storage/volumes/)
