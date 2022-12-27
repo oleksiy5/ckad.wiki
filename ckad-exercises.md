@@ -6,19 +6,4 @@ Next, create a PVC called `log-cla` requesting minimum of `200Mi` of storage. Th
 
 Mount this in a pod called log at the location `/var/www/nginx`. This pod should use the image `nginx:alpine` . 
 ### A1
-
-> apiVersion: v1
-> kind: PersistentVolume
-> metadata:
->   name: log-vol
-> spec:
->   capacity:
->     storage: 1Gi
->   volumeMode: Filesystem
->   accessModes:
->    
-[New Text Document (2).txt](https://github.com/oleksiy5/ckad/files/10305706/New.Text.Document.2.txt)
- - ReadWriteMany
->   storageClassName: manual
-
-...
+[pv.txt](https://github.com/oleksiy5/ckad/files/10305713/pv.txt)
