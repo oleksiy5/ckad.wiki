@@ -28,6 +28,6 @@ Create a pod called `time-check` in the `time` namespace. This pod should run a 
 
 `k create cm time-config --from-literal=TIME_FREQ=10 --namespace=time`
 
-`k run time-check --image=busybox --namespace=time --dry-run=client -oyaml -- sh -c "while true; do date; sleep $TIME_FREQ; done" > /opt/time/time-check.log`
+`k run time-check --image=busybox --namespace=time --dry-run=client -oyaml > pod`
 
 
