@@ -42,3 +42,6 @@ Finally, once all pods are updated, undo the update and go back to the previous 
 
 
 ## A3
+
+
+help [deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
