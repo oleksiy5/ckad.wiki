@@ -2,44 +2,43 @@
 [kubectl reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
 # ENV
-CKAD ENV
 
-vim >> esc :set number
+`vim >> esc :set number`
 
-alias k=kubectl
+`alias k=kubectl`
 
-source <(kubectl completion bash | sed 's/kubectl/k/g' ) 
+`source <(kubectl completion bash | sed 's/kubectl/k/g' ) `
 
-kubectl run --rm -i -t --image=alpine test-$RANDOM -- sh
-/ # wget -qO- http://web
+`kubectl run --rm -i -t --image=alpine test-$RANDOM -- sh`
+`/ # wget -qO- http://web`
 
-export ns=default
+`export ns=default`
 
-alias k='kubectl -n $ns' // Remember this must be single quote
+`alias k='kubectl -n $ns' // Remember this must be single quote`
 
-alias kp='k get pods'
+`alias kp='k get pods'`
 
-export do="--dry-run=client -o yaml"
+`export do="--dry-run=client -o yaml"`
 
-// For debug pod's network
+`// For debug pod's network`
 
-alias kcmd='k run tmp --restart=Never --rm -i --image=nginx:alpine -- curl -m 5'
+`alias kcmd='k run tmp --restart=Never --rm -i --image=nginx:alpine -- curl -m 5'`
 
-export now="--force --grace-period 0"
+`export now="--force --grace-period 0"`
 
-alias cr=”k create -f”
+`alias cr=”k create -f”`
 
 `alias ex=”k exec -it”`
 
 `alias del=”k delete -f”`
 
-alias c=”clear”
+`alias c=”clear”`
 
-alias get=”k get”
+`alias get=”k get”`
 
-alias d=”k describe”
+`alias d=”k describe”`
 
-alias e=”k explain”
+`alias e=”k explain”`
 
 What always works: copy+paste using right mouse context menu
 
