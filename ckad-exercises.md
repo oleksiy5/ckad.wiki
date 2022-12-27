@@ -34,3 +34,11 @@ Create a pod called `time-check` in the `time` namespace. This pod should run a 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10307237/pod.txt)
 
 help: [volumes](https://kubernetes.io/docs/concepts/storage/volumes/) ; [configmap](https://kubernetes.io/docs/concepts/configuration/configmap/) ; 
+
+# Q3
+Create a new deployment called `ng-dep`, with one single container called  `nginx`, image 'nginx:1.16' and '4' repliacas. The deployment should be use `RollingUpdate` strategy with `maxSurge=1`, and `maxUnavailable=2`.
+Next upgrade the deployment to `1.17`using rolling update.
+Finally, once all pods are updated, undo the update and go back to the previous version. 
+
+
+## A3
