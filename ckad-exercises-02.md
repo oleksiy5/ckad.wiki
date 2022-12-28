@@ -14,4 +14,4 @@ Deploy a pod name `nginx01` using the `nginx:alpine` image.
 Create a namespace named `apx01` .
 
 ## a2
-`k create ns apx01'
+`k create ns apx01`
