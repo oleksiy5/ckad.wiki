@@ -106,4 +106,9 @@ _help_
 
 [security-context](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/)
 
-https://www.youtube.com/watch?v=TPXwVmvzlV4 (16:34)
+# q9
+Create pod `ecom`, image 'nginx' in `com` namespace. Export logs for this pod to `/opt/output/ecom.logs`.
+
+## a9
+
+https://www.youtube.com/watch?v=TPXwVmvzlV4 (18:55)
