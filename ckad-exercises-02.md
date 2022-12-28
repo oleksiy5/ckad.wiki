@@ -64,10 +64,9 @@ Create a new ConfigMap named `cm01`. Use the folowing spec:
 /2/ DB_HOST=my.dom.com
 /3/ DB_PORT=3000
 
-
-
 ## a7
 
+`k create cm cm01 --from-literal=DB_NAME=mysql --from-literal=DB_HOST=my.dom.com --from-literal=DB_PORT=3000` 
 
 
 
