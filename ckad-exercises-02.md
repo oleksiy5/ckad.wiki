@@ -53,7 +53,7 @@ Create a pod names `webapp`, image `nginx`, add environmental variable `COLOR=gr
 
 `k create -f pod.txt`
 
-'k exec -it webapp -- sh`
+`k exec -it webapp -- sh`
 
 `env | grep COLOR`
 
