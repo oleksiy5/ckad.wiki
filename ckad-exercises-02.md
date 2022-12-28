@@ -80,6 +80,9 @@ Create a new Secret named `dbsec` with the folowing data:
 
 ## a8
 
+`k create secret generic dbsec --from-literal=HOST=ora1 --from-literal=USER=admin --from-literal=PASS=1234`
+
+
 _help_
 [secret](https://kubernetes.io/docs/concepts/configuration/secret/)
 
