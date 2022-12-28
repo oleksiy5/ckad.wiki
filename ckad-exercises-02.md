@@ -80,5 +80,8 @@ Create a new Secret named `dbsec` with the folowing data:
 
 ## a8
 
+_help_
+[secret](https://kubernetes.io/docs/concepts/configuration/secret/)
+
 
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (14:51)
