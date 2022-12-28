@@ -87,4 +87,13 @@ _help_
 [secret](https://kubernetes.io/docs/concepts/configuration/secret/)
 
 
+# q9
+Update pod `appsec` to run as `Root` user and with the `SYS_TIME` capability.
+
+/1/ Use image `ubuntu`.
+/2/ SecuritContext: Capability `SYS_TIME`. 
+
+## a9
+
+
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (16:34)
