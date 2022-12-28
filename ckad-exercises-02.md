@@ -28,5 +28,6 @@ Deploy a `msg` pod using the `redis:alpine` image with the labels set to `tire=m
 ## a4
 `k run msg --image=redis:alpine --labels=tire=msg`
  
+`k describe po/msg | grep -C 5 -i labels`
 
 
