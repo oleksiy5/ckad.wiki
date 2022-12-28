@@ -40,3 +40,14 @@ Create a service `msg-svc` to expose the `redis` deployment in the `db` namespac
 `k create deploy redis --image=redis --namespace=db`
 
 `k -n db expose deploy/redis --port=6379 --name=msg-svc`
+
+# q6
+
+Create a pod names `webapp`, image `nginx`, add environmental variable `COLOR=green` .
+
+## a6
+
+`k run webapp --image=nginx --dry-run=client -oyaml > pod.txt`
+
+
+
