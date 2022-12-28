@@ -87,4 +87,4 @@ _help_
 [secret](https://kubernetes.io/docs/concepts/configuration/secret/)
 
 
-https://www.youtube.com/watch?v=TPXwVmvzlV4 (14:51)
+https://www.youtube.com/watch?v=TPXwVmvzlV4 (16:34)
