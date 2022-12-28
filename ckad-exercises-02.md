@@ -90,7 +90,7 @@ _help_
 
 
 # q9
-Update pod `appsec` to run as `Root` user and with the `SYS_TIME` capability.
+Run pod `appsec` with the `SYS_TIME` capability.
 
 /1/ Use image `ubuntu`.
 /2/ SecuritContext: Capability `SYS_TIME`. 
@@ -98,6 +98,9 @@ Update pod `appsec` to run as `Root` user and with the `SYS_TIME` capability.
 ## a9
 
 `k run appsec --image=ubuntu --dry-run=client -oyaml > pod.txt`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10314046/pod.txt)
+
 
 _help_
 
