@@ -97,5 +97,8 @@ Update pod `appsec` to run as `Root` user and with the `SYS_TIME` capability.
 
 ## a9
 
+_help_
+
+[security-context](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/)
 
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (16:34)
