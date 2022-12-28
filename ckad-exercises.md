@@ -133,3 +133,13 @@ Create a `redis` deployment with the following parameters:
 
 [dep.txt](https://github.com/oleksiy5/ckad/files/10311903/dep.txt)
 
+_help:_
+
+[deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
+
+[configmap](https://kubernetes.io/docs/concepts/configuration/configmap/)
+
+[volumes](https://kubernetes.io/docs/concepts/storage/volumes/)
+
+[manage-resources-containers](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)
+
