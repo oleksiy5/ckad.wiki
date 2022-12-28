@@ -49,5 +49,10 @@ Create a pod names `webapp`, image `nginx`, add environmental variable `COLOR=gr
 
 `k run webapp --image=nginx --dry-run=client -oyaml > pod.txt`
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10312083/pod.txt)
+
+`k create -f pod.txt`
+
+
 
 
