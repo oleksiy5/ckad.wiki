@@ -68,5 +68,11 @@ Create a new ConfigMap named `cm01`. Use the folowing spec:
 
 `k create cm cm01 --from-literal=DB_NAME=mysql --from-literal=DB_HOST=my.dom.com --from-literal=DB_PORT=3000` 
 
-
+# q8
+Create a new Secret named `dbsec` with the folowing data:
+/1/ HOST=ora1
+/2/
+ 
+https://www.youtube.com/watch?v=TPXwVmvzlV4 (14:51)
+## a8
 
