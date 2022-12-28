@@ -57,6 +57,17 @@ Create a pod names `webapp`, image `nginx`, add environmental variable `COLOR=gr
 
 `env | grep COLOR`
 
+# q7 
+
+Create a new ConfigMap named `cm01`. Use the folowing spec:
+/1/ DB_NAME=mysql
+/2/ DB_HOST=my.dom.com
+/3/ DB_PORT=3000
+
+
+
+## a7
+
 
 
 
