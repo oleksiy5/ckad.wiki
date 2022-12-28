@@ -30,4 +30,9 @@ Deploy a `msg` pod using the `redis:alpine` image with the labels set to `tire=m
  
 `k describe po/msg | grep -C 5 -i labels`
 
+# q5
+Create a service `msg-svc` to expose the `redis` deployment in the `db` namesapce within the cluster on port `6379`.
+
+## a5
+
 
