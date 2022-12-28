@@ -118,4 +118,19 @@ Create pod `ecom`, image 'nginx' in `com` namespace. Export logs for this pod to
 
 `cat ecom.logs`
 
-https://www.youtube.com/watch?v=TPXwVmvzlV4 (18:55)
+# q10
+Create a `Persistent Volume` with the given specifivation:
+
+/1/ volume name: pv-anal
+
+/2/ storage: 100Mi
+
+/3/ access mode: ReadWriteMany
+
+/4/ host path: /pv/data-anal
+
+
+
+## a10
+
+https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
