@@ -20,4 +20,4 @@ Create a namespace named `apx01` .
 Create a new Deployment named `front` with `4` replicas using image `httpd:2.4-alpine` .
 
 ## a3
-`k create deploy front --image=httpd:2.4-alpine` --replicas=4`
+`k create deploy front --image=httpd:2.4-alpine --replicas=4`
