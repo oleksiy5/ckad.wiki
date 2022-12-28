@@ -111,8 +111,11 @@ Create pod `ecom`, image 'nginx' in `com` namespace. Export logs for this pod to
 
 ## a9
 `k create ns com`
+
 `k run ecom --image=nginx --namespace=com`
+
 `k -n com logs ecom > ecom.logs`
+
 `car ecom.logs`
 
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (18:55)
