@@ -3,7 +3,7 @@
 
 [kubectl reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
-# ENV
+# env config
 
 `vim >> esc :set number`
 
