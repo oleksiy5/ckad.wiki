@@ -121,13 +121,13 @@ Create pod `ecom`, image 'nginx' in `com` namespace. Export logs for this pod to
 # q10
 Create a `Persistent Volume` with the given specifivation:
 
-/1/ volume name: pv-anal
+/1/ volume name: `pv-anal`
 
-/2/ storage: 100Mi
+/2/ storage: `100Mi`
 
-/3/ access mode: ReadWriteMany
+/3/ access mode: `ReadWriteMany`
 
-/4/ host path: /pv/data-anal
+/4/ host path: `/pv/data-anal`
 
 
 
