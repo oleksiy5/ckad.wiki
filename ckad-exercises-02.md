@@ -26,6 +26,7 @@ Create a new Deployment named `front` with `4` replicas using image `httpd:2.4-a
 Deploy a `msg` pod using the `redis:alpine` image with the labels set to `tire=msg` .
 
 ## a4
-`k create deploy msg --image=redis:alpine --labels="tire=msg"` 
+`k create deploy msg --image=redis:alpine --dry-run=client -oyaml > dep.txt`
+ 
 
 
