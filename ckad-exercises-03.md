@@ -29,3 +29,15 @@ Create a pod called `alpha`, image: `redis` with toleration to `ubuntu` node (or
 
 
 ## a3
+
+`k taint nodes ubuntu app_type=alpha:NoSchedule`
+
+`k describe node | grep -i alpha`
+
+`k run alpha --image=redis --dry-run=client -oyaml > pod.txt`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10319129/pod.txt)
+
+_help_
+
+[taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
