@@ -15,4 +15,6 @@ Create a deployment called `webapp` with image `nginx`, label `tire:front` and `
 
 [webapp.txt](https://github.com/oleksiy5/ckad/files/10318934/webapp.txt)
 
-`k expose deploy webapp --name=frontsvc --type=NodePort --port=30083 --target-port=80`
+`k expose deploy/webapp --name=frontsvc --type=NodePort --port=80 --target-port=80 --dry-run=client -oyaml > np.txt`
+
+[np.txt](https://github.com/oleksiy5/ckad/files/10319004/np.txt)
