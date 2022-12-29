@@ -154,5 +154,7 @@ Create a `redis` deployment using the image `redis:alpine` with `3 replica` and 
 
 [svc.txt](https://github.com/oleksiy5/ckad/files/10317459/svc.txt)
 
+[np.txt](https://github.com/oleksiy5/ckad/files/10317469/np.txt)
+
 
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
