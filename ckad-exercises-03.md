@@ -1,1 +1,13 @@
-dd
+# ref
+[ckad-remote-desktop](https://killercoda.com/kimwuestkamp/scenario/cks-cka-ckad-remote-desktop)
+
+[k8s docs](https://kubernetes.io/docs/home/)
+
+[kubectl reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
+
+# q1
+
+Create a deployment called `webapp` with image `nginx`, label `tire:front` and `2` replicas. Expose the deployment as a NodePort service with name `frontsvc`, port: `80` and NodePort: `30083`.
+
+## a2
+
