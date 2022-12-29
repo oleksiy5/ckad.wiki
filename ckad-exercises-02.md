@@ -156,5 +156,12 @@ Create a `redis` deployment using the image `redis:alpine` with `3 replica` and 
 
 [np.txt](https://github.com/oleksiy5/ckad/files/10317469/np.txt)
 
+_help_
+
+[network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
+
+[expose](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#expose)
+
+[create deploy](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
