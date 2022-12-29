@@ -11,3 +11,4 @@ Create a deployment called `webapp` with image `nginx`, label `tire:front` and `
 
 ## a2
 
+`k create deploy webapp' --image=nginx --replicas=2 --dry-run=client -oyaml > webapp.txt`
