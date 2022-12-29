@@ -134,7 +134,7 @@ Create a `Persistent Volume` with the given specifivation:
 ## a10
 `k create -f pv-anal.txt'
 
-[pv-anal.txt](https://github.com/oleksiy5/ckad/files/10317397/pv-anal.txt)
+[pv-anal.txt](https://github.com/oleksiy5/ckad/files/10317413/pv-anal.txt)
 
 _help_
 
