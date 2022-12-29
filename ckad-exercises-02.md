@@ -176,4 +176,7 @@ Create a pod called `saga` with two containers:
 
 `k run saga --image=busybox --env="NGINX_PORT=8080" --dry-run=client -oyaml -- /bin/sh -c "sleep 3600" > multi-pod.txt`
 
+[multi-pod.txt](https://github.com/oleksiy5/ckad/files/10317536/multi-pod.txt)
+
+
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
