@@ -178,5 +178,8 @@ Create a pod called `saga` with two containers:
 
 [multi-pod.txt](https://github.com/oleksiy5/ckad/files/10317536/multi-pod.txt)
 
+_help_
 
-https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
+[run](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#run)
+
+[environment-variable-expose](https://kubernetes.io/docs/tasks/inject-data-application/environment-variable-expose-pod-information/)
