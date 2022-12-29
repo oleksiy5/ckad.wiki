@@ -170,7 +170,7 @@ Create a pod called `saga` with two containers:
 
 /1/ Container 1: name `tails` with image `busybox` and command `sleep 3600`.
 
-/2/ Container 2: name `sonic` with image `nginx` and environment variable `NGINX_PORT` with the value '8080`. 
+/2/ Container 2: name `sonic` with image `nginx` and environment variable `NGINX_PORT` with the value `8080`. 
 
 ## a12
 
