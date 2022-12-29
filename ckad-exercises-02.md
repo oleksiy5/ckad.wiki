@@ -164,4 +164,14 @@ _help_
 
 [create deploy](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
+# q12
+
+Create a pod called `saga` with two containers:
+
+/1/ Container 1: name `tails` with image `busybox` and command `sleep 3600`.
+
+/2/ Container 2: name `sonic` with image `nginx` and environment variable `NGINX_PORT` with the value '8080`. 
+
+## a12
+
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
