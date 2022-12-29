@@ -15,4 +15,4 @@ Create a deployment called `webapp` with image `nginx`, label `tire:front` and `
 
 [webapp.txt](https://github.com/oleksiy5/ckad/files/10318934/webapp.txt)
 
-
+`k expose deploy webapp --name=frontsvc --type=NodePort --port=30083 --target-port=80`
