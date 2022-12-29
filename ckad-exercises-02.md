@@ -174,4 +174,6 @@ Create a pod called `saga` with two containers:
 
 ## a12
 
+`k run saga --image=busybox --dry-run=client -oyaml -- /bin/sh -c "sleep 3600" > multi-pod.txt`
+
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
