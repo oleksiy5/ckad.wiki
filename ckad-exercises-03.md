@@ -18,3 +18,14 @@ Create a deployment called `webapp` with image `nginx`, label `tire:front` and `
 `k expose deploy/webapp --name=frontsvc --type=NodePort --port=80 --target-port=80 --dry-run=client -oyaml > np.txt`
 
 [np.txt](https://github.com/oleksiy5/ckad/files/10319004/np.txt)
+
+# q3
+Add a taint to the node `ubuntu` (_or your node "k get node"_) of the cluster. Use the specifcation below:
+
+key: `app_type`, value: `alpha` and effect: `NoSchedule`.
+
+Create a pod called `alpha`, image: `redis` with toleration to `ubuntu` node (or your).
+
+
+
+## a3
