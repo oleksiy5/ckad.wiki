@@ -146,6 +146,8 @@ Create a `redis` deployment using the image `redis:alpine` with `3 replica` and 
 
 ## a11
 
-`k create deployment redis --image=redis:alpine --replicas=3 --labels=app=redis`
+`k create deployment redis --image=redis:alpine --replicas=3 --dry-run=client -oyaml > dep.txt`
+
+[dep.txt](https://github.com/oleksiy5/ckad/files/10317439/dep.txt)
 
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
