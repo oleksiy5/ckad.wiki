@@ -36,7 +36,7 @@ Create a pod called `alpha`, image: `redis` with toleration to `ubuntu` node (or
 
 `k run alpha --image=redis --dry-run=client -oyaml > pod.txt`
 
-[pod.txt](https://github.com/oleksiy5/ckad/files/10319129/pod.txt)
+[pod.txt](https://github.com/oleksiy5/ckad/files/10319135/pod.txt)
 
 _help_
 
