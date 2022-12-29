@@ -152,4 +152,7 @@ Create a `redis` deployment using the image `redis:alpine` with `3 replica` and 
 
 `k expose deploy redis --name=redis --port=6379 --target-port=80 --type=ClusterIP --dry-run=client -oyaml > svc.txt`
 
+[svc.txt](https://github.com/oleksiy5/ckad/files/10317459/svc.txt)
+
+
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
