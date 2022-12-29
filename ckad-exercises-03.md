@@ -41,3 +41,11 @@ Create a pod called `alpha`, image: `redis` with toleration to `ubuntu` node (or
 _help_
 
 [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
+
+# q4
+
+Apply a lable `app_type=beta` to node 'ubuntu'. Create a new deployment called `beta apps` with image:`nginx` and replicas:`3`. Set Node Affinity to the deployment to place the PODs on `ubuntu` node only.
+
+## a4
+
+https://www.youtube.com/watch?v=BiY3b7F96wc (8:52)
