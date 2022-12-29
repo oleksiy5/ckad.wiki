@@ -142,8 +142,10 @@ _help_
 
 # q11
 
-Create a `redis` deployment using the image `redis:alpine` with `1 replica` and label `app=redis`. Expose it via a `ClusterIP` service called `redis` on port `6379`. Create a new `Ingress Type` NetworkPolicy called `redis-access` with allows only the pods with label `access-redis` to access the deployment. 
+Create a `redis` deployment using the image `redis:alpine` with `3 replica` and label `app=redis`. Expose it via a `ClusterIP` service called `redis` on port `6379`. Create a new `Ingress Type` NetworkPolicy called `redis-access` with allows only the pods with label `access-redis` to access the deployment. 
 
 ## a11
+
+`k create deployment redis --image=redis:alpine --replicas=3 --labels=app=redis`
 
 https://www.youtube.com/watch?v=TPXwVmvzlV4 (20:15)
