@@ -47,6 +47,7 @@ _help_
 Apply a lable `app_type=beta` to node `ubuntu` (_or your node "k get node"_). Create a new deployment called `beta-apps` with image:`nginx` and replicas:`3`. Set Node Affinity to the deployment to place the PODs on `ubuntu` node only.
 
 ## a4
+
 `k label nodes ubuntu app_type=beta`
 
 `k describe node ubuntu | grep -i app_type`
