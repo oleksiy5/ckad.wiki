@@ -96,7 +96,7 @@ Create pod called `pod-probe`, image `nginx` with a `readinessProbe` using give 
 
 _help_
 
-
+[configure-liveness-readiness-startup-probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
