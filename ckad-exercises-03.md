@@ -72,7 +72,9 @@ _help_
 
 # q5
 
-Create a new Ingress Resource for the service: `mysvc` to be made 
+Create pod named `ng` image `nginx` and expose it on the service named `ngsvc`.
+
+Create a new Ingress Resource for the service: `ngsvc` to be made  
 
 ## a5
 
