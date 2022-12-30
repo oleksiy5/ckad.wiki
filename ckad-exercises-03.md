@@ -82,15 +82,21 @@ https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
 # q6
 
-Create pod called `pod-probe`, image 'nginx' with a `readinessProbe` using give spec:
+Create pod called `pod-probe`, image `nginx` with a `readinessProbe` using give spec:
 
 /1/ httpGet path: `/ready`
 
 /2/ httepGet port: `8080` 
 
+/3/ initial delay: `10 s`
+
 
 
 ## a6
+
+_help_
+
+
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
