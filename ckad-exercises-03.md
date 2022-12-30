@@ -44,8 +44,17 @@ _help_
 
 # q4
 
-Apply a lable `app_type=beta` to node `ubuntu` (_or your node "k get node"_). Create a new deployment called `bet-apps` with image:`nginx` and replicas:`3`. Set Node Affinity to the deployment to place the PODs on `ubuntu` node only.
+Apply a lable `app_type=beta` to node `ubuntu` (_or your node "k get node"_). Create a new deployment called `beta-apps` with image:`nginx` and replicas:`3`. Set Node Affinity to the deployment to place the PODs on `ubuntu` node only.
 
 ## a4
+`k label nodes ubuntu app_type=beta`
+
+`k describe node ubuntu | grep -i app_type`
+
+_help_
+
+[create deploy](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
+
+[label](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#label)
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (8:52)
