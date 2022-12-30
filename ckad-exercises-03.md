@@ -77,5 +77,20 @@ Create pod named `ng` image `nginx` and expose it on the service named `ngsvc`.
 Create a new Ingress Resource for the service: `ngsvc` to be made  
 
 ## a5
+do do
+https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
+
+# q6
+
+Create pod called `pod-probe`, image 'nginx' with a `readinessProbe` using give spec:
+
+/1/ httpGet path: `/ready`
+
+/2/ httepGet port: `8080` 
+
+
+
+## a6
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
+
