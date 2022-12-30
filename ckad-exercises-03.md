@@ -69,4 +69,11 @@ _help_
 
 [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
 
-https://www.youtube.com/watch?v=BiY3b7F96wc (8:52)
+
+# q5
+
+Create a new Ingress Resource for the service: `mysvc` to be made 
+
+## a5
+
+https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
