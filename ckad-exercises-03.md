@@ -95,6 +95,9 @@ Create pod called `pod-probe`, image `nginx` with a `livenessProbe` using give s
 
 ## a6
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10324428/pod.txt)
+
+
 _help_
 
 [configure-liveness-readiness-startup-probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
