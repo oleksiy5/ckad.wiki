@@ -58,6 +58,9 @@ NodeAffinity: `requiredDuringSchedulingIgnoredDuringExecution`
 
 `k create deploy beta-apps --image=nginx --replicas=3 --dry-run=client -oyaml > dep.txt`
 
+[dep.txt](https://github.com/oleksiy5/ckad/files/10323014/dep.txt)
+
+
 _help_
 
 [create deploy](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
