@@ -82,14 +82,15 @@ https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
 # q6
 
-Create pod called `pod-probe`, image `nginx` with a `readinessProbe` using give spec:
+Create pod called `pod-probe`, image `nginx` with a `livenessProbe` using give spec:
 
 /1/ httpGet path: `/ready`
 
-/2/ httepGet port: `8080` 
+/2/ httepGet port: `80` 
 
-/3/ initial delay: `10 s`
+/3/ initial delay: `20 s`
 
+/4/ LogOn to this pod, add file `ready` with text 'hi' to '/usr/share/nginx/html' to ensure correct health check
 
 
 ## a6
