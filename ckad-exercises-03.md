@@ -92,7 +92,15 @@ Create pod called `pod-probe`, image `nginx` with a `livenessProbe` using give s
 
 /4/ LogOn to this pod, add file `ready` with text 'hi' to '/usr/share/nginx/html' to ensure correct health check
 
-
+to do 
+ livenessProbe:
+      httpGet:
+        path: /healthz
+        port: 8080
+        httpHeaders:
+        - name: Custom-Header
+          value: Awesome
+and add by script /usr/share/nginx/html file ready with 'hi' txt and check it in httpHeaders 
 ## a6
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10324428/pod.txt)
