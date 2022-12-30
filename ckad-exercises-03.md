@@ -52,6 +52,8 @@ Apply a lable `app_type=beta` to node `ubuntu` (_or your node "k get node"_). Cr
 
 `k describe node ubuntu | grep -i app_type`
 
+`k create deploy beta-apps --image=nginx --replicas=3 --dry-run=client -oyaml > dep.txt
+
 _help_
 
 [create deploy](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
