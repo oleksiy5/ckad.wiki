@@ -44,7 +44,7 @@ _help_
 
 # q4
 
-Apply a lable `app_type=beta` to node 'ubuntu' (_or your node "k get node"_). Create a new deployment called `bet-apps` with image:`nginx` and replicas:`3`. Set Node Affinity to the deployment to place the PODs on `ubuntu` node only.
+Apply a lable `app_type=beta` to node `ubuntu` (_or your node "k get node"_). Create a new deployment called `bet-apps` with image:`nginx` and replicas:`3`. Set Node Affinity to the deployment to place the PODs on `ubuntu` node only.
 
 ## a4
 
