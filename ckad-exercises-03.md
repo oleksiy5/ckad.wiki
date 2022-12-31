@@ -98,5 +98,12 @@ _help_
 
 [configure-liveness-readiness-startup-probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
 
+
+# q7
+
+Create a new pod called `ng01` in the `web` namespace with the image `nginx`. Add a livenessProbe to the container to restart it if the command `ls /var/www/html/probe` fails. This check should start after a delay of `10` s and run every `60` s. 
+
+## a7
+
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
