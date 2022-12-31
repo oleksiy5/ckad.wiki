@@ -150,6 +150,8 @@ This simple job runs the popular cowsay game that was modified by docker ...
 
 `kubectl create job whalesay --image=docker/whalesay --dry-run=client -oyaml > job.txt`
 
+[job.txt](https://github.com/oleksiy5/ckad/files/10326827/job.txt)
+
 _help_
 
 [job](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
