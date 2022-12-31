@@ -182,5 +182,13 @@ _help_
 
 [pod](https://kubernetes.io/docs/concepts/workloads/pods/) 
 
+# q10
+
+Create a PersistentVolume called `cvol` with size: `50MiB` reclaim policy: `retain`, Access Modes: `RWX` and hostPath: `/opt/data` .
+
+
+ 
+## a10
+
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
