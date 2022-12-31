@@ -158,5 +158,25 @@ _help_
 
 [cmd job](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-job-em-)
 
+# q10
+
+Create a pod called `mpod` with two containers. 
+
+Container 1: name: `jupiter`, image: `nginx`
+
+Container 2: name: `europa`, image: `busybox`, command: `sleep 1h`
+
+Environmental Variables: 
+- Container 1: `type: planet`
+- Container 2: `type: moon`
+
+## a9
+
+
+_help_
+
+
+
+
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
