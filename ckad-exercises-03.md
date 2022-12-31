@@ -148,7 +148,7 @@ This simple job runs the popular cowsay game that was modified by docker ...
 
 ## a9
 
-`kubectl create job whalesay --image=docker/whalesay --dry-run=client -oyaml > pod.txt`
+`kubectl create job whalesay --image=docker/whalesay --dry-run=client -oyaml > job.txt`
 
 _help_
 
