@@ -103,7 +103,7 @@ to do
 and add by script /usr/share/nginx/html file ready with 'hi' txt and check it in httpHeaders 
 ## a6
 
-[pod.txt](https://github.com/oleksiy5/ckad/files/10324428/pod.txt)
+[pod.txt](https://github.com/oleksiy5/ckad/files/10326770/pod.txt)
 
 
 _help_
