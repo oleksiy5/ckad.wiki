@@ -148,10 +148,13 @@ This simple job runs the popular cowsay game that was modified by docker ...
 
 ## a9
 
+`kubectl create job my-job --image=docker/whalesay --restart=Never  --dry-run=client -oyaml`
 
 _help_
 
-[]()
+[job](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
+
+[cmd job](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-job-em-)
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
