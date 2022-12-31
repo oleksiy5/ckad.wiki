@@ -179,7 +179,7 @@ _help_
 
 [init-containers](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/)
 
-[pod] (https://kubernetes.io/docs/concepts/workloads/pods/) 
+[pod](https://kubernetes.io/docs/concepts/workloads/pods/) 
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
