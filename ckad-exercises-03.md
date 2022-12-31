@@ -124,7 +124,7 @@ Modify pod `ng01` from previous task, to attach file called 'probe' to dir `var`
 
 `k delete -f pod.txt --grace-period=0 --force`
 
-<file>
+[pod.txt](https://github.com/oleksiy5/ckad/files/10326796/pod.txt)
 
 `k create -f pod.txt`
 
