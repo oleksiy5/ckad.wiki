@@ -135,5 +135,23 @@ _help_
 [configure-liveness-readiness-startup-probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
 
 
+# q9
+Create a job called `whalesay` with image `docker/whalesay` and command `Talk to me IaC babe!`.
+
+/1/ Completions: `10`
+
+/2/ backoffLimit: `6`
+
+/3/ restartPolicy: `Never`
+
+This simple job runs the popular cowsay game that was modified by docker ... 
+
+## a9
+
+
+_help_
+
+[]()
+
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
