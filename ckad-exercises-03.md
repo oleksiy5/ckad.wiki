@@ -186,9 +186,10 @@ _help_
 
 Create a PersistentVolume called `cvol` with size: `50MiB` reclaim policy: `retain`, Access Modes: `RWX` and hostPath: `/opt/data` .
 
-
- 
 ## a10
+
+[pv.txt](https://github.com/oleksiy5/ckad/files/10326856/pv.txt)
+
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
