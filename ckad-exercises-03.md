@@ -195,6 +195,3 @@ _help_
 [pv](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)
 
 [volumes/#hostpath](https://kubernetes.io/docs/concepts/storage/volumes/#hostpath)
-
-https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
-
