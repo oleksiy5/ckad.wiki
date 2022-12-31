@@ -112,7 +112,27 @@ Create a new pod called `ng01` in the `web` namespace with the image `nginx`. Ad
 [pod.txt](https://github.com/oleksiy5/ckad/files/10326785/pod.txt)
 
 _help_
-(configure-liveness-readiness-startup-probes)[https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/]
+
+[configure-liveness-readiness-startup-probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
+
+# q8
+Modify pod `ng01` from previous task, to attach file called 'probe' to dir `var`. Change path for livens to check `/var/probe`.
+
+## a8
+
+`k -n web get pod/ng01 -oyaml > pod.txt`
+
+`k delete -f pod.txt --grace-period=0 --force`
+
+<file>
+
+`k create -f pod.txt`
+
+`k -n web get events`
+
+_help_
+
+[configure-liveness-readiness-startup-probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
 
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
