@@ -172,11 +172,14 @@ Environmental Variables:
 
 ## a9
 
+[mpod.txt](https://github.com/oleksiy5/ckad/files/10326838/mpod.txt)
 
 _help_
 
 
+[init-containers](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/)
 
+[pod] (https://kubernetes.io/docs/concepts/workloads/pods/) 
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
