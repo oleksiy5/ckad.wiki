@@ -109,5 +109,8 @@ Create a new pod called `ng01` in the `web` namespace with the image `nginx`. Ad
 
 `k run ng01 --image=nginx --namespace=web --dry-run=client -oyaml > pod.txt`
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10326785/pod.txt)
+
+
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
