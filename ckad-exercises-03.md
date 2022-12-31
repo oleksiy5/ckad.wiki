@@ -190,6 +190,11 @@ Create a PersistentVolume called `cvol` with size: `50MiB` reclaim policy: `reta
 
 [pv.txt](https://github.com/oleksiy5/ckad/files/10326856/pv.txt)
 
+_help_
+
+[pv](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)
+
+[volumes/#hostpath](https://kubernetes.io/docs/concepts/storage/volumes/#hostpath)
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
