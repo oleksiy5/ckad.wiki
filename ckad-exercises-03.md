@@ -84,27 +84,15 @@ https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
 Create pod called `pod-probe`, image `nginx` with a `livenessProbe` using give spec:
 
-/1/ httpGet path: `/ready`
+/1/ httpGet path: `/index.html`
 
 /2/ httepGet port: `80` 
 
-/3/ initial delay: `20 s`
+/3/ initial delay: `5` s, perdio `3` s
 
-/4/ LogOn to this pod, add file `ready` with text 'hi' to '/usr/share/nginx/html' to ensure correct health check
-
-to do 
- livenessProbe:
-      httpGet:
-        path: /healthz
-        port: 8080
-        httpHeaders:
-        - name: Custom-Header
-          value: Awesome
-and add by script /usr/share/nginx/html file ready with 'hi' txt and check it in httpHeaders 
 ## a6
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10326775/pod.txt)
-
 
 _help_
 
