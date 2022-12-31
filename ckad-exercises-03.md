@@ -111,6 +111,9 @@ Create a new pod called `ng01` in the `web` namespace with the image `nginx`. Ad
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10326785/pod.txt)
 
+_help_
+(configure-liveness-readiness-startup-probes)[https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/]
+
 
 https://www.youtube.com/watch?v=BiY3b7F96wc (16:33)
 
