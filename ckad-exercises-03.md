@@ -136,7 +136,7 @@ _help_
 
 
 # q9
-Create a job called `whalesay` with image `docker/whalesay` and command `Talk to me IaC babe!`.
+Create a job called `whalesay` with image `docker/whalesay` and command `cowsay Talk to me IaC babe!`.
 
 /1/ Completions: `10`
 
@@ -148,7 +148,7 @@ This simple job runs the popular cowsay game that was modified by docker ...
 
 ## a9
 
-`kubectl create job whalesay --image=docker/whalesay --dry-run=client -oyaml > job.txt`
+`kubectl create job whalesay --image=docker/whalesay --dry-run=client -oyaml -- cowsay Talk to me IaC babe! > job.txt`
 
 [job.txt](https://github.com/oleksiy5/ckad/files/10326827/job.txt)
 
