@@ -28,4 +28,23 @@ _help_
 
 [probe](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
 
+# q2
+
+Create namespace `space`. 
+
+Create ServiceAccount names `sa-deploy`.
+
+Create new deployment named `sun` with `4` replicas of image `nginx:1.17.3-alpine` in namespace `space`. The deployment and its pods should use the ServiceAccount `sa-deploy`.
+
+Expose the deployment internally using a `ClusterIP` Service named `sun-svc` on port `9999`. The nginx containers should run as default on port `80`. 
+
+Create command to to check if all pods are running on occasion. Write that command into file `cmd-sun.sh`. The command should use `kubectl`.
+
+## a2
+
+_help_
+
+[]()
+[]()
+
 https://killer.sh/course/preview/052229bd-1062-44a4-8aae-f50d0770165a 
