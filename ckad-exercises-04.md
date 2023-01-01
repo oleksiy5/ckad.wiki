@@ -46,6 +46,11 @@ Create command to to check if all pods are running on occasion. Write that comma
 
 `k create sa sa-deploy --namespace=space`
 
+`k create deploy sun --image=nginx:1.17.3-alpine --namespace=space --replicas=4  --dry-run=client -oyaml > dep.txt`
+
+[dep.txt](https://github.com/oleksiy5/ckad/files/10328262/dep.txt)
+
+
 _help_
 
 []()
