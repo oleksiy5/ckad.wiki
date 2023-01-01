@@ -88,21 +88,22 @@ This environment in namespace `earth`. Deployment doesn't work, find problem and
 
 `k -n eartch edit deploy earth-web`
 
-find:
-        readinessProbe:                    
-          failureThreshold: 3              
-          initialDelaySeconds: 10          
-          periodSeconds: 20                
-          successThreshold: 1              
-          tcpSocket:                       
-            port: 82
+_find:_
+>         readinessProbe:                    
+>           failureThreshold: 3              
+>           initialDelaySeconds: 10          
+>           periodSeconds: 20                
+>           successThreshold: 1              
+>           tcpSocket:                       
+>             port: 82
 
-and set up correct port, in this case 80:
-...
- tcpSocket:                       
-   port: 80
+and setup correct port, in that case `80`:
 
-save and check it is work 
+>  tcpSocket:                       
+>    port: 80
+
+_save and check_
+ 
 `k -n eartch get deploy`
 
  
