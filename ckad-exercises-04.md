@@ -86,6 +86,23 @@ This environment in namespace `earth`. Deployment doesn't work, find problem and
 
 ## a3
 
+`k -n eartch edit deploy earth-web`
 
+find:
+        readinessProbe:                    
+          failureThreshold: 3              
+          initialDelaySeconds: 10          
+          periodSeconds: 20                
+          successThreshold: 1              
+          tcpSocket:                       
+            port: 82
 
-https://killer.sh/course/preview/052229bd-1062-44a4-8aae-f50d0770165a 
+and set up correct port, in this case 80:
+...
+ tcpSocket:                       
+   port: 80
+
+save and check it is work 
+`k -n eartch get deploy`
+
+ 
