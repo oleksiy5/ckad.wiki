@@ -38,7 +38,7 @@ Create new deployment named `sun` with `4` replicas of image `nginx:1.17.3-alpin
 
 Expose the deployment internally using a `ClusterIP` Service named `sun-svc` on port `9999`. The nginx containers should run as default on port `80`. 
 
-Create command to to check if all pods are running on occasion. Write that command into file `cmd-sun.sh`. The command should use `kubectl`.
+Create command to to check if all pods are running on occasion. Write that command into file `test-sun.sh`. The command should use `kubectl`.
 
 ## a2
 
@@ -61,6 +61,14 @@ _test_
 _or_
 
 `k run tmp --restart=Never --rm -it --image=nginx:alpine -- curl -m 5 sun-svc.space:9999`
+
+_and_
+
+`k -n space get deployment sun`
+
+[test-sun.txt](https://github.com/oleksiy5/ckad/files/10328313/test-sun.txt)
+
+`sh test-sun.txt`
 
 _help_
 
