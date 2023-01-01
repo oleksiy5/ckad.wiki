@@ -50,6 +50,10 @@ Create command to to check if all pods are running on occasion. Write that comma
 
 [dep.txt](https://github.com/oleksiy5/ckad/files/10328266/dep.txt)
 
+`k expose deploy sun --name=sun-svc --namespace=space --port=9999 --target-port=80 --type=ClusterIP --dry-run=client -oyaml > svc.txt`
+
+[svc.txt](https://github.com/oleksiy5/ckad/files/10328300/svc.txt)
+
 
 _help_
 
