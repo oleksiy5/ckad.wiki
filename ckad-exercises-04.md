@@ -78,21 +78,14 @@ _help_
 
 # q3
 
---create file to upload deploy and svc doned IP
-
-sh script
---
-k create ns earth
-
---deployment nginx:1.16.1-alpine name earth-web
+Upload environment `k create -f env-ioc.txt`
 
 [env-ioc.txt](https://github.com/oleksiy5/ckad/files/10328373/env-ioc.txt)
 
-
-Management of EarthAG recorded that one of their Services stopped working. Dirk, the administrator, left already for the long weekend. All the information they could give you is that it was located in Namespace earth and that it stopped working after the latest rollout. All Services of EarthAG should be reachable from inside the cluster.
-
-Find the Service, fix any issues and confirm its working again. Write the reason of the error into file /opt/course/p3/ticket-654.txt so Dirk knows what the issue was.
+This environment in namespace `earth`. Deployment doesn't work, find problem and fix it.
 
 ## a3
+
+
 
 https://killer.sh/course/preview/052229bd-1062-44a4-8aae-f50d0770165a 
