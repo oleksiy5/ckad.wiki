@@ -11,7 +11,7 @@ Create namespace `mars`.
 Create deployment named `api01`, image `nginx`, port `80`. 
 Then implement a liveness-probe which checks the container to be reachable on port `80`. Initially the probe should wait `10`, periodically `15` seconds.
 
-## a2
+## a1
 
 `k create ns mars`
 
@@ -20,7 +20,7 @@ Then implement a liveness-probe which checks the container to be reachable on po
 
 [dep.txt](https://github.com/oleksiy5/ckad/files/10328248/dep.txt)
 
-
+`k -n mars logs <pod name>`
 
 _help_
 
