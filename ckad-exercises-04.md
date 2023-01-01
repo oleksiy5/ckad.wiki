@@ -48,12 +48,12 @@ Create command to to check if all pods are running on occasion. Write that comma
 
 `k create deploy sun --image=nginx:1.17.3-alpine --namespace=space --replicas=4  --dry-run=client -oyaml > dep.txt`
 
-[dep.txt](https://github.com/oleksiy5/ckad/files/10328262/dep.txt)
+[dep.txt](https://github.com/oleksiy5/ckad/files/10328266/dep.txt)
 
 
 _help_
 
-[]()
+[service-account](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/)
 []()
 
 https://killer.sh/course/preview/052229bd-1062-44a4-8aae-f50d0770165a 
