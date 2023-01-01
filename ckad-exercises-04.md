@@ -7,6 +7,15 @@
 
 # q1
 
-
+Create namespace `mars`.
+Create deployment named `api01`, image `nginx`, port `80`. 
+Then implement a liveness-probe which checks the container to be reachable on port `80`. Initially the probe should wait `10`, periodically `15` seconds.
 
 ## a2
+
+_help_
+
+[]()
+
+
+https://killer.sh/course/preview/052229bd-1062-44a4-8aae-f50d0770165a 
