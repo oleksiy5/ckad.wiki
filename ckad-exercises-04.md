@@ -54,6 +54,13 @@ Create command to to check if all pods are running on occasion. Write that comma
 
 [svc.txt](https://github.com/oleksiy5/ckad/files/10328300/svc.txt)
 
+_test_
+
+`k -n space run tmp --restart=Never --rm -it --image=nginx:alpine -- curl -m 5 sun-svc:9999`
+
+_or_
+
+`k run tmp --restart=Never --rm -it --image=nginx:alpine -- curl -m 5 sun-svc.space:9999`
 
 _help_
 
