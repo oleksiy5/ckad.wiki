@@ -23,7 +23,8 @@ Then implement a liveness-probe which checks the container to be reachable on po
 
 _help_
 
-[]()
+[cmd deploy](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
+[probe](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
 
 https://killer.sh/course/preview/052229bd-1062-44a4-8aae-f50d0770165a 
