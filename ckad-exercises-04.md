@@ -32,7 +32,7 @@ _help_
 
 Create namespace `space`. 
 
-Create ServiceAccount names `sa-deploy`.
+Create ServiceAccount names `sa-deploy` in the namespace `space`.
 
 Create new deployment named `sun` with `4` replicas of image `nginx:1.17.3-alpine` in namespace `space`. The deployment and its pods should use the ServiceAccount `sa-deploy`.
 
@@ -41,6 +41,10 @@ Expose the deployment internally using a `ClusterIP` Service named `sun-svc` on 
 Create command to to check if all pods are running on occasion. Write that command into file `cmd-sun.sh`. The command should use `kubectl`.
 
 ## a2
+
+`k create ns space`
+
+`k create sa sa-deploy --namespace=space`
 
 _help_
 
