@@ -13,6 +13,14 @@ Then implement a liveness-probe which checks the container to be reachable on po
 
 ## a2
 
+`k create ns mars`
+
+`k create deployment api --image=nginx --port=80 --namespace=mars --dry-run=client -oyaml > dep.txt`
+
+
+
+
+
 _help_
 
 []()
