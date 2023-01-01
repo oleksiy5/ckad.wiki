@@ -54,6 +54,6 @@ Create command to to check if all pods are running on occasion. Write that comma
 _help_
 
 [service-account](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/)
-[]()
+[cmd expose](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#expose)
 
 https://killer.sh/course/preview/052229bd-1062-44a4-8aae-f50d0770165a 
