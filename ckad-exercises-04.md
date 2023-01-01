@@ -18,6 +18,7 @@ Then implement a liveness-probe which checks the container to be reachable on po
 `k create deployment api --image=nginx --port=80 --namespace=mars --dry-run=client -oyaml > dep.txt`
 
 
+[dep.txt](https://github.com/oleksiy5/ckad/files/10328248/dep.txt)
 
 
 
