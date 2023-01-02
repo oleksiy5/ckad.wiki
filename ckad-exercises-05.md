@@ -44,6 +44,8 @@ Update the pod `orca` in the `offshore` namespace to use a NetworkPolicy allowin
 
 ## a2
 
+todo to understane tewrok polic https://zoltanaltfatter.com/2021/01/10/kubernetes-network-policies/
+
 _help_
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
