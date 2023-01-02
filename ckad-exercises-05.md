@@ -49,7 +49,15 @@ Update the pods `orca` and `orca2` in the `offshore` namespace to use a NetworkP
 
 ## a2
 
-todo to understane tewrok polic https://zoltanaltfatter.com/2021/01/10/kubernetes-network-policies/
+`k -n offshore label pod/orca orca-access=true`
+
+`k -n offshore label pod/orca2 orca-access=true`
+
+_test_
+
+`k -n offshore exec -it orca -- sh`
+
+`k -n offshore exec -it orca2 -- sh`
 
 _help_
 
