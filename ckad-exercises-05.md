@@ -7,6 +7,8 @@
 
 # tip
 
+`k config current-context`
+
 `k config set current-context <name>`
 
 `k config use-context <name>`
