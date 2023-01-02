@@ -28,3 +28,15 @@ Create a Pod named `nginx` resources in the existing pod resources namespace. Sp
 _help_
 
 [manage-resources-containers](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)
+
+# q2
+
+_Upload environment:_ `sh env.txt` 
+
+Create pod named `orca` in the 
+
+Update the Pod ckad00018-newpod in the ckad00018 namespace to use a NetworkPolicy allowing the Pod to send and receive traffic only to and from the pods web and db
+
+## a2
+
+
