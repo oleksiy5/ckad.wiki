@@ -19,3 +19,8 @@ Create a Pod named `nginx` resources in the existing pod resources namespace. Sp
 
 ## a1
 
+`k run nginx --image=nginx:stable --dry-run=client -oyaml > pod.txt`
+
+_help_
+
+(manage-resources-containers)[https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/]
