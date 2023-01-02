@@ -35,6 +35,8 @@ _Upload environment:_ `sh env.txt`
 
 [env.txt](https://github.com/oleksiy5/ckad/files/10329813/env.txt)
 
+_and network policy:_ `k create -f np.txt`  
+
 [np.txt](https://github.com/oleksiy5/ckad/files/10329824/np.txt)
 
 
