@@ -33,6 +33,9 @@ _help_
 
 _Upload environment:_ `sh env.txt` 
 
+[env.txt](https://github.com/oleksiy5/ckad/files/10329813/env.txt)
+
+
 Create pod named `orca` in the 
 
 Update the Pod ckad00018-newpod in the ckad00018 namespace to use a NetworkPolicy allowing the Pod to send and receive traffic only to and from the pods web and db
