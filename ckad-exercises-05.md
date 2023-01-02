@@ -62,3 +62,9 @@ _test_
 _help_
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
+
+# q3
+
+https://www.pass4success.com/linux-foundation/exam/ckad <<TODO
+
+## a3
