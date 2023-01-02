@@ -45,7 +45,7 @@ _and network policy:_ `k create -f np.txt`
 
 [np.txt](https://github.com/oleksiy5/ckad/files/10329824/np.txt)
 
-`k -n offshore exec tmp -it --rm --image=alpine -- sh`
+`k -n offshore run tmp -it --rm --image=alpine -- sh`
 
 Update the pod `orca` in the `offshore` namespace to use a NetworkPolicy allowing the Pod `to send` and `receive` traffic only to and from the pods `web` and `db`.
 
