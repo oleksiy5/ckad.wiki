@@ -35,7 +35,7 @@ _Upload environment:_ `sh env.txt`
 
 [env.txt](https://github.com/oleksiy5/ckad/files/10329813/env.txt)
 
-Update the pod `orca` in the `offshore` namespace to use a NetworkPolicy allowing the Pod `to send` and `receive` traffic only to and from the pods web and db .
+Update the pod `orca` in the `offshore` namespace to use a NetworkPolicy allowing the Pod `to send` and `receive` traffic only to and from the pods `web` and `db`.
 
 ## a2
 
