@@ -5,4 +5,8 @@
 
 [kubectl reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
+# tip
+
+`k config use-context <name>`
+
 # q1
