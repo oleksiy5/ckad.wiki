@@ -31,6 +31,12 @@ _help_
 
 # q2
 
+_Install Calico for policy:_
+
+`curl https://docs.projectcalico.org/manifests/canal.yaml -O`
+
+`kubectl apply -f canal.yaml`
+
 _Upload environment:_ `sh env.txt` 
 
 [env.txt](https://github.com/oleksiy5/ckad/files/10329813/env.txt)
