@@ -43,8 +43,7 @@ _Upload environment:_ `sh env.txt`
 
 _and network policy:_ `k create -f np.txt`  
 
-[np.txt](https://github.com/oleksiy5/ckad/files/10329923/np.txt)
-
+[np.txt](https://github.com/oleksiy5/ckad/files/10329933/np.txt)
 
 Update the pods `orca` and `orca2` in the `offshore` namespace to use a NetworkPolicy allowing the Pods `to send` and `receive` traffic between each other.
 
