@@ -104,5 +104,21 @@ Create an identical deployment named `tuna` based on `blue-whale` deployment, in
 `k -n shark get pod`
 
 
+#q 4
+
+Task:
+
+The pod for the Deployment named nosql in the craytisn namespace fails to start because its container runs out of resources.
+
+Update the nosol Deployment so that the Pod:
+
+1) Request 160M of memory for its Container
+
+2) Limits the memory to half the maximum memory constraint set for the crayfah name space.
+
+## a4
+
+...
+
 
 https://www.pass4success.com/linux-foundation/exam/ckad <<TODO
