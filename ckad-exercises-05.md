@@ -100,10 +100,13 @@ Create service called `goldfish` in namespace `shark`:
 
 [tuna.txt](https://github.com/oleksiy5/ckad/files/10334257/tuna.txt)
 
-k -n shark get deploy
-k -n shark scale deploy/tuna --replicas 4
-k -n shark get deploy
-k -n shark get pod 
+`k -n shark get deploy`
+
+`k -n shark scale deploy/tuna --replicas 4`
+
+`k -n shark get deploy`
+
+`k -n shark get pod`
 
 
 
