@@ -93,6 +93,8 @@ Create an identical deployment named `tuna` based on `blue-whale` deployment, in
 
 [tuna.txt](https://github.com/oleksiy5/ckad/files/10334257/tuna.txt)
 
+`k create -f tuna.txt`
+
 `k -n shark get deploy`
 
 `k -n shark scale deploy/tuna --replicas 4`
