@@ -129,6 +129,7 @@ Update the nosol Deployment so that the Pod:
 
 ## a4
 
+jakis problem z zmiana limitow
 ...
 
 
