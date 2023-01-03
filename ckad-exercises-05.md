@@ -71,9 +71,9 @@ Task:
 
 Create a namespace named `shark`. Create two deployments in namespace 'shark':
 
-/1/ deployment called `blue-whale` with `5` replicas pods.
+/1/ deployment called `blue-whale` with `5` replicas pods, image `nginx`.
 
-/2/ deployment called `tuna`:
+/2/ deployment called `tuna`, image `nginx`:
 
 -A maximum number of `10` pods run in the `shark` namespace.
 
