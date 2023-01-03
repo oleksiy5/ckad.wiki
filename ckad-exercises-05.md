@@ -65,6 +65,18 @@ _help_
 
 # q3
 
+_setup env:_
+
+`sh cmd.txt`
+
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10334228/cmd.txt)
+
+`k create -f env.txt`
+
+[env.txt](https://github.com/oleksiy5/ckad/files/10334229/env.txt)
+
+
+
 You are asked to prepare a `canary deployment` for testing a new application release.
 
 Task:
