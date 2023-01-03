@@ -86,4 +86,8 @@ Create service called `goldfish` in namespace `shark`:
 
 `k create ns shark`
 
+`k -n shark create deploy blue-whale --image=nginx --replicas=5`
+
+
+
 https://www.pass4success.com/linux-foundation/exam/ckad <<TODO
