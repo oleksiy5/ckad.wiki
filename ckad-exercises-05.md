@@ -112,6 +112,8 @@ _setup env:_
 
 `sh cmd.txt`
 
+[rc.txt](https://github.com/oleksiy5/ckad/files/10334358/rc.txt)
+
 _Task:_
 
 Create Deployment named `mol` in the `chem`, asign  resources.
