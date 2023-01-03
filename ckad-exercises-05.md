@@ -116,9 +116,9 @@ _setup env:_
 
 `k create -f pod.txt`
 
-[rc.txt](https://github.com/oleksiy5/ckad/files/10334358/rc.txt)
+[rq.txt](https://github.com/oleksiy5/ckad/files/10335393/rq.txt)
 
-`k create -f rc.txt`
+`k create -f rq.txt`
 
 
 _Task:_
