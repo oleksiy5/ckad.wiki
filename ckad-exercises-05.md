@@ -112,9 +112,9 @@ _setup env:_
 
 `sh cmd.txt`
 
-[pod.txt](https://github.com/oleksiy5/ckad/files/10334364/pod.txt)
+[dep.txt](https://github.com/oleksiy5/ckad/files/10335566/dep.txt)
 
-`k create -f pod.txt`
+`k create -f dep.txt`
 
 [rq.txt](https://github.com/oleksiy5/ckad/files/10335393/rq.txt)
 
