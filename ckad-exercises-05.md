@@ -104,7 +104,7 @@ Create an identical deployment named `tuna` based on `blue-whale` deployment, in
 `k -n shark get pod`
 
 
-#q 4
+# q4
 
 _setup env:_
 
@@ -112,9 +112,9 @@ _setup env:_
 
 `sh cmd.txt`
 
-Task:
+_Task:_
 
-The pod for the Deployment named nosql in the `chem` namespace fails to start because its container runs out of resources.
+Create Deployment named `mol` in the `chem`, asign  resources.
 
 Update the nosol Deployment so that the Pod:
 
