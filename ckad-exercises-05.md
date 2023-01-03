@@ -111,11 +111,15 @@ _setup env:_
 [cmd.txt](https://github.com/oleksiy5/ckad/files/10334337/cmd.txt)
 
 `sh cmd.txt`
+
 [pod.txt](https://github.com/oleksiy5/ckad/files/10334364/pod.txt)
 
-
+`k create -f pod.txt`
 
 [rc.txt](https://github.com/oleksiy5/ckad/files/10334358/rc.txt)
+
+`k create -f rc.txt`
+
 
 _Task:_
 
