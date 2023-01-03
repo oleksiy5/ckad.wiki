@@ -69,7 +69,7 @@ You are asked to prepare a `canary deployment` for testing a new application rel
 
 Task:
 
-Create a namespace named `shark`. Create two deployments in namespace 'shark':
+Create a namespace named `shark`. Create two deployments in namespace `shark`:
 
 /1/ deployment called `blue-whale` with `5` replicas pods, image `nginx`.
 
