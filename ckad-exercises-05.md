@@ -96,9 +96,14 @@ Create service called `goldfish` in namespace `shark`:
 
 ## a3
 
-`k create ns shark`
+`k -n shark get deploy/blue-whale -oyaml > tuna.txt`
 
-`k -n shark create deploy blue-whale --image=nginx --replicas=5`
+[tuna.txt](https://github.com/oleksiy5/ckad/files/10334257/tuna.txt)
+
+k -n shark get deploy
+k -n shark scale deploy/tuna --replicas 4
+k -n shark get deploy
+k -n shark get pod 
 
 
 
