@@ -65,6 +65,19 @@ _help_
 
 # q3
 
-https://www.pass4success.com/linux-foundation/exam/ckad <<TODO
+You are asked to prepare a Canary deployment for testing a new application release.
 
+Task:
+
+A Service named krill-Service in the goshark namespace points to 5 pod created by the Deployment named current-krill-deployment
+
+1) Create an identical Deployment named canary-kill-deployment, in the same namespace.
+
+2) Modify the Deployment so that:
+
+-A maximum number of 10 pods run in the goshawk namespace.
+
+-40% of the krill-service 's traffic goes to the canary-krill-deployment pod(s)
 ## a3
+
+https://www.pass4success.com/linux-foundation/exam/ckad <<TODO
