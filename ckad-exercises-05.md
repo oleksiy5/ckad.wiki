@@ -80,18 +80,11 @@ _setup env:_
 You are asked to prepare a `canary deployment` for testing a new application release.
 
 Task:
+Create an identical deployment named `tuna` based on `blue-whale` deployment, in the same namespace.
 
-Create a namespace named `shark`. Create two deployments in namespace `shark`:
+- A maximum number of `10` pods run in the `shark` namespace.
 
-/1/ deployment called `blue-whale` with `5` replicas pods, image `nginx`.
-
-/2/ deployment called `tuna`, image `nginx`:
-
--A maximum number of `10` pods run in the `shark` namespace.
-
-Create service called `goldfish` in namespace `shark`:
-
--`40%` of the `goldfish` traffic goes to the `tuna` pod(s)
+- `40%` of the `goldfish` traffic goes to the `tuna` pod(s)
 
 
 ## a3
