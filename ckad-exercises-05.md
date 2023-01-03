@@ -106,9 +106,15 @@ Create an identical deployment named `tuna` based on `blue-whale` deployment, in
 
 #q 4
 
+_setup env:_
+
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10334337/cmd.txt)
+
+`sh cmd.txt`
+
 Task:
 
-The pod for the Deployment named nosql in the craytisn namespace fails to start because its container runs out of resources.
+The pod for the Deployment named nosql in the `chem` namespace fails to start because its container runs out of resources.
 
 Update the nosol Deployment so that the Pod:
 
