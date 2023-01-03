@@ -69,15 +69,18 @@ You are asked to prepare a `canary deployment` for testing a new application rel
 
 Task:
 
-A Service named `krill-svc` in the `goshark` namespace points to `5` pod created by the deployment named `krill-dep`
+Create a namespace named 'shark'. Create two deployments in namespace 'shark':
 
-/1/ Create an identical Deployment named `krill-dep`, in the same namespace.
+/1/ deployment called `blue-whale` with `5` replicas pods.
 
-/2/ Modify the Deployment so that:
+/2/ deployment called `tuna`:
 
--A maximum number of `10` pods run in the `goshawk` namespace.
+-A maximum number of `10` pods run in the `shark` namespace.
 
--`40%` of the `krill-svc` traffic goes to the `krill-depl` pod(s)
+Create service called `goldfish` in namespace `shark`:
+
+-`40%` of the `goldfish` traffic goes to the `tuna` pod(s)
+
 
 ## a3
 
