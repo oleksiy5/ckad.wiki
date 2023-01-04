@@ -111,4 +111,11 @@ Create a pod called `tank` to run this application, making sure to define `liven
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10342037/pod.txt)
 
+`k -n military get po -o wide`
+
+`k -n military exec -it tank -- sh`
+
+`wget -qO- 10.42.0.14:8000/health`
+
+
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
