@@ -138,6 +138,6 @@ Configure the deployment so that `when the deployment is updated`, the `existing
 
 [dep.txt](https://github.com/oleksiy5/ckad/files/10342292/dep.txt)
 
+`k -n music get deploy --show-labels`
 
-
-https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
+`k -n music get po --show-labels`
