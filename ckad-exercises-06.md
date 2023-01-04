@@ -57,4 +57,12 @@ Run a pod called `brain-cancer` with a single container running the `kubegoldeng
 
 `k -n brain create configmap meta-config --from-literal=conn_str=localhost:4096 --from-literal=ex_url=google.com`
 
+`k -n brain run brain-cancer --image=kubegoldenguide/alpine-spin:1.0.0 --dry-run=client -oyaml > brain-cancer.txt`
+
+[brain-cancer.txt](https://github.com/oleksiy5/ckad/files/10341620/brain-cancer.txt)
+
+`k create -f brain-cancer.txt`
+
+
+
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
