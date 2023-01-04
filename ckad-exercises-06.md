@@ -109,7 +109,6 @@ Create a pod called `tank` to run this application, making sure to define `liven
 
 `k -n military run tank --image=kubegoldenguide/question-thirteen --dry-run=client -oyaml > pod.txt`
 
-[pod.txt](https://github.com/oleksiy5/ckad/files/10342012/pod.txt)
-
+[pod.txt](https://github.com/oleksiy5/ckad/files/10342037/pod.txt)
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
