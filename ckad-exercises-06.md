@@ -18,6 +18,17 @@
 
 # q1
 
+Create a namespace called `brain` in your cluster. Run the following pods in this namespace:
+
+/1/ A pod called `neuron` with a single container running the `kubegoldenguide/simple-http-server` image.
+
+/2/ A pod called `synapsa` that has one container running the `kubegoldenguide/alpine-spin:1.0.0` image, and one container running `nginx:1.7.9`.
+
+Write down the output of `kubectl get pods` for the `brain` namespace.
+
+
 ## a1
+
+
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
