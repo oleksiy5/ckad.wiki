@@ -136,7 +136,28 @@ Update the nosol Deployment so that the Pod:
 
 ## a4
 
-jakis problem z zmiana limitow
+`k -n chem get resourcequotas`
+
+> NAME   AGE   REQUEST                                          LIMIT
+> rc     81s   requests.cpu: 0/200m, requests.memory: 0/200Mi   limits.cpu: 0/500m, limits.memory: 0/400Mi
+
+`k -n chem edit deployments.apps mol2`
+_old_
+>         resources:                         
+>           limits:                          
+>             cpu: 500m                      
+>             memory: 1Gi                    
+>           requests:                  
+>             cpu: 500m         
+>             memory: 1Gi   
+_new_
+>         resources:                         
+>           limits:                          
+>             cpu: 500m                      
+>             memory: 400Mi                  
+>           requests:                  
+>             cpu: 200m         
+>             memory: 200Mi  
 ...
 
 
