@@ -42,12 +42,6 @@ Write down the output of `kubectl get pods` for the `brain` namespace.
 
 # q2
 
-_setup env_
-
-[cmd.txt](https://github.com/oleksiy5/ckad/files/10341874/cmd.txt)
-
-`sh cmd.txt`
-
 All operations in this question should be performed in the `cancer` namespace.
 Create a ConfigMap called `meta-config` that contains the following two entries:
 
@@ -72,6 +66,12 @@ Run a pod called `brain-cancer` with a single container running the `kubegoldeng
 `k -n brain exec -it brain-cancer -- printenv | grep -C 2 -i conn_str`
 
 # q3
+
+_setup env_
+
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10341874/cmd.txt)
+
+`sh cmd.txt`
 
 All operations in this question should be performed in the `sputnik` namespace. Create a pod that has `two` containers. Both containers should run the `kubegoldenguide/alpine-spin:1.0.0` image. The first container should run as user ID `1000`, and the second container with user ID `2000`. Both containers should use file system group ID `3000`.
 
