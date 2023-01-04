@@ -45,12 +45,16 @@ Write down the output of `kubectl get pods` for the `brain` namespace.
 All operations in this question should be performed in the `cancer` namespace.
 Create a ConfigMap called `meta-config` that contains the following two entries:
 
-* `connection_string` set to `localhost:4096`
-* `external_url` set to `google.com`
+* `conn_str` set to `localhost:4096`
+* `ex_url` set to `google.com`
 
 Run a pod called `brain-cancer` with a single container running the `kubegoldenguide/alpine-spin:1.0.0` image, and expose these configuration settings as environment variables inside the container.
 
 
 ## a2
+
+`k create ns cancer`
+
+`k -n brain create configmap meta-config --from-literal=conn_str=localhost:4096 --from-literal=ex_url=google.com`
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
