@@ -92,6 +92,12 @@ All operations in this question should be performed in the `sputnik` namespace. 
 
 # q4
 
+_setup env_
+
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10341962/cmd.txt)
+
+`sh cmd.txt`
+
 All operations in this question should be performed in the `military` namespace. This question will require you to create a pod named `tank` that runs the image `kubegoldenguide/question-thirteen`. This image is in the main Docker repository at hub.docker.com.
 
 This image is a web server that has a health endpoint served at `/health`. The web server listens on port 8000. (_It runs Python’s SimpleHTTPServer._) It returns a 200 status code response when the application is healthy. The application typically takes `sixty seconds` to start.
