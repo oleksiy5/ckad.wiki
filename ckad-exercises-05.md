@@ -112,14 +112,17 @@ _setup env:_
 
 `sh cmd.txt`
 
-[dep.txt](https://github.com/oleksiy5/ckad/files/10335566/dep.txt)
+[dep.txt](https://github.com/oleksiy5/ckad/files/10341301/dep.txt)
 
 `k create -f dep.txt`
 
-[rq.txt](https://github.com/oleksiy5/ckad/files/10335393/rq.txt)
+[rq.txt](https://github.com/oleksiy5/ckad/files/10341303/rq.txt)
 
 `k create -f rq.txt`
 
+[cmd2.txt](https://github.com/oleksiy5/ckad/files/10341310/cmd2.txt)
+
+`sh cmd2.txt`
 
 _Task:_
 
