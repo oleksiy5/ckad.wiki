@@ -159,6 +159,3 @@ _new_
 _OR_
 
 `k -n chem set resources deploy/mol2 -c=nginx --limits=cpu=500m,memory=400Mi --requests=cpu=200m,memory=200Mi`
-
-
-https://www.pass4success.com/linux-foundation/exam/ckad <<TODO
