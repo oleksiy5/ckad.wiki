@@ -90,7 +90,9 @@ All operations in this question should be performed in the `sputnik` namespace. 
 > uid=2000 gid=0(root) groups=3000
 
 
+# q4
 
+## a4
 
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
