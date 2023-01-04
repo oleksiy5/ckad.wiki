@@ -136,6 +136,8 @@ Configure the deployment so that `when the deployment is updated`, the `existing
 
 `k -n music create deployment dep --image=nginx:1.7.9 --replicas=6 --dry-run=client -oyaml > dep.txt`
 
+[dep.txt](https://github.com/oleksiy5/ckad/files/10342292/dep.txt)
+
 
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
