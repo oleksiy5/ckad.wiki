@@ -33,6 +33,18 @@ Write down the output of `kubectl get pods` for the `brain` namespace.
 
 `k -n brain run neuron --image=kubegoldenguide/simple-http-server --restart=Never`
 
+`k -n brain run synapsa --image=kubegoldenguide/alpine-spin:1.0.0 --restart=Never --dry-run=client -oyaml> synapsa.txt`
+
+[synapsa.txt](https://github.com/oleksiy5/ckad/files/10341551/synapsa.txt)
+
+`k create -f synapsa.txt`
+
+`k -n brain get pods`
+
+> NAME      READY   STATUS    RESTARTS   AGE
+> neuron    1/1     Running   0          4m8s
+> synapsa   2/2     Running   0          19s
+
 
 
 
