@@ -81,6 +81,13 @@ All operations in this question should be performed in the `sputnik` namespace. 
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10341927/pod.txt)
 
+`k -n sputnik exec -it mir -c mir1 -- id` 
+
+> uid=1000 gid=0(root) groups=3000
+
+`k -n sputnik exec -it mir -c mir2 -- id`
+
+> uid=2000 gid=0(root) groups=3000
 
 
 
