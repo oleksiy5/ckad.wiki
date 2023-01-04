@@ -126,13 +126,9 @@ _setup env:_
 
 _Task:_
 
-Create Deployment named `mol` in the `chem`, asign  resources.
+Deployment named `mol2` in the `chem` namesapce, can't lunch pod because they required more asked more resources then resourcequotas allow.
 
-Update the nosol Deployment so that the Pod:
-
-1) Request 160M of memory for its Container
-
-2) Limits the memory to half the maximum memory constraint set for the crayfah name space.
+Chaneg deployment requests and limits to fix problems.
 
 ## a4
 
