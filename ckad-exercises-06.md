@@ -29,6 +29,7 @@ Write down the output of `kubectl get pods` for the `brain` namespace.
 
 ## a1
 
+`k create ns brain`
 
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
