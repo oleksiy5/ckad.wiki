@@ -41,13 +41,8 @@ Write down the output of `kubectl get pods` for the `brain` namespace.
 
 `k -n brain get pods`
 
-> NAME      READY   STATUS    RESTARTS   AGE
->
-> neuron    1/1     Running   0          4m8s
->
-> synapsa   2/2     Running   0          19s
+# q2
 
-
-
+# a2
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
