@@ -123,7 +123,7 @@ Create a pod called `tank` to run this application, making sure to define `liven
 
 All operations in this question should be performed in the `music` namespace. Create a file called `dep.txt` that declares a deployment in the `music` namespace, with `6` replicas running the `nginx:1.7.9` image.
 Each pod should have the label `app=revproxy`. The deployment should have the label `client=user`. 
-Configure the deployment so that `when the deployment is updated`, the `existing pods are killed off before new pods are created to replace them'.
+Configure the deployment so that `when the deployment is updated`, the `existing pods are killed off before new pods are created to replace them`.
 
 
 ## a5
