@@ -59,9 +59,11 @@ Run a pod called `brain-cancer` with a single container running the `kubegoldeng
 
 `k -n brain run brain-cancer --image=kubegoldenguide/alpine-spin:1.0.0 --dry-run=client -oyaml > brain-cancer.txt`
 
-[brain-cancer.txt](https://github.com/oleksiy5/ckad/files/10341620/brain-cancer.txt)
+[brain-cancer.txt](https://github.com/oleksiy5/ckad/files/10341629/brain-cancer.txt)
 
 `k create -f brain-cancer.txt`
+
+`k -n brain exec -it brain-cancer -- printenv | grep -C 2 -i conn_str`
 
 
 
