@@ -31,5 +31,9 @@ Write down the output of `kubectl get pods` for the `brain` namespace.
 
 `k create ns brain`
 
+`k -n brain run neuron --image=kubegoldenguide/simple-http-server --restart=Never`
+
+
+
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
