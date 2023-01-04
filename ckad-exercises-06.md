@@ -77,6 +77,13 @@ All operations in this question should be performed in the `sputnik` namespace. 
 
 ## a3
 
+`k -n sputnik run mir --image=kubegoldenguide/alpine-spin:1.0.0 --dry-run=client -oyaml > pod.txt`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10341927/pod.txt)
+
+
+
+
 
 
 https://dzone.com/articles/answers-to-5-kubernetes-ckad-practice-questions?ref=morioh.com&utm_source=morioh.com
