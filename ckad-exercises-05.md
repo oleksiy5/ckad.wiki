@@ -142,6 +142,7 @@ Update the nosol Deployment so that the Pod:
 > rc     81s   requests.cpu: 0/200m, requests.memory: 0/200Mi   limits.cpu: 0/500m, limits.memory: 0/400Mi
 
 `k -n chem edit deployments.apps mol2`
+
 _old_
 >         resources:                         
 >           limits:                          
