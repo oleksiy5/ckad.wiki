@@ -32,6 +32,22 @@ The namespace has already been created
 `k -n web get po`
 
 
+# q2
+
+## a2
+
+_setup env_
+
+`sh cmd.txt`
+
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10349199/cmd.txt)
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10349198/pod.txt)
+
+`k create -f pod.txt`
+
+Your task is is find crashed pod. Then write `pod name`, `namespace` and crashed reason to file `log.txt`.
+
 
 
 ..
