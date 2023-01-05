@@ -99,7 +99,7 @@ _test_
 
 `k -n tensor exec -it web2 -- curl <ip web1>`
 
-`k -n tensor run tmp2 --rm -it --image=nginx -- curl <ip web1 or web2>
+`k -n tensor run tmp2 --rm -it --image=nginx -- curl <ip web1 or web2>`
 
 _now add network policy based on istensor=true_
 
