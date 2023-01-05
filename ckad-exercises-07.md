@@ -107,5 +107,6 @@ _now add network policy based on istensor=true_
 
 _test_
 
+https://docs.projectcalico.org/security/tutorials/kubernetes-policy-advanced << read based on
 ..
 https://myitguides.com/CKAD-exam-questions
