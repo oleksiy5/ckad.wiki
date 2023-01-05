@@ -108,15 +108,15 @@ _test_
 
 `k -n tensor get po -o wide | awk {'print $1 " "$6'} | column -t`
 
-[np.txt](https://github.com/oleksiy5/ckad/files/10350647/np.txt)
+[np.txt](https://github.com/oleksiy5/ckad/files/10350674/np.txt)
 
 `k create -f np.txt`
 
-`k -n tensor exec -it web1 -- curl <ip web2>`
+`k -n tensor exec -it web1 -- curl <ip web2>` << should connect 
 
-`k -n tensor exec -it web2 -- curl <ip web1>`
+`k -n tensor exec -it web2 -- curl <ip web1>` << should connect 
 
-`k -n tensor run test --rm -it --image=nginx -- sh`
+`k -n tensor run test --rm -it --image=nginx -- sh` << should not (!) connect 
 
 `curl <IP pod>`
 
