@@ -60,15 +60,20 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 _setup env_
 
-ns
+`kubectl create ns tensor`
 
-network policy
 
 
 
 _Task_
 
-You have rolled out a new pod to your infrastructure and now you need to allow it to communicate with the `web` and `storage` pods but nothing else. Given the running pod kdsn00201 -newpod edit it to use a network policy that will `allow it to send and receive traffic only to and from the web and storage pods`.
+Create namespace `tensor`. The whole task should be done at this namespace.
+
+Create two pods:
+/1/ Named `web`, image `nginx`
+/2/ Named `storgae`, image `alpine`
+
+Create a network policy for that pods that will allow to send and receive traffic `only to and from` the `web` and `storage` pods.
 
 
 
