@@ -70,8 +70,8 @@ _Task_
 Create namespace `tensor`. The whole task should be done at this namespace.
 
 Create two pods:
-/1/ Named `web1`, image `nginx`
-/2/ Named `web2`, image `nginx`
+/1/ Named `web1`, image `nginx`, add label `istensor=true`
+/2/ Named `web2`, image `nginx`, add label `istensor=true`
 
 Create a network policy for that pods that will allow to send and receive traffic `only to and from` the `web1` and `web2` pods.
 
@@ -85,6 +85,10 @@ Create a network policy for that pods that will allow to send and receive traffi
 
 `k -n tensor run web2 --image=nginx`
 
+`k -n tensor label pods/web1 istensor=true`
+
+`k -n tensor label pods/web2 istensor=true`
+
 `k -n tensor get pod`
 
 `k -n tensor get po -o wide`
@@ -97,7 +101,9 @@ _test_
 
 `k -n tensor run tmp2 --rm -it --image=nginx -- curl <ip web1 or web2>
 
-_now add network policy_
+_now add network policy based on istensor=true_
+
+`k get po -n tensor --show-labels`
 
 _test_
 
