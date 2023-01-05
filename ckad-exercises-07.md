@@ -62,7 +62,7 @@ _setup env_
 
 `kubectl create ns tensor`
 
-instal clis for NP << TODO
+instal Calico for NP << TODO
 
 
 _Task_
