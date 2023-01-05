@@ -52,9 +52,9 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 `k get po --all-namespaces --field-selector status.phase!=Running,metadata.namespace!=kube-system`
 
-``
+`k get po --all-namespaces --field-selector status.phase!=Running,metadata.namespace!=kube-system | awk {'print $1" " $2" " $4'} | column -t > log.txt`
 
-
+[log.txt](https://github.com/oleksiy5/ckad/files/10349304/log.txt)
 
 
 ..
