@@ -120,7 +120,7 @@ _test_
 
 `curl <IP pod>`
 
-_help
+_help_
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
 
