@@ -56,6 +56,24 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 [log.txt](https://github.com/oleksiy5/ckad/files/10349304/log.txt)
 
+# q3
+
+_setup env_
+
+ns
+
+network policy
+
+
+
+_Task_
+
+You have rolled out a new pod to your infrastructure and now you need to allow it to communicate with the `web` and `storage` pods but nothing else. Given the running pod kdsn00201 -newpod edit it to use a network policy that will `allow it to send and receive traffic only to and from the web and storage pods`.
+
+
+
+## a3
+
 
 ..
 https://myitguides.com/CKAD-exam-questions
