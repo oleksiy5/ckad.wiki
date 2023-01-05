@@ -25,6 +25,13 @@ The namespace has already been created
 
 ## a1
 
+`k create ns web`
+
+`k run cache --image=Ifccncf/redis:3.2 --port=6379 -n web`
+
+`k -n web get po`
+
+
 
 
 ..
