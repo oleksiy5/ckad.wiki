@@ -15,12 +15,12 @@ A web application requires a specific version of `redis` to be used as a cache.
 
 Task
 Create a pod with the following characteristics, and leave it running when complete:
-· The pod must run in the `web` namespace.
+> The pod must run in the `web` namespace.
 
 The namespace has already been created
-· The name of the pod should be `cache`
-· Use the `Ifccncf/redis` image with the `3.2 tag`
-· Expose port `6379`
+> The name of the pod should be `cache`
+> Use the `Ifccncf/redis` image with the `3.2 tag`
+> Expose port `6379`
 
 ## a1
 
