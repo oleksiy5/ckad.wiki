@@ -34,8 +34,6 @@ The namespace has already been created
 
 # q2
 
-## a2
-
 _setup env_
 
 `sh cmd.txt`
@@ -46,8 +44,11 @@ _setup env_
 
 `k create -f pod.txt`
 
-Your task is is find crashed pod. Then write `pod name`, `namespace` and crashed reason to file `log.txt`.
+Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashed reason` to file `log.txt`.
 
+## a2
+
+`k get po --all-namespaces`
 
 
 ..
