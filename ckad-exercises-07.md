@@ -50,9 +50,9 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 `k get po --all-namespaces -o wide`
 
-`k get po --all-namespaces --field-selector status.phase!=Running`
+`k get po --all-namespaces --field-selector status.phase!=Running,metadata.namespace!=kube-system`
 
-
+``
 
 
 
