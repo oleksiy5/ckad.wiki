@@ -117,7 +117,7 @@ _test_
 
 `k -n tensor exec -it web2 -- curl <ip web1>`
 
-
+`k -n tensor run test --rm -it --image=nginx -- sh`
 
 https://docs.projectcalico.org/security/tutorials/kubernetes-policy-advanced << read based on
 
