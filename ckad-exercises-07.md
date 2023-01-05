@@ -56,7 +56,7 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 [log.txt](https://github.com/oleksiy5/ckad/files/10349304/log.txt)
 
-# q3
+# q3 << to do test it is work
 
 _setup env_
 
