@@ -108,7 +108,7 @@ _now add network policy based on istensor=true_
 _test_
 k -n tensor get po -o wide | awk {'print $1 " "$6'} | column -t
 
-[np.txt](https://github.com/oleksiy5/ckad/files/10350452/np.txt)
+[np.txt](https://github.com/oleksiy5/ckad/files/10350561/np.txt)
 
 `k create -f np.txt`
 
