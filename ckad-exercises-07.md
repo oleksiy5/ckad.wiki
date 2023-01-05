@@ -118,7 +118,7 @@ _test_
 
 `k -n tensor run test --rm -it --image=nginx -- sh`
 
-https://docs.projectcalico.org/security/tutorials/kubernetes-policy-advanced << read based on
+`curl <IP pod>`
 
 _help
 
