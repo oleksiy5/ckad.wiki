@@ -106,11 +106,18 @@ _now add network policy based on istensor=true_
 `k get po -n tensor --show-labels`
 
 _test_
-k -n tensor get po -o wide | awk {'print $1 " "$6'} | column -t
+
+`k -n tensor get po -o wide | awk {'print $1 " "$6'} | column -t`
 
 [np.txt](https://github.com/oleksiy5/ckad/files/10350561/np.txt)
 
 `k create -f np.txt`
+
+`k -n tensor exec -it web1 -- curl <ip web2>`
+
+`k -n tensor exec -it web2 -- curl <ip web1>`
+
+
 
 https://docs.projectcalico.org/security/tutorials/kubernetes-policy-advanced << read based on
 
