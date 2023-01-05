@@ -20,14 +20,14 @@ Create a pod with the following characteristics, and leave it running when compl
 
 The namespace has already been created
 > The name of the pod should be `cache`
-> Use the `Ifccncf/redis` image with the `3.2 tag`
+> Use the `redis` image with the `3.2 tag`
 > Expose port `6379`
 
 ## a1
 
 `k create ns web`
 
-`k run cache --image=Ifccncf/redis:3.2 --port=6379 -n web`
+`k run cache --image=redis:3.2 --port=6379 -n web`
 
 `k -n web get po`
 
