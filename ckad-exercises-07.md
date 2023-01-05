@@ -13,7 +13,8 @@
 # q1
 A web application requires a specific version of `redis` to be used as a cache.
 
-Task
+_Task_
+
 Create a pod with the following characteristics, and leave it running when complete:
 > The pod must run in the `web` namespace.
 
