@@ -70,10 +70,10 @@ _Task_
 Create namespace `tensor`. The whole task should be done at this namespace.
 
 Create two pods:
-/1/ Named `web`, image `nginx`
-/2/ Named `storgae`, image `redis`
+/1/ Named `web1`, image `nginx`
+/2/ Named `web2`, image `nginx`
 
-Create a network policy for that pods that will allow to send and receive traffic `only to and from` the `web` and `storage` pods.
+Create a network policy for that pods that will allow to send and receive traffic `only to and from` the `web1` and `web2` pods.
 
 
 
@@ -81,9 +81,9 @@ Create a network policy for that pods that will allow to send and receive traffi
 
 `k create ns tensor`
 
-`k -n tensor run web --image=nginx`
+`k -n tensor run web1 --image=nginx`
 
-`k -n tensor run storage --image=redis`
+`k -n tensor run web2 --image=nginx`
 
 `k -n tensor get pod`
 
