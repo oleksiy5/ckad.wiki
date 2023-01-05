@@ -107,6 +107,21 @@ _now add network policy based on istensor=true_
 
 _test_
 k -n tensor get po -o wide | awk {'print $1 " "$6'} | column -t
+
+[np.txt](https://github.com/oleksiy5/ckad/files/10350452/np.txt)
+
+`k create -f np.txt`
+
 https://docs.projectcalico.org/security/tutorials/kubernetes-policy-advanced << read based on
+
+_help
+
+[network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
+
+
+
 ..
+
+
+
 https://myitguides.com/CKAD-exam-questions
