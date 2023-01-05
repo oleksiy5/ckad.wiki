@@ -10,7 +10,7 @@
 `k describe pod/name | grep -C 5 -i request`
 
 
-#q 1
+# q1
 A web application requires a specific version of `redis` to be used as a cache.
 
 Task
