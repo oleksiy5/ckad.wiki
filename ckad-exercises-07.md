@@ -62,8 +62,7 @@ _setup env_
 
 `kubectl create ns tensor`
 
-instal Calico for NP << TODO
-
+[Install Calico](https://projectcalico.docs.tigera.io/getting-started/kubernetes/self-managed-onprem/onpremises)
 
 _Task_
 
