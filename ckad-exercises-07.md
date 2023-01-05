@@ -87,8 +87,11 @@ Create a network policy for that pods that will allow to send and receive traffi
 
 `k -n tensor get pod`
 
+`k -n tensor get po -o wide`
 
+`k -n tensor exec -it web1 -- curl <ip web2>`
 
+`k -n tensor exec -it web2 -- curl <ip web1>`
 
 ..
 https://myitguides.com/CKAD-exam-questions
