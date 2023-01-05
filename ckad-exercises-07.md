@@ -1,3 +1,30 @@
+# ref
+[ckad-remote-desktop](https://killercoda.com/kimwuestkamp/scenario/cks-cka-ckad-remote-desktop)
+
+[k8s docs](https://kubernetes.io/docs/home/)
+
+[kubectl reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
+
+# tip
+
+`k describe pod/name | grep -C 5 -i request`
+
+
+#q 1
+A web application requires a specific version of `redis` to be used as a cache.
+
+Task
+Create a pod with the following characteristics, and leave it running when complete:
+· The pod must run in the `web` namespace.
+
+The namespace has already been created
+· The name of the pod should be `cache`
+· Use the `Ifccncf/redis` image with the `3.2 tag`
+· Expose port `6379`
+
+## a1
+
+
 
 ..
 https://myitguides.com/CKAD-exam-questions
