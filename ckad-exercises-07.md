@@ -112,11 +112,11 @@ _test_
 
 `k create -f np.txt`
 
-`k -n tensor exec -it web1 -- curl <ip web2>` << should connect 
+`k -n tensor exec -it web1 -- curl <ip web2>` _<< should connect_
 
-`k -n tensor exec -it web2 -- curl <ip web1>` << should connect 
+`k -n tensor exec -it web2 -- curl <ip web1>` _<< should connect_
 
-`k -n tensor run test --rm -it --image=nginx -- sh` << should not (!) connect 
+`k -n tensor run test --rm -it --image=nginx -- sh` _<< should not (!) connect_
 
 `curl <IP pod>`
 
