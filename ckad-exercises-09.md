@@ -21,7 +21,11 @@ using `COOL_VARIABLE` as the name for the environment variable inside the pod.
 
 ## a2
 
-``
+`kubectl create secret generic another-secret --from-literal=key1=value4`
+
+`k get secrets -oyaml`
+
+
 
 # q1
 
