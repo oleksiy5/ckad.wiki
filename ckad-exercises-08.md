@@ -76,5 +76,33 @@ Create a `pod` with the following characteristics, and leave it running when com
 
 `k -n web run cache --image=lfccncf/redis:3.2 --port=6379`
 
+# q4
+
+_setup env_
+
+`k create ns glob`
+
+You have been tasked with scaling an existing deployment for availability, and creating a service to expose the deployment within your infrastructure. 
+
+_Task_
+
+Start with the deployment named `country` which has already been deployed to the namespace `glob`. Edit it to:
+
+/1/ Add the func=webFrontEnd key/value label to the pod template metadata to identify the pod for the service definition
+
+/2/ Have `4` replicas
+
+Next, create ana deploy in namespace `glob` a service that accomplishes the following:
+
+/1/ Exposes the service on TCP port `8080`
+
+/2/ is mapped to me pods defined by the specification of `country`
+
+/3/ Is of type NodePort
+
+/4/ Has a name of `russia`
+
+## a4
+
 .........................
 https://www.dumpsolutions.com/CKAD-dumps/
