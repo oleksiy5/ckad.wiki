@@ -137,18 +137,7 @@ To facilitate this, perform the following tasks:
 
 ## a5
 
-`k get nodes`
-
-`k debug node/ubuntu -it --image=ubuntu`
-
-> cat > index.html
->
-> [enter]
->
-> acc=fin
->
-> [enter] [ctrl+c]
-
+[pv.txt](https://github.com/oleksiy5/ckad/files/10357320/pv.txt)
 
 
 
