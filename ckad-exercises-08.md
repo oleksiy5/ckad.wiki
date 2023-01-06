@@ -82,7 +82,7 @@ _setup env_
 
 `k create ns glob`
 
-`k -n glob create deploy/country --image=nginx`
+`k -n glob create deployment country --image=nginx`
 
 You have been tasked with scaling an existing deployment for availability, and creating a service to expose the deployment within your infrastructure. 
 
