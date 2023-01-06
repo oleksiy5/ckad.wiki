@@ -52,5 +52,29 @@ Create a new deployment for running `nginx` with the following parameters:
 
 [dep.txt](https://github.com/oleksiy5/ckad/files/10357002/dep.txt)
 
+# q3
+
+_setup env_
+
+`k create ns web`
+
+A web application requires a specific version of redis to be used as a cache. 
+
+_Task_
+
+Create a `pod` with the following characteristics, and leave it running when complete:
+
+/1/ The pod must run in the `web` namespace. The namespace has already been created.
+
+/2/ The name of the pod should be `cache`.
+
+/3/ Use the lfccncf/redis image with the `3.2` tag
+
+/4/ Expose port `6379`
+
+## a3
+
+`k -n web run cache --image=lfccncf/redis:3.2 --port=6379`
+
 .........................
 https://www.dumpsolutions.com/CKAD-dumps/
