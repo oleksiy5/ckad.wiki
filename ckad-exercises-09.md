@@ -36,7 +36,7 @@ k exec -it nginx-secret -- printenv | grep -i cool
 
 
 
-# q1
+# qXX
 
 A container with in the `poller` pod is hard-coded to connect the `nginxsvc` service on port `90`. As this port changes to `5050` an additional container needs to be added to the `poller` pod which adapts the container to connect to this new port. This should be realized as an `ambassador` container with in the pod.
 
@@ -49,7 +49,7 @@ _Task_
 [service](https://kubernetes.io/docs/concepts/services-networking/service/)
 [expose](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#expose)
 
-## a1
+## aXXX
 
 Explanation:
 Solution: 
