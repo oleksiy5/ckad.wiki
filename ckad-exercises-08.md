@@ -143,7 +143,7 @@ To facilitate this, perform the following tasks:
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10357347/pod.txt)
 
-
+https://docs.kubermatic.com/kubermatic/v2.21/tutorials-howtos/manage-workers-node/ssh-access-to-worker-node/
 << to do how to log on node and add file
 
 .........................
