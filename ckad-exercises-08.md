@@ -112,6 +112,9 @@ Next, create and deploy in namespace `glob` a service that accomplishes the foll
 
 `k -n glob scale deploy/country --replicas=4`
 
+`k -n glob expose deployment country --name=russia --port=8080 --type=NodePort`
+
+`k -n glob get svc`
 
 .........................
 https://www.dumpsolutions.com/CKAD-dumps/
