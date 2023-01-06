@@ -120,19 +120,19 @@ Next, create and deploy in namespace `glob` a service that accomplishes the foll
 
 _setup_
 
-A project that you are working on has a requirementfor persistent data to be available. 
+A project that you are working on has a requirement for persistent data to be available. 
 
 _Task_
 
 To facilitate this, perform the following tasks:
 
-/1/ Create a file on node `ubuntu` (_or your_) at `/opt/index.html` with the content `acc=fin`
+/1/ Create a file on node `ubuntu` (_or your_) at `/opt/data/index.html` with the content `acc=fin`
 
-/2/ Create a PersistentVolume named `task-pv-volume` using `hostPath` and allocate `1Gi` to it, specifying that the volume is at `/opt/data` on the cluster's node. The configuration should specify the access mode of `ReadWriteOnce`. It should define the StorageClass name `exam` for the PersistentVolume , which will be used to bind PersistentVolumeClaim requests to this PersistenetVolume.
+/2/ Create a PersistentVolume named `ptask-pv-volume` using `hostPath` and allocate `1Gi` to it, specifying that the volume is at `/opt/data` on the cluster's node. The configuration should specify the access mode of `ReadWriteOnce`. It should define the StorageClass name `exam` for the PersistentVolume , which will be used to bind PersistentVolumeClaim requests to this PersistenetVolume.
 
 /3/ Create a PefsissentVolumeClaim named `task-pv-claim` that requests a volume of at least `100Mi` and specifies an access mode of `ReadWriteOnce`
 
-/4/ Create a pod that uses the PersistentVolmeClaim as a volume with a label `app: my-storage-app` mounting the resulting volume to a mountPath
+/4/ Create a pod called `mypod` that uses the PersistentVolmeClaim as a volume mounting the resulting volume to a mountPath
 `/usr/share/nginx/html` inside the pod.
 
 ## a5
@@ -152,8 +152,13 @@ To facilitate this, perform the following tasks:
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10357347/pod.txt)
 
-https://docs.kubermatic.com/kubermatic/v2.21/tutorials-howtos/manage-workers-node/ssh-access-to-worker-node/
-<< to do how to log on node and add file
+_test_
+
+`k exec -it mypod -- sh`
+
+`curl localhost`
+
 
 .........................
+next
 https://www.dumpsolutions.com/CKAD-dumps/
