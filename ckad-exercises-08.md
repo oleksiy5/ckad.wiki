@@ -137,7 +137,9 @@ To facilitate this, perform the following tasks:
 
 ## a5
 
-[pv.txt](https://github.com/oleksiy5/ckad/files/10357320/pv.txt)
+[pv.txt](https://github.com/oleksiy5/ckad/files/10357331/pv.txt)
+
+[pvc.txt](https://github.com/oleksiy5/ckad/files/10357332/pvc.txt)
 
 
 
