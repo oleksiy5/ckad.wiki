@@ -140,7 +140,17 @@ A deployment is falling on the cluster due to an incorrect image being specified
 
 `k get deploy --all-namespaces`
 
+`k get po --all-namespaces --field-selector status.phase!=Running,metadata.namespace!=kube-system`
 
+`k -n animal get deploy`
+
+`k -n animal describe deploy/hen | grep -C 1 -i image`
+
+`k -n animal describe deploy/hen | grep -C 1 -i image`
+
+`k -n animal describe deploy/hen | grep -C 5 -i container`
+
+`k -n animal set image deploy/hen nginy=nginx`
 
 
 
