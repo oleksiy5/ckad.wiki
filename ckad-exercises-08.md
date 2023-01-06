@@ -88,7 +88,7 @@ _Task_
 
 Start with the deployment named `country` which has already been deployed to the namespace `glob`. Edit it to:
 
-/1/ Add the func=webFrontEnd key/value label to the pod template metadata to identify the pod for the service definition
+/1/ Add the func=web key/value label to the pod template metadata to identify the pod for the service definition
 
 /2/ Have `4` replicas
 
