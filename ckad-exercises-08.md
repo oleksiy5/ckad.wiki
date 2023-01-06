@@ -141,7 +141,10 @@ To facilitate this, perform the following tasks:
 
 [pvc.txt](https://github.com/oleksiy5/ckad/files/10357332/pvc.txt)
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10357347/pod.txt)
 
+
+<< to do how to log on node and add file
 
 .........................
 https://www.dumpsolutions.com/CKAD-dumps/
