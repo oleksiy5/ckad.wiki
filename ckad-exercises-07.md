@@ -5,6 +5,8 @@
 
 [kubectl reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
+[kubernetes-api OnePage](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#configmap-v1-core)
+
 # tip
 
 `k describe pod/name | grep -C 5 -i request`
@@ -136,7 +138,9 @@ A deployment is falling on the cluster due to an incorrect image being specified
 
 ## a4
 
-..
+`k get deploy --all-namespaces`
+
+
 
 
 
