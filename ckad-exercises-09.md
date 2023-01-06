@@ -17,6 +17,8 @@ Task
 
 /2/ Add an HA proxy container named `haproxy` bound to port `90` to the `poller` pod and deploy the enhanced pod. Use the image `haproxy` and inject the configuration located at `/opt/KDMC00101/haproxy.cfg`, with a ConfigMap named `haproxy-config`, mounted into the container so that `haproxy.cfg` is available at /usr/local/etc/haproxy/haproxy.cfg. Ensure that you update the args of the poller container to connect to localhost instead of nginxsvc so that the connection is correctly proxied to the new service endpoint. You must not modify the port of the endpoint in poller's args . The spec file used to create the initial poller pod is available in /opt/KDMC00101/poller.yaml
 
+[service](https://kubernetes.io/docs/concepts/services-networking/service/)
+
 ## a1
 
 Explanation:
