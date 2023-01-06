@@ -152,6 +152,14 @@ A deployment is falling on the cluster due to an incorrect image being specified
 
 `k -n animal set image deploy/hen nginy=nginx`
 
+# q5
 
+Developers occasionally need to submit pods that run periodically.
+
+Follow the steps below to create a pod that will start at a predetermined time and which runs to completion only once each time it is started:
+/1/ Create a YAML formatted Kubernetes manifest `periodic.yaml` that runs the following shell command: `date` in a single `busybox` container. The command should run every `minute` and must complete within `22` seconds or be terminated by Kubernetes. The Cronjob namp and container name should both be `hello`.
+/2/ Create the resource in the above manifest and verify that the job executes successfully at least once 
+
+## a5
 
 https://myitguides.com/CKAD-exam-questions
