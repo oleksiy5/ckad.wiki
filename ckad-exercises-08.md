@@ -118,8 +118,6 @@ Next, create and deploy in namespace `glob` a service that accomplishes the foll
 
 # q5
 
-_setup_
-
 A project that you are working on has a requirement for persistent data to be available. 
 
 _Task_
@@ -157,8 +155,3 @@ _test_
 `k exec -it mypod -- sh`
 
 `curl localhost`
-
-
-.........................
-next
-https://www.dumpsolutions.com/CKAD-dumps/
