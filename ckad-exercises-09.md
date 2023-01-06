@@ -25,6 +25,15 @@ using `COOL_VARIABLE` as the name for the environment variable inside the pod.
 
 `k get secrets -oyaml`
 
+`k run nginx-secret --image=nginx --dry-run=client -oyaml > pod.txt`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10359531/pod.txt)
+
+`k create -f pod.txt`
+
+k exec -it nginx-secret -- printenv | grep -i cool
+
+
 
 
 # q1
