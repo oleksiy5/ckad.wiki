@@ -128,6 +128,10 @@ _help_
 
 _setup env_
 
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10356671/cmd.txt)
+
+`sh cmd.txt`
+
 A deployment is falling on the cluster due to an incorrect image being specified. Locate the deployment, and fix the problem.
 
 ## a4
