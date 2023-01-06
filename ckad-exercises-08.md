@@ -46,5 +46,11 @@ Create a new deployment for running `nginx` with the following parameters:
 
 > /4/ Set an environment variable of NGINX_PORT=8080 and also expose that port for the container above.
 
+## a2
+
+`k -n farm create deploy frontend --image=lfccncf/nginx:1.13.7 --replicas=4 --port=8080 --dry-run=client -oyaml > dep.txt`
+
+[dep.txt](https://github.com/oleksiy5/ckad/files/10357002/dep.txt)
+
 .........................
 https://www.dumpsolutions.com/CKAD-dumps/
