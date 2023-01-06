@@ -126,6 +126,10 @@ _help_
 
 # q4
 
+_setup env_
+
+A deployment is falling on the cluster due to an incorrect image being specified. Locate the deployment, and fix the problem.
+
 ## a4
 
 ..
