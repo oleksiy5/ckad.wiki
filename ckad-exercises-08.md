@@ -142,7 +142,11 @@ To facilitate this, perform the following tasks:
 `k debug node/ubuntu -it --image=ubuntu`
 
 > cat > index.html
+>
+> [enter]
+>
 > acc=fin
+>
 > [enter] [ctrl+c]
 
 
