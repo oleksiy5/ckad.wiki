@@ -21,13 +21,23 @@ _Task_
 From the pods running in namespace `stress` , write the name only of the pod that is consuming the most CPU to file /opt/KDOBG030l/pod.txt, which has
 already been created.
 
-## a2
+## a1
 
 `k top pods -n stress`
 
 `echo <pod name> > stress`
 
 
+# q2
+
+_setup env_
+
+Create a new deployment for running `nginx` with the following parameters:
+
+/1/ Run the deployment in the `farm` namespace. The namespace has already been created.
+/2/ Name the deployment `frontend` and configure with `4` replicas.
+/3/ Configure the pod with a container image of `lfccncf/nginx:1.13.7`
+/4/ Set an environment variable of NGINX_PORT=8080 and also expose that port for the container above.
 
 .........................
 https://www.dumpsolutions.com/CKAD-dumps/
