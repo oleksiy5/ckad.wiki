@@ -14,6 +14,19 @@
 
 # q1
 
+It is always useful to look at the resources your applications are consuming in a cluster. 
+
+_Task_
+
+From the pods running in namespace `stress` , write the name only of the pod that is consuming the most CPU to file /opt/KDOBG030l/pod.txt, which has
+already been created.
+
+## a2
+
+`k top pods -n stress`
+
+`echo <pod name> > stress`
+
 
 
 .........................
