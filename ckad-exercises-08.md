@@ -137,6 +137,15 @@ To facilitate this, perform the following tasks:
 
 ## a5
 
+`k get nodes`
+
+`ssh <node ip>`
+
+`cd opt`
+`mkdir data`
+`cat index.html`
+`acc=fin`
+
 [pv.txt](https://github.com/oleksiy5/ckad/files/10357331/pv.txt)
 
 [pvc.txt](https://github.com/oleksiy5/ckad/files/10357332/pvc.txt)
