@@ -56,7 +56,7 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 [log.txt](https://github.com/oleksiy5/ckad/files/10349304/log.txt)
 
-# q3 << to do test it is work
+# q3
 
 _setup env_
 
@@ -124,7 +124,9 @@ _help_
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
 
+# q4
 
+## a4
 
 ..
 
