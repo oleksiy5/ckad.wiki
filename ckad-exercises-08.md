@@ -32,6 +32,10 @@ already been created.
 
 _setup env_
 
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10356957/cmd.txt)
+
+`sh cmd.txt`
+
 Create a new deployment for running `nginx` with the following parameters:
 
 > /1/ Run the deployment in the `farm` namespace. The namespace has already been created.
