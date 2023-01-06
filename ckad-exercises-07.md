@@ -162,6 +162,8 @@ Follow the steps below to create a pod that will start at a predetermined time a
 
 ## a5
 
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10356815/cmd.txt)
+
 _help_
 
 [cron-jobs](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/)
