@@ -90,7 +90,7 @@ _Task_
 
 Start with the deployment named `country` which has already been deployed to the namespace `glob`. Edit it to:
 
-/1/ Add the func=web key/value label to the pod template metadata to identify the pod for the service definition
+/1/ Add the `func=web` key/value label to the pod template metadata to identify the pod for the service definition
 
 /2/ Have `4` replicas
 
@@ -105,6 +105,11 @@ Next, create and deploy in namespace `glob` a service that accomplishes the foll
 /4/ Has a name of `russia`
 
 ## a4
+
+`k -n glob set label deploy/country func=web`
+
+`k -n glob scale deploy/country --replicas=4`
+
 
 .........................
 https://www.dumpsolutions.com/CKAD-dumps/
