@@ -126,7 +126,7 @@ _Task_
 
 To facilitate this, perform the following tasks:
 
-/1/ Create a file on node `ubuntu` (_or your_) at `/opt/data/index.html` with the content `acct=finance`
+/1/ Create a file on node `ubuntu` (_or your_) at `/opt/index.html` with the content `acc=fin`
 
 /2/ Create a PersistentVolume named `task-pv-volume` using `hostPath` and allocate `1Gi` to it, specifying that the volume is at `/opt/data` on the cluster's node. The configuration should specify the access mode of `ReadWriteOnce`. It should define the StorageClass name `exam` for the PersistentVolume , which will be used to bind PersistentVolumeClaim requests to this PersistenetVolume.
 
@@ -136,6 +136,17 @@ To facilitate this, perform the following tasks:
 `/usr/share/nginx/html` inside the pod.
 
 ## a5
+
+`k get nodes`
+
+`k debug node/ubuntu -it --image=ubuntu`
+
+> cat > index.html
+> acc=fin
+> [enter] [ctrl+c]
+
+
+
 
 .........................
 https://www.dumpsolutions.com/CKAD-dumps/
