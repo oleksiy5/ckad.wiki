@@ -106,7 +106,9 @@ Next, create and deploy in namespace `glob` a service that accomplishes the foll
 
 ## a4
 
-`k -n glob set label deploy/country func=web`
+`k -n glob label deploy/country func=web`
+
+`k -n glob get deploy --show-labels`
 
 `k -n glob scale deploy/country --replicas=4`
 
