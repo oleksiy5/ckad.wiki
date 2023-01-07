@@ -133,8 +133,3 @@ _help_
 > `.spec.strategy.rollingUpdate.maxUnavailable` is an optional field that specifies the maximum number of Pods that can be unavailable during the update process. 
 
 > `.spec.strategy.rollingUpdate.maxSurge` is an optional field that specifies the maximum number of Pods that can be created over the desired number of Pods.
-
-..
-.........................
-next
-https://www.dumpsolutions.com/CKAD-dumps/
