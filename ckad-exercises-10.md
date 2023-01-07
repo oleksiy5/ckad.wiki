@@ -118,6 +118,8 @@ restartPolicy: `Never`
 
 > restartPolicy: Never
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10365654/pod.txt)
+
 _help_
 
 [job cmd](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-job-em-)
