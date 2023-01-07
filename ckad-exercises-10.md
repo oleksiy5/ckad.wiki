@@ -112,6 +112,12 @@ restartPolicy: `Never`
 
 `kubectl create job ws --image=docker/whalesay --dry-run=client -oyaml -- cowsay "Talk to me K8S!" > j.txt`
 
+> completions: 10
+
+> backoffLimit: 5
+
+> restartPolicy: Never
+
 _help_
 
 [job cmd](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-job-em-)
