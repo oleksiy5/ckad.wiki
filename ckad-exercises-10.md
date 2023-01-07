@@ -99,6 +99,7 @@ Create a new pod called `ng10` in the `default` ns with the image `nginx`. Add `
 >       periodSeconds: 60
 
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10365633/pod.txt)
 
 
 ..
