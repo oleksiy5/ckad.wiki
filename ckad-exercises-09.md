@@ -82,6 +82,7 @@ Please complete the following:
 
 ## a3
 
+`k set image deploy/tmp nginx=lfccncf/nginx:1.13`
 
 # qXX
 
