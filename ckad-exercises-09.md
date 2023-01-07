@@ -134,76 +134,7 @@ _help_
 
 > `.spec.strategy.rollingUpdate.maxSurge` is an optional field that specifies the maximum number of Pods that can be created over the desired number of Pods.
 
-
-# qXX
-
-A container with in the `poller` pod is hard-coded to connect the `nginxsvc` service on port `90`. As this port changes to `5050` an additional container needs to be added to the `poller` pod which adapts the container to connect to this new port. This should be realized as an `ambassador` container with in the pod.
-
-_Task_
-
-/1/ Update the `nginxsvc` service to serve on port `5050`.
-
-/2/ Add an HA proxy container named `haproxy` bound to port `90` to the `poller` pod and deploy the enhanced pod. Use the image `haproxy` and inject the configuration located at `/opt/KDMC00101/haproxy.cfg`, with a ConfigMap named `haproxy-config`, mounted into the container so that `haproxy.cfg` is available at /usr/local/etc/haproxy/haproxy.cfg. Ensure that you update the args of the poller container to connect to localhost instead of nginxsvc so that the connection is correctly proxied to the new service endpoint. You must not modify the port of the endpoint in poller's args . The spec file used to create the initial poller pod is available in /opt/KDMC00101/poller.yaml
-
-[service](https://kubernetes.io/docs/concepts/services-networking/service/)
-[expose](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#expose)
-
-## aXXX
-
-Explanation:
-Solution: 
-apiVersion: apps/v1 
-kind: Deployment metadata:
-name: my-nginx spec:
-selector: 
-matchLabels: 
-run: my-nginx 
-replicas: 2 
-template: 
-metadata: labels:
-run: my-nginx 
-spec: containers:
-- name: my-nginx image: nginx ports:
-- containerPort: 90
-This makes it accessible from any node in your cluster. 
-Check the nodes the Pod is running on: kubectl apply -f ./run-my-nginx.yaml
-kubectl get pods -lrun=my-nginx -o wide
-
-NAME READY STATUS RESTARTS AGE IP NODE
-my-nginx-3800858182-jr4a2 1/1 Running 0 13s 10.244.3.4 kubernetes-minion-905m
-my-nginx-3800858182-kna2y 1/1 Running 0 13s 10.244.2.5 kubernetes-minion-ljyd Check your pods' IPs:
-kubectl get pods -lrun=my-nginx -o yaml | grep podIP podIP: 10.244.3.4
-podIP: 10.244.2.5
-
-
-
-
-
-# q5
-
-Context
-You have been tasked with scaling an existing deployment for availability, and creating a service to expose the deployment within your infrastructure. Task
-Start with the deployment named kdsn00101-deployment which has already been deployed to the namespace kdsn00101 . Edit it to:
-• Add the func=webFrontEndkey/value label to the pod template metadata to identify the pod for the service definition
-• Have 4 replicas
-
-Next, create ana deploy in namespace kdsn00l01 a service that accomplishes the following:
-• Exposes the service on TCP port 8080
-• is mapped to me pods defined by the specification of kdsn00l01-deployment
-• Is of type NodePort
-• Has a name of cherry
-
-
-
-
-
-
-
 ..
 .........................
 next
 https://www.dumpsolutions.com/CKAD-dumps/
-
-now [Linux Foundation Transcender CKAD vce 2022-Dec-12 By Jerry 12](https://www.dumpsolutions.com/Linux%20Foundation-dumps/linux.foundation.transcender.ckad.vce.2022-dec-12.by.jerry.12q.vce.pdf.html)
-log
-[Linux Foundation Certshared CKAD vce 2022-Dec-21 By Porter 25q](https://www.dumpsolutions.com/Linux%20Foundation-dumps/linux.foundation.certshared.ckad.vce.2022-dec-21.by.porter.25q.vce.pdf.html)
