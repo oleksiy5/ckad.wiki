@@ -38,17 +38,17 @@ k exec -it nginx-secret -- printenv | grep -i cool
 
 _setup env_
 
-sa
+`k create ns prod`
 
-ns with sa
+`k -n prod create sa sa-prod`
 
-deploy
+`k create deployment app-deploy --image=nginx`
 
 Your application’s namespace requires a specific service account to be used.
 
 Task
 
-Update the `app-deploy` in the `prod` namespace to run as the restricted serviceservice account. The service account has already been created.
+Update the `app-deploy` in the `prod` namespace to run as the restricted serviceservice account. The service account has already been created in `prod` namespace.
 
 # a2
 
