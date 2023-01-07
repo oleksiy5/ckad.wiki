@@ -89,6 +89,13 @@ Please complete the following:
 
 ## a3
 
+`k edit deploy/app-deploy`
+
+>   strategy:                                
+>     rollingUpdate:            
+>       maxSurge: 5%           
+>       maxUnavailable: 2% 
+
 `k set image deploy/tmp nginx=lfccncf/nginx:1.13`
 
 
