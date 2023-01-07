@@ -64,6 +64,22 @@ Update the `app-deploy` in the `prod` namespace to run as the restricted service
 
 > serviceAccountName: sa-prod
 
+
+# q3
+
+As a Kubernetes application developer you will often find yourself needing to update a running application. 
+
+_Task_
+
+Please complete the following:
+
+/1/ Update the `app-deploy` in the 'prod' namespace with a maxSurge of `5%` and a maxUnavailable of `2%` .
+/2/ Perform a rolling update of the `app-deploy`, changing the `lfccncf/nginx` image version to `1.13` .
+/3/ Rollback the `app-deploy` to the previous version.
+
+## a3
+
+
 # qXX
 
 A container with in the `poller` pod is hard-coded to connect the `nginxsvc` service on port `90`. As this port changes to `5050` an additional container needs to be added to the `poller` pod which adapts the container to connect to this new port. This should be realized as an `ambassador` container with in the pod.
@@ -108,17 +124,6 @@ podIP: 10.244.2.5
 
 
 
-# q4
-
-Developers occasionally need to submit pods that run periodically. Task
-Follow the steps below to create a pod that will start at a predetermined time and]which runs to completion
-only once each time it is started:
-• Create a YAML formatted Kubernetes manifest /opt/KDPD00301/periodic.yaml that runs the following shell command: date in a single busybox container. The
-command should run every minute and must complete within22seconds or be terminated oy Kubernetes. The Cronjob namp and container name should both be
-hello
-• Create the resource in the above manifest and verify that the job executes successfully at least once
-
-
 # q5
 
 Context
@@ -133,26 +138,8 @@ Next, create ana deploy in namespace kdsn00l01 a service that accomplishes the f
 • Is of type NodePort
 • Has a name of cherry
 
-# q6
-Context
-A project that you are working on has a requirementfor persistent data to be available. Task
-To facilitate this, perform the following tasks:
-• Create a file on node sk8s-node-0 at /opt/KDSP00101/data/index.html with the content Acct=Finance
-• Create a PersistentVolume named task-pv-volume using hostPath and allocate 1Gi to it, specifying that the volume is at /opt/KDSP00101/data on the cluster's
-node. The configuration should specify the access mode of ReadWriteOnce . It should define the StorageClass name exam for the PersistentVolume , which will
-be used to bind PersistentVolumeClaim requests to this PersistenetVolume.
-• Create a PefsissentVolumeClaim named task-pv-claim that requests a volume of at least100Mi and specifies an access mode of ReadWriteOnce
-• Create a pod that uses the PersistentVolmeClaim as a volume with a label app: my-storage-app mounting the resulting volume to a mountPath
-/usr/share/nginx/html inside the pod
 
 
-# q7
-Context
-As a Kubernetes application developer you will often find yourself needing to update a running application. Task
-Please complete the following:
-• Update theappdeployment in the kdpd00202 namespace with a maxSurge of5% and a maxUnavailable of2%
-• Perform a rolling update of the web1 deployment, changing the Ifccncf/ngmx image version to 1.13
-• Roll back theappdeployment to the previous version
 
 
 
