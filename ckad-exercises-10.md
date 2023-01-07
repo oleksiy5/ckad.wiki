@@ -84,11 +84,20 @@ _help_
 
 # q4
 
-Create a new pod called `ng10` in the `default` ns with the image `nginx`. Add livnessProbe to the container to restart it if the command `ls /var/www/html/probe` fails. This check should start after a delay of `10` s and run every `60` s.
-
-
+Create a new pod called `ng10` in the `default` ns with the image `nginx`. Add `livenessProbe` to the container to restart it if the command `ls /var/www/html/probe` fails. This check should start after a delay of `10` s and run every `60` s.
 
 ## a4
+
+`k run ng10 --image=nginx --dry-run=client -oyaml > pod.txt`
+
+>     livenessProbe:
+>       exec:
+>         command:
+>         - cat
+>         - /tmp/healthy
+>       initialDelaySeconds: 5
+>       periodSeconds: 5
+
 
 ..
 .........................
