@@ -52,6 +52,18 @@ Update the `app-deploy` in the `prod` namespace to run as the restricted service
 
 # a2
 
+`k -n prod get deploy`
+
+`k -n prod get sa`
+
+> name sa-prod
+
+`k explain deploy.spec.template.spec | grep -i serviceAccountName`
+
+`k -n prod edit deploy app-deploy`
+
+> serviceAccountName: sa-prod
+
 # qXX
 
 A container with in the `poller` pod is hard-coded to connect the `nginxsvc` service on port `90`. As this port changes to `5050` an additional container needs to be added to the `poller` pod which adapts the container to connect to this new port. This should be realized as an `ambassador` container with in the pod.
