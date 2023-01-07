@@ -54,6 +54,8 @@ _help_
 
 [taint](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#taint)
 
+[taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
+
 ..
 .........................
 next
