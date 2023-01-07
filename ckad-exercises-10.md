@@ -44,7 +44,11 @@ Create a pod called `al`, image `redis` with toleration to node `ubuntu`.
 
 `k describe nodes | grep -i taints`
 
+`k run al --image=redis --dry-run=client -oyaml > pod.txt`
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10365526/pod.txt)
+
+`k create -f pod.txt`
 
 _help_
 
