@@ -104,7 +104,17 @@ Please complete the following:
 
 `k get deploy/app-deploy -oyaml | grep -C 1 -i image:`
 
+>       containers:
+>       - image: lfccncf/nginx:1.13
+>         imagePullPolicy: IfNotPresent
 
+`k rollout undo deploy app-deploy`
+
+`k get deploy/app-deploy -oyaml | grep -C 1 -i image:`
+
+>       containers:
+>       - image: lfccncf/nginx:1.12.2-alpine
+>         imagePullPolicy: IfNotPresent
 
 _help_
 
