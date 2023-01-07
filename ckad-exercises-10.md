@@ -93,8 +93,8 @@ Create a new pod called `ng10` in the `default` ns with the image `nginx`. Add `
 >     livenessProbe:
 >       exec:
 >         command:
->         - cat
->         - /tmp/healthy
+>         - ls
+>         - /var/www/html/probe
 >       initialDelaySeconds: 10
 >       periodSeconds: 60
 
