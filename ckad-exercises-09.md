@@ -19,7 +19,7 @@ Task
 /2/ Start an nginx pod named `nginx-secret` using container image `nginx`, and add an environment variable exposing the value of the secret key `key1`,
 using `COOL_VARIABLE` as the name for the environment variable inside the pod.
 
-## a2
+## a1
 
 `kubectl create secret generic another-secret --from-literal=key1=value4`
 
@@ -34,7 +34,7 @@ using `COOL_VARIABLE` as the name for the environment variable inside the pod.
 k exec -it nginx-secret -- printenv | grep -i cool
 
 
-# q3
+# q2
 
 _setup env_
 
@@ -48,7 +48,7 @@ Your application’s namespace requires a specific service account to be used.
 
 Task
 
-Update the `app-deploy` in the `production` namespace to run as the restricted serviceservice account. The service account has already been created.
+Update the `app-deploy` in the `prod` namespace to run as the restricted serviceservice account. The service account has already been created.
 
 # a2
 
