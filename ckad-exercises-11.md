@@ -8,8 +8,11 @@
 
 [kubernetes-api OnePage](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#configmap-v1-core)
 
-# q1
+# ingress
 
+_help_
+
+[ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 
 ## a1
 
