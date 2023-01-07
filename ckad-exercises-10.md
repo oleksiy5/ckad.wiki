@@ -70,7 +70,7 @@ NodeAffinity:
 
 `k create deployment beta1 --image=nginx --replicas=3 --dry-run=client -oyaml > dep.txt`
 
-[dep.txt](https://github.com/oleksiy5/ckad/files/10365580/dep.txt)
+[dep.txt](https://github.com/oleksiy5/ckad/files/10365596/dep.txt)
 
 _help_
 
