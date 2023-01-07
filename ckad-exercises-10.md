@@ -10,6 +10,8 @@
 
 # q1
 
+Create a deployment called `web` with image `nginx`, label `tire:front` and `2` replicas. Expose deployment as a `NodePort` service with named `frontsvc`, port `80` and NodePort `30083`.
+
 ..
 .........................
 next
