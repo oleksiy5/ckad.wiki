@@ -14,11 +14,6 @@
 ## a1
 
 
-.........................
 
-.........................
 
-.........................
-next
-https://www.youtube.com/watch?v=Qz9vWRHzaE0
-https://www.dumpsolutions.com/CKAD-dumps/
+![obraz](https://user-images.githubusercontent.com/17309300/211137160-9776f657-7bbd-41c5-8460-f08e07fc0712.png)
