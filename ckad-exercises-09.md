@@ -96,7 +96,14 @@ Please complete the following:
 >       maxSurge: 5%           
 >       maxUnavailable: 2% 
 
-`k set image deploy/tmp nginx=lfccncf/nginx:1.13`
+`k get deploy/app-deploy -oyaml | grep -C 5 -i rollingUpdate`
+
+`k get deploy/app-deploy -oyaml | grep -C 1 -i image:`
+
+`k set image deploy/app-deploy nginx=lfccncf/nginx:1.13`
+
+`k get deploy/app-deploy -oyaml | grep -C 1 -i image:`
+
 
 
 _help_
