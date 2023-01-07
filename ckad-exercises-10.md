@@ -72,6 +72,12 @@ NodeAffinity:
 
 [dep.txt](https://github.com/oleksiy5/ckad/files/10365596/dep.txt)
 
+`k label node/ubuntu apptype=b`
+
+`k describe node/ubuntu | grep -i apptype=b`
+
+`k get po` _<< starting after label on node added because of affinity rules_
+
 _help_
 
 [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
