@@ -91,6 +91,19 @@ Please complete the following:
 
 `k set image deploy/tmp nginx=lfccncf/nginx:1.13`
 
+
+_help>
+
+> Strategy
+> `.spec.strategy` specifies the strategy used to replace old Pods by new ones. `.spec.strategy.type` can be `Recreate` or `RollingUpdate`. `RollingUpdate` is the default value.
+> Recreate Deployment
+> All existing Pods are killed before new ones are created when `.spec.strategy.type==Recreate`.
+> Rolling Update Deployment
+> The Deployment updates Pods in a rolling update fashion when `.spec.strategy.type==RollingUpdate`. You can specify `maxUnavailable` and `maxSurge` to control the rolling update process.
+> `.spec.strategy.rollingUpdate.maxUnavailable` is an optional field that specifies the maximum number of Pods that can be unavailable during the update process. 
+> `.spec.strategy.rollingUpdate.maxSurge` is an optional field that specifies the maximum number of Pods that can be created over the desired number of Pods.
+
+
 # qXX
 
 A container with in the `poller` pod is hard-coded to connect the `nginxsvc` service on port `90`. As this port changes to `5050` an additional container needs to be added to the `poller` pod which adapts the container to connect to this new port. This should be realized as an `ambassador` container with in the pod.
