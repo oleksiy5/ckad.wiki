@@ -22,25 +22,9 @@ Create a deployment called `web` with image `nginx`, label `tire:front` and `2` 
 
 `k expose deploy/web --name=frontsvc --port=80 --type=NodePort --dry-run=client -oyaml > svc.txt`
 
-> `apiVersion: v1`
-> `kind: Service`
-> `metadata:`
->   `creationTimestamp: null`
->   `labels:`
->     `app: web`
->     `tire: front`
->   `name: frontsvc`
-> `spec:`
->   `ports:`
->   `- port: 80`
->     `nodePort: 30083`
->     `protocol: TCP`
->     `targetPort: 80`
->   `selector:`
->     `app: web`
->   `type: NodePort`
-> `status:`
->   `loadBalancer: {}`
+[svc.txt](https://github.com/oleksiy5/ckad/files/10365502/svc.txt)
+
+
 ..
 .........................
 next
