@@ -36,6 +36,20 @@ Create a pod called `al`, image `redis` with toleration to node `ubuntu`.
 
 ## a2
 
+`k get nodes`
+
+> my node ubuntu
+
+`k taint nodes ubuntu apptype=al:NoSchedule`
+
+`k describe nodes | grep -i taints`
+
+
+
+_help_
+
+[taint](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#taint)
+
 ..
 .........................
 next
