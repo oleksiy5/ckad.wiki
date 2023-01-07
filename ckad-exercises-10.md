@@ -101,6 +101,16 @@ Create a new pod called `ng10` in the `default` ns with the image `nginx`. Add `
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10365633/pod.txt)
 
+# q5
+
+Create a job called `ws` wiht image `docker/whalesay` and command `cowsay Talk to me K8S!`. 
+completions: '10'
+backoffLimit: `6`
+restartPolicy: `Never`
+
+## a5
+
+``
 
 ..
 .........................
