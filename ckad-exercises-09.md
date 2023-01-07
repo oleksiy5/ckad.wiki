@@ -67,6 +67,13 @@ Update the `app-deploy` in the `prod` namespace to run as the restricted service
 
 # q3
 
+_setup_
+
+[cmd.txt](https://github.com/oleksiy5/ckad/files/10365379/cmd.txt)
+
+`sh cmd.txt`
+
+
 As a Kubernetes application developer you will often find yourself needing to update a running application. 
 
 _Task_
