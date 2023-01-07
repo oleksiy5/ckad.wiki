@@ -14,7 +14,19 @@ _help_
 
 [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 
-## a1
+# resourcequotas
+
+_help_
+
+[resource-quotas](https://kubernetes.io/docs/concepts/policy/resource-quotas/)
+
+# customresourcedefinitions
+
+[custom-resource-definitions](https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/)
+
+# hpa
+
+[hpa](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)
 
 
 to do << below scren doing it based on training
