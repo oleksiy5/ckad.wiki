@@ -42,7 +42,7 @@ _setup env_
 
 `k -n prod create sa sa-prod`
 
-`k create deployment app-deploy --image=nginx`
+`k -n prod create deployment app-deploy --image=nginx`
 
 Your application’s namespace requires a specific service account to be used.
 
