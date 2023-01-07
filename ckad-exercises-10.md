@@ -110,12 +110,13 @@ restartPolicy: `Never`
 
 ## a5
 
-` kubectl create job ws --image=docker/whalesay -- cowsay "Talk to me K8S!" --dry-run=client -oyaml > j.txt`
+`kubectl create job ws --image=docker/whalesay --dry-run=client -oyaml -- cowsay "Talk to me K8S!" > j.txt`
 
 _help_
 
-[job](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-job-em-)
+[job cmd](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-job-em-)
 
+[job](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
 ..
 .........................
 next
