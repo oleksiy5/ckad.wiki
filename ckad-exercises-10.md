@@ -95,8 +95,10 @@ Create a new pod called `ng10` in the `default` ns with the image `nginx`. Add `
 >         command:
 >         - cat
 >         - /tmp/healthy
->       initialDelaySeconds: 5
->       periodSeconds: 5
+>       initialDelaySeconds: 10
+>       periodSeconds: 60
+
+
 
 
 ..
