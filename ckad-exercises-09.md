@@ -34,7 +34,23 @@ using `COOL_VARIABLE` as the name for the environment variable inside the pod.
 k exec -it nginx-secret -- printenv | grep -i cool
 
 
+# q3
 
+_setup env_
+
+sa
+
+ns with sa
+
+deploy
+
+Your application’s namespace requires a specific service account to be used.
+
+Task
+
+Update the `app-deploy` in the `production` namespace to run as the restricted serviceservice account. The service account has already been created.
+
+# a2
 
 # qXX
 
@@ -79,10 +95,6 @@ podIP: 10.244.2.5
 
 
 
-# q3
-Your application’s namespace requires a specific service account to be used.
-Task
-Update the app-adeployment in theproductionnamespace to run as therestrictedserviceservice account. The service account has already been created.
 
 # q4
 
