@@ -14,9 +14,13 @@ Create a deployment called `web` with image `nginx`, label `tire:front` and `2` 
 
 ## a1
 
-`k create deploy web --image=nginx --labels=tire=front --replicas=2`
+`k create deploy web --image=nginx --replicas=2`
 
-`k expose deploy web --name=frontsvc --port=80 --node-port=30083 --type=NodePort`
+`k label deploy/web tire=front`
+
+`k describe deploy/web | grep -C 2 -i labels`
+
+`k expose deploy/web --name=frontsvc --port=30083 --target-port=80 --type=NodePort`
 
 ..
 .........................
