@@ -125,8 +125,3 @@ _help_
 [job cmd](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-job-em-)
 
 [job](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
-..
-.........................
-next
-https://www.youtube.com/watch?v=ANeK9cYZDwE
-https://www.dumpsolutions.com/CKAD-dumps/
