@@ -56,6 +56,14 @@ _help_
 
 [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
 
+# q3
+
+## a3
+
+_help_
+
+[assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
+
 ..
 .........................
 next
