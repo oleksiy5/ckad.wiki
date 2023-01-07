@@ -82,6 +82,14 @@ _help_
 
 [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
 
+# q4
+
+Create a new pod called `ng10` in the `default` ns with the image `nginx`. Add livnessProbe to the container to restart it if the command `ls /var/www/html/probe` fails. This check should start after a delay of `10` s and run every `60` s.
+
+
+
+## a4
+
 ..
 .........................
 next
