@@ -68,6 +68,10 @@ NodeAffinity:
 
 ## a3
 
+`k create deployment beta1 --image=nginx --replicas=3 --dry-run=client -oyaml > dep.txt`
+
+[dep.txt](https://github.com/oleksiy5/ckad/files/10365580/dep.txt)
+
 _help_
 
 [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
