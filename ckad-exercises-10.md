@@ -20,8 +20,27 @@ Create a deployment called `web` with image `nginx`, label `tire:front` and `2` 
 
 `k describe deploy/web | grep -C 2 -i labels`
 
-`k expose deploy/web --name=frontsvc --port=30083 --target-port=80 --type=NodePort`
+`k expose deploy/web --name=frontsvc --port=80 --type=NodePort --dry-run=client -oyaml > svc.txt`
 
+> `apiVersion: v1`
+> `kind: Service`
+> `metadata:`
+>   `creationTimestamp: null`
+>   `labels:`
+>     `app: web`
+>     `tire: front`
+>   `name: frontsvc`
+> `spec:`
+>   `ports:`
+>   `- port: 80`
+>     `nodePort: 30083`
+>     `protocol: TCP`
+>     `targetPort: 80`
+>   `selector:`
+>     `app: web`
+>   `type: NodePort`
+> `status:`
+>   `loadBalancer: {}`
 ..
 .........................
 next
