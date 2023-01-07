@@ -58,6 +58,14 @@ _help_
 
 # q3
 
+Apply a label type `apptype=b` to node `ubuntu` (_or your_). Create a new deployment called `beta` with image `nginx` and replicas `3`. Set Node Affinity to the deployment to place the POD's on `ubuntu` only.
+
+NodeAffinity:
+
+`requiredDuringSchedulingIgnoredDuringExecution`
+
+
+
 ## a3
 
 _help_
