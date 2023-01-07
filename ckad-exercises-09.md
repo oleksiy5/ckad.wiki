@@ -80,7 +80,7 @@ _Task_
 
 Please complete the following:
 
-/1/ Update the `app-deploy` in the `prod` namespace with a maxSurge of `5%` and a maxUnavailable of `2%` .
+/1/ Update the `app-deploy` in the `prod` namespace with a `maxSurge of 5%` and a `maxUnavailable of 2%` .
 
 /2/ Perform a rolling update of the `app-deploy`, changing the `lfccncf/nginx:1.12.2-alpine` image version to `1.13` .
 
