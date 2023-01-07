@@ -25,6 +25,17 @@ Create a deployment called `web` with image `nginx`, label `tire:front` and `2` 
 [svc.txt](https://github.com/oleksiy5/ckad/files/10365502/svc.txt)
 
 
+# q2
+
+Add a `taint` to the node `ubuntu` (_or your_) of the cluster. Use the specification below:
+
+key: `apptype`, value: `al` and effect: `NoSchedule`.
+
+Create a pod called `al`, image `redis` with toleration to node `ubuntu`.
+
+
+## a2
+
 ..
 .........................
 next
