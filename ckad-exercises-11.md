@@ -12,6 +12,12 @@
 
 `k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
 
+ech 'foo' > /usr/share/nginx/html/foo
+
+/usr/share/nginx/html/foo
+
+/usr/share/nginx/html/boo
+
 `k create deployment ng1 --image=nginx --replicas=3 --port=80`
 
 `k expose deployment ng1`
