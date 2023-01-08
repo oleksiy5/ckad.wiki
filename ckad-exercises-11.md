@@ -49,7 +49,7 @@ _test_
 
 > foo
 
-`http://ng1.localdev.me:8080/`
+`http://ng2.localdev.me:8080/`
 
 > boo
 
