@@ -29,6 +29,16 @@ _setup_
 
 _create ingress_
 
+[ingress.txt](https://github.com/oleksiy5/ckad/files/10367816/ingress.txt)
+
+
+_test_
+
+http://ng1.localdev.me:8080/
+
+http://ng1.localdev.me:8080/
+
+
 > kubectl create ingress NAME --rule=host/path=service:port[,tls[=secret]]
 
 > kubectl create ingress simple --rule="foo.com/bar=svc1:8080,tls=my-cert"
