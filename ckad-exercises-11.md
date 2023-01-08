@@ -10,6 +10,8 @@
 
 # ingress
 
+_setup_
+
 `k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
 
 [ng1.txt](https://github.com/oleksiy5/ckad/files/10367628/ng1.txt)
@@ -26,7 +28,11 @@
 
 `curl <ip svc>:<port>/boo`
 
+_create ingress_
 
+> kubectl create ingress NAME --rule=host/path=service:port[,tls[=secret]]
+
+> kubectl create ingress simple --rule="foo.com/bar=svc1:8080,tls=my-cert"
 
 _help_
 
