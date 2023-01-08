@@ -98,9 +98,19 @@ _help_
 
 # customresourcedefinitions
 
+[crd.txt](https://github.com/oleksiy5/ckad/files/10367904/crd.txt)
 
+[crontab.txt](https://github.com/oleksiy5/ckad/files/10367905/crontab.txt)
+
+`k get crontab`
+
+_help_
 
 [custom-resource-definitions](https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/)
+
+
+***
+
 
 # hpa
 
