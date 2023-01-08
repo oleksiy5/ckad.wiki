@@ -29,15 +29,29 @@ _setup_
 
 _create ingress_
 
+`kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.5.1/deploy/static/provider/cloud/deploy.yaml
+`
+
+`kubectl wait --namespace ingress-nginx \
+  --for=condition=ready pod \
+  --selector=app.kubernetes.io/component=controller \
+  --timeout=120s`
+
 [ingress.txt](https://github.com/oleksiy5/ckad/files/10367816/ingress.txt)
 
+`k create -f ingress.txt`
+
+`kubectl port-forward --namespace=ingress-nginx service/ingress-nginx-controller 8080:80`
 
 _test_
 
-http://ng1.localdev.me:8080/
+`http://ng1.localdev.me:8080/`
 
-http://ng1.localdev.me:8080/
+> foo
 
+`http://ng1.localdev.me:8080/`
+
+> boo
 
 > kubectl create ingress NAME --rule=host/path=service:port[,tls[=secret]]
 
@@ -48,11 +62,12 @@ http://ng1.localdev.me:8080/
 [ingress.txt](https://github.com/oleksiy5/ckad/files/10367768/ingress.txt)
 
 
-https://kubernetes.github.io/ingress-nginx/deploy/
-
-https://thenewstack.io/kubernetes-ingress-for-beginners/
 
 _help_
+
+[ingress-nginx/deploy](https://kubernetes.github.io/ingress-nginx/deploy/)
+
+[kubernetes-ingress-for-beginners](https://thenewstack.io/kubernetes-ingress-for-beginners/)
 
 ![obraz](https://user-images.githubusercontent.com/17309300/211177154-62af50ae-7a77-4d3e-a867-fa1ca88bf7a0.png)
 
