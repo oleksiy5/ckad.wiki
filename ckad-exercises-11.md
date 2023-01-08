@@ -11,6 +11,14 @@
 # ingress
 
 `k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
+        volumeMounts:
+          - name: mnt
+            mountPath: /usr/share/nginx/html/index.html
+            subPath: key1
+      volumes:
+      - name: mnt
+        configMap:
+          name: cm-ng
 
 ech 'foo' > /usr/share/nginx/html/foo
 
