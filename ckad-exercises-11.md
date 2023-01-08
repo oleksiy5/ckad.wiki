@@ -116,6 +116,14 @@ _help_
 
 # hpa
 
+Apply the autoscaling to this deployment with minimum `10` and maximum `20` replicas and target CPU of `85%` and verify `hpa` is created and replicas are increased to `10` from `1`.
+
+`k autoscale deploy webapp --min=10 --max=20 --cpu-percent=85`
+
+`kubectl get hpakubectl get pod -l app=webapp`
+
+_help_
+
 [hpa](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)
 
 
