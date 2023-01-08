@@ -18,7 +18,9 @@
 
 `k expose deployment ng2`
 
-`k get all`
+`k get svc`
+
+`curl <ip svc>:<port> | grep -i h1`
 
 
 
