@@ -20,6 +20,9 @@
 
 _help_
 
+![obraz](https://user-images.githubusercontent.com/17309300/211177154-62af50ae-7a77-4d3e-a867-fa1ca88bf7a0.png)
+
+
 [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 
 # resourcequotas
