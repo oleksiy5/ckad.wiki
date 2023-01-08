@@ -10,6 +10,14 @@
 
 # ingress
 
+`k create deployment ng1 --image=nginx --replicas=3 --port=80`
+
+`k expose deployment ng1`
+
+`k get all`
+
+
+
 _help_
 
 [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
