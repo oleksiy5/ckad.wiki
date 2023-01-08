@@ -9,30 +9,12 @@
 [kubernetes-api OnePage](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#configmap-v1-core)
 
 # ingress
+
 [ng1.txt](https://github.com/oleksiy5/ckad/files/10367628/ng1.txt)
+
 [ng2.txt](https://github.com/oleksiy5/ckad/files/10367632/ng2.txt)
 
-`k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
-        volumeMounts:
-          - name: mnt
-            mountPath: /usr/share/nginx/html/index.html
-            subPath: key1
-      volumes:
-      - name: mnt
-        configMap:
-          name: cm-ng
-
-ech 'foo' > /usr/share/nginx/html/foo
-
-/usr/share/nginx/html/foo
-
-/usr/share/nginx/html/boo
-
-`k create deployment ng1 --image=nginx --replicas=3 --port=80`
-
 `k expose deployment ng1`
-
-`k create deployment ng2 --image=nginx --replicas=3 --port=80`
 
 `k expose deployment ng2`
 
