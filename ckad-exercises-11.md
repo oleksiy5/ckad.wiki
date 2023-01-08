@@ -69,7 +69,21 @@ _help_
 
 [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 
+
+***
+
+
 # resourcequotas
+
+`k api-resources | grep -i resource`
+
+`k get quota`
+
+
+
+
+
+
 
 _help_
 
