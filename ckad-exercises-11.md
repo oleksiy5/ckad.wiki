@@ -14,6 +14,10 @@
 
 `k expose deployment ng1`
 
+`k create deployment ng2 --image=nginx --replicas=3 --port=80`
+
+`k expose deployment ng2`
+
 `k get all`
 
 
