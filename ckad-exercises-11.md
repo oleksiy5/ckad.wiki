@@ -10,6 +10,7 @@
 
 # ingress
 [ng1.txt](https://github.com/oleksiy5/ckad/files/10367628/ng1.txt)
+[ng2.txt](https://github.com/oleksiy5/ckad/files/10367632/ng2.txt)
 
 `k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
         volumeMounts:
