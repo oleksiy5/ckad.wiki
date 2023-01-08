@@ -14,9 +14,8 @@ _setup_
 
 `k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
 
-[ng1.txt](https://github.com/oleksiy5/ckad/files/10367628/ng1.txt)
-
-[ng2.txt](https://github.com/oleksiy5/ckad/files/10367632/ng2.txt)
+[ng2.txt](https://github.com/oleksiy5/ckad/files/10367727/ng2.txt)
+[ng1.txt](https://github.com/oleksiy5/ckad/files/10367728/ng1.txt)
 
 `k expose deploy ng1`
 
