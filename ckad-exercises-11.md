@@ -34,7 +34,7 @@ _create ingress_
 
 > kubectl create ingress simple --rule="foo.com/bar=svc1:8080,tls=my-cert"
 
-
+https://thenewstack.io/kubernetes-ingress-for-beginners/
 
 _help_
 
