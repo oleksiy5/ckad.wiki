@@ -118,9 +118,13 @@ _help_
 
 Apply the autoscaling to this deployment with minimum `10` and maximum `20` replicas and target CPU of `85%` and verify `hpa` is created and replicas are increased to `10` from `1`.
 
+`k create deployment webapp --image=nginx`
+
 `k autoscale deploy webapp --min=10 --max=20 --cpu-percent=85`
 
-`kubectl get hpakubectl get pod -l app=webapp`
+`kubectl get hpa`
+
+`kubectl get pod -l app=webapp`
 
 _help_
 
