@@ -14,11 +14,15 @@
 
 [ng2.txt](https://github.com/oleksiy5/ckad/files/10367632/ng2.txt)
 
-`k create deployment ng1 --image=nginx --replicas=3 --port=80`
+`k expose deploy ng1`
+
+`k expose deploy ng2`
 
 `k get svc`
 
-`curl <ip svc>:<port> | grep -i h1`
+`curl <ip svc>:<port>/foo`
+
+`curl <ip svc>:<port>/boo`
 
 
 
