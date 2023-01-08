@@ -23,9 +23,9 @@ _setup_
 
 `k get svc`
 
-`curl <ip svc>:<port>/foo`
+`curl <ip svc 1>:<port>` 
 
-`curl <ip svc>:<port>/boo`
+`curl <ip svc 2>:<port>`
 
 _create ingress_
 
