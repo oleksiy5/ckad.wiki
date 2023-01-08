@@ -53,17 +53,12 @@ _test_
 
 > boo
 
+
+_help_
+
 > kubectl create ingress NAME --rule=host/path=service:port[,tls[=secret]]
 
 > kubectl create ingress simple --rule="foo.com/bar=svc1:8080,tls=my-cert"
-
-[ingress-nginx/deploy](https://kubernetes.github.io/ingress-nginx/deploy/)
-
-[ingress.txt](https://github.com/oleksiy5/ckad/files/10367768/ingress.txt)
-
-
-
-_help_
 
 [ingress-nginx/deploy](https://kubernetes.github.io/ingress-nginx/deploy/)
 
