@@ -34,6 +34,30 @@ _create ingress_
 
 > kubectl create ingress simple --rule="foo.com/bar=svc1:8080,tls=my-cert"
 
+> apiVersion: networking.k8s.io/v1
+> kind: Ingress
+> metadata:
+>   name: simple-fanout-example
+> spec:
+>   rules:
+>   - host: foo.bar.com
+>     http:
+>       paths:
+>       - path: /foo
+>         pathType: Prefix
+>         backend:
+>           service:
+>             name: service1
+>             port:
+>               number: 4200
+>       - path: /bar
+>         pathType: Prefix
+>         backend:
+>           service:
+>             name: service2
+>             port:
+>               number: 8080
+
 _help_
 
 ![obraz](https://user-images.githubusercontent.com/17309300/211177154-62af50ae-7a77-4d3e-a867-fa1ca88bf7a0.png)
