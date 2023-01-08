@@ -10,7 +10,7 @@
 
 # ingress
 
-`k create deployment ng1 --image=nginx --replicas=3 --port=80`
+`k create deployment ng1 --image=nginx --replicas=3 --port=80 -- echo "foo" > /usr/share/nginx/html/foo`
 
 `k expose deployment ng1`
 
