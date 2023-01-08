@@ -32,7 +32,7 @@ _create ingress_
 > kubectl create ingress NAME --rule=host/path=service:port[,tls[=secret]]
 
 > kubectl create ingress simple --rule="foo.com/bar=svc1:8080,tls=my-cert"
-
+https://kubernetes.github.io/ingress-nginx/deploy/
 https://thenewstack.io/kubernetes-ingress-for-beginners/
 
 _help_
