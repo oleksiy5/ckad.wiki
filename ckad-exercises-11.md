@@ -79,6 +79,13 @@ _help_
 
 `k get quota`
 
+`k create priorityclass high`
+
+[quota.txt](https://github.com/oleksiy5/ckad/files/10367891/quota.txt)
+
+[pod-h.txt](https://github.com/oleksiy5/ckad/files/10367893/pod-h.txt)
+
+
 
 
 
