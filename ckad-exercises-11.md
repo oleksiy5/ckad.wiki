@@ -14,9 +14,7 @@
 
 [ng2.txt](https://github.com/oleksiy5/ckad/files/10367632/ng2.txt)
 
-`k expose deployment ng1`
-
-`k expose deployment ng2`
+`k create deployment ng1 --image=nginx --replicas=3 --port=80`
 
 `k get svc`
 
