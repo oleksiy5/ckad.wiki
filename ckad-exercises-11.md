@@ -10,7 +10,9 @@
 
 # ingress
 
-`k create deployment ng1 --image=nginx --replicas=3 --port=80 -- echo "foo" > /usr/share/nginx/html/foo`
+`k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
+
+`k create deployment ng1 --image=nginx --replicas=3 --port=80`
 
 `k expose deployment ng1`
 
