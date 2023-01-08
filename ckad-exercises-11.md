@@ -85,12 +85,7 @@ _help_
 
 [pod-h.txt](https://github.com/oleksiy5/ckad/files/10367893/pod-h.txt)
 
-
-
-
-
-
-
+`k get quota`
 
 _help_
 
