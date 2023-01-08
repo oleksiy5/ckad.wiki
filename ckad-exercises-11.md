@@ -9,6 +9,7 @@
 [kubernetes-api OnePage](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#configmap-v1-core)
 
 # ingress
+[ng1.txt](https://github.com/oleksiy5/ckad/files/10367628/ng1.txt)
 
 `k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
         volumeMounts:
