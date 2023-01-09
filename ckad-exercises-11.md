@@ -189,6 +189,15 @@ _help_
 
 # container command and argument
 
+`k run pod2 --image=nginx -- env`
+
+> spec:
+>   containers:
+>   - args:
+>     - env
+
+
+
 > sleep 1h
 
 > data
