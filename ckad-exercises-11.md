@@ -196,6 +196,10 @@ _help_
 > args: ["hi my ..."]
 
 
+> command: ["/bin/sh"]
+
+> args: ["-c", "while true; do echo hello; sleep 10;done"]
+
 
 > sleep 1h
 
