@@ -143,8 +143,11 @@ Create `sidecar` container based on following spec:
 - both containers should shared the same volume `/var/log/nginx` 
 
 
+[sc.txt](https://github.com/oleksiy5/ckad/files/10370278/sc.txt)
 
+`k exec -it webapp -c main-app -- sh`
 
+`k exec -it webapp -c sc-app -- sh`
 
 
 
