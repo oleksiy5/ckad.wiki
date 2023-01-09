@@ -150,6 +150,18 @@ Create `sidecar` container based on following spec:
 `k exec -it webapp -c sc-app -- sh`
 
 
+***
+
+# init-containers
+
+_A [Pod](https://kubernetes.io/docs/concepts/workloads/pods/) can have multiple containers running apps within it, but it can also have one or more init containers, which are run before the app containers are started.
+Init containers are exactly like regular containers, except:
+- Init containers always run to completion.
+- Each init container must complete successfully before the next one starts._
+
+_help_
+
+[init-containers](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/)
 
 to do << below scren doing it based on training
 
