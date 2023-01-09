@@ -185,6 +185,18 @@ _help_
 
 [ephemeral-volumes](https://kubernetes.io/docs/concepts/storage/ephemeral-volumes/)
 
+***
+
+# container command and argument
+
+sleep 1h
+data
+wget -o- <IP Address>
+wget -qO- <IP Address>
+echo "How are you" > file.log
+env
+printenv
+
 
 https://www.educba.com/kubernetes-emptydir/ <<emptyDit NEXT
 to do << below scren doing it based on training
