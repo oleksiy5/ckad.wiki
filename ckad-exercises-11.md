@@ -201,6 +201,8 @@ _help_
 > args: ["-c", "while true; do echo hello; sleep 10;done"]
 
 
+https://github.com/dgkanatsios/CKAD-exercises << todo exercises from this
+
 > sleep 1h
 
 > data
