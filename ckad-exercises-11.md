@@ -190,30 +190,48 @@ _help_
 # container command and argument
 
 > sleep 1h
+
 > data
+
 > wget -o- <IP Address>
+
 > wget -qO- <IP Address>
+
 > echo "How are you" > file.log
+
 > env
+
 > printenv
+
 > while true; do echo hello; sleep 10;done
+
 > pwd
+
 > cp fil1 file2
+
 > cp -r dir1 dir2
+
 > rm file
+
 > rm -r dir1
+
 > mkdir
+
 > touch new_file
+
 > ps
+
 > kill
+
 > ping
+
 > history
+
 > grep -i text
+
 > grep -C 5 -i text
-> curl ip
 
-
-
+> curl IP
 
 https://www.educba.com/kubernetes-emptydir/ <<emptyDit NEXT
 to do << below scren doing it based on training
