@@ -159,12 +159,15 @@ _Init containers are exactly like regular containers, except:_
 _- Init containers always run to completion._
 _- Each init container must complete successfully before the next one starts._
 
-[ic.txt](https://github.com/oleksiy5/ckad/files/10370339/ic.txt)
+Create main container with with two init containers:
 
+[ic.txt](https://github.com/oleksiy5/ckad/files/10370339/ic.txt)
 
 _help_
 
 [init-containers](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/)
+
+
 
 to do << below scren doing it based on training
 
