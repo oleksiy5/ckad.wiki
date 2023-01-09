@@ -114,7 +114,7 @@ _help_
 ***
 
 
-# hpa
+# horizontal-pod-autoscale (_hpa_)
 
 Apply the autoscaling to this deployment with minimum `10` and maximum `20` replicas and target CPU of `85%` and verify `hpa` is created and replicas are increased to `10` from `1`.
 
