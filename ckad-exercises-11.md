@@ -8,6 +8,10 @@
 
 [kubernetes-api OnePage](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#configmap-v1-core)
 
+# cover range
+
+![obraz](https://user-images.githubusercontent.com/17309300/211137160-9776f657-7bbd-41c5-8460-f08e07fc0712.png)
+
 ***
 
 # ingress
@@ -177,4 +181,4 @@ https://github.com/dgkanatsios/CKAD-exercises
 
 https://skillcertpro.com/product/certified-kubernetes-application-developer-ckad-exam-questions/ 
 
-![obraz](https://user-images.githubusercontent.com/17309300/211137160-9776f657-7bbd-41c5-8460-f08e07fc0712.png)
+
