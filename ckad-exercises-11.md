@@ -131,6 +131,23 @@ _help_
 [hpa](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)
 
 
+***
+
+# sidecar-container
+
+_Sidecar containers let you run two tightly coupled containers together. Sidecar containers are containers that are needed to run alongside the main container. The two containers share resources like pod storage and network interfaces. The sidecar containers can also share [storage volumes](https://kubernetes.io/docs/concepts/storage/volumes/) with the main containers, allowing the main containers to access the data in the sidecars. The main and sidecar containers also share the pod network, and the pod containers can communicate with each other on the same network using localhost or the pod’s IP, reducing latency between them. Sidecar containers allow you to enhance and extend the functionalities of the main container without having to modify its codebase. Additionally, the sidecar container application can be developed in a different language than that of the main container application, offering increased flexibility._
+
+Create `sidecar` container based on following spec:
+- main container called `main-app`, image `nginx`, 
+- saidcar container called `sc-app`, image `busybox`, command `"sh","-c","while true; do cat /var/log/nginx/access.log; sleep 30; done"`
+- both containers should shared the same volume `/var/log/nginx` 
+
+
+
+
+
+
+
 to do << below scren doing it based on training
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
