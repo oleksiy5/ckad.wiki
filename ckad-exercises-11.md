@@ -168,7 +168,7 @@ _help_
 [init-containers](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/)
 
 
-
+https://www.educba.com/kubernetes-emptydir/ <<emptyDit NEXT
 to do << below scren doing it based on training
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
