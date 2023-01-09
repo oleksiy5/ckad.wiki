@@ -189,12 +189,9 @@ _help_
 
 # container command and argument
 
-`k run pod2 --image=nginx -- env`
+[define-command-argument-container](https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/)
 
-> spec:
->   containers:
->   - args:
->     - env
+`k run pod2 --image=nginx -- env`
 
 
 
