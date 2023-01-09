@@ -191,19 +191,9 @@ _help_
 
 [define-command-argument-container](https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/)
 
-> apiVersion: v1
-> kind: Pod
-> metadata:
->   name: command-demo
->   labels:
->     purpose: demonstrate-command
-> spec:
->   containers:
->   - name: command-demo-container
->     image: debian
->     command: ["echo"]
->     args: ["hi my ..."]
->   restartPolicy: OnFailure
+> command: ["echo"]
+> 
+> args: ["hi my ..."]
 
 
 
