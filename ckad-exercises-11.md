@@ -368,7 +368,10 @@ or
 ***
 
 > Annotate pods nginx1, nginx2, nginx3 with "description='my description'" value
-show
+
+`k annotate po nginx{1..3} description='my description'`
+
+`k describe po nginx{1..3} | grep -i  description`
 
 
 > Check the annotations for pod nginx1
