@@ -489,6 +489,7 @@ or
 
 [dep.txt](https://github.com/oleksiy5/ckad/files/10380641/dep.txt)
 
+[dep2.txt](https://github.com/oleksiy5/ckad/files/10380675/dep2.txt)
 
 
 
