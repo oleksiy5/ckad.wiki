@@ -296,6 +296,35 @@ _help_
 
 > These rules are valid for both node and pod affinity and can be configured using the respective affinity fields. Below are example rules to demonstrate this configuration method.
 
+***
+
+> Create 3 pods with names nginx1,nginx2,nginx3. All of them should have the label app=v1
+
+show
+
+> Show all labels of the pods
+show
+> Change the labels of pod 'nginx2' to be app=v2
+show
+> Get the label 'app' for the pods (show a column with APP labels)
+show
+> Get only the 'app=v2' pods
+show
+> Add a new label tier=web to all pods having 'app=v2' or 'app=v1' labels
+show
+> Add an annotation 'owner: marketing' to all pods having 'app=v2' label
+show
+> Remove the 'app' label from the pods we created before
+show
+> Create a pod that will be deployed to a Node that has the label 'accelerator=nvidia-tesla-p100'
+show
+> Annotate pods nginx1, nginx2, nginx3 with "description='my description'" value
+show
+> Check the annotations for pod nginx1
+show
+> Remove the annotations for these three pods
+show
+> Remove these pods to have a clean state in your cluster
 
 
 https://github.com/dgkanatsios/CKAD-exercises/blob/main/c.pod_design.md << todo exercises from this
