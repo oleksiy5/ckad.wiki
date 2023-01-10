@@ -543,9 +543,16 @@ or
 
 > Create the same job, make it run 5 times, one after the other. Verify its status and delete it
 
+`k create job busybox --image=busybox --dry-run=client -oyaml -- sh -c 'while true; do echo hello; sleep 10; done' > job.txt`
 
+`#Add job.spec.completions=5`
+
+[job.txt](https://github.com/oleksiy5/ckad/files/10381698/job.txt)
 
 > Create the same job, but make it run 5 parallel times
+
+[job.txt](https://github.com/oleksiy5/ckad/files/10381715/job.txt)
+
 
 
 > 
