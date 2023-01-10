@@ -505,13 +505,15 @@ or
 
 `k create job pi --image=perl:5.34 -- perl -Mbignum=bpi -wle 'print bpi(2000)'`
 
+
 > Wait till it's done, get the output
 
+`k logs <pod name>`
 
 
 > Create a job with the image busybox that executes the command 'echo hello;sleep 30;echo world'
 
-
+`k create job busybox --image=busybox  -- sh -c 'echo hello;sleep 30;echo world'`
 
 > Follow the logs for the pod (you'll wait for 30 seconds)
 
