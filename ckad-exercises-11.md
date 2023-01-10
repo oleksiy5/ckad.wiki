@@ -465,12 +465,23 @@ or
 
 > Update the image to nginx:1.19.9 and check that there's nothing going on, since we paused the rollout
 
+`k set image deploy/nginx nginx=nginx:1.19.9`
+
+`k rollout history deployment nginx`
 
 > Resume the rollout and check that the nginx:1.19.9 image has been applied
 
+`k rollout resume deployment nginx`
+
+`k rollout history deployment nginx`
 
 > Delete the deployment and the horizontal pod autoscaler you created
 
+`k delete deploy/nginx hpa/nginx`
+
+***
+
+# canary deployment
 
 > Implement canary deployment by running two instances of nginx marked as version=v1 and version=v2 so that the load is balanced at 75%-25% ratio
 
