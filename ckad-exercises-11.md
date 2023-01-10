@@ -487,11 +487,7 @@ or
 
 > Implement canary deployment by running two instances of nginx marked as version=v1 and version=v2 so that the load is balanced at 75%-25% ratio
 
-[svc.txt](https://github.com/oleksiy5/ckad/files/10380640/svc.txt)
-
-[dep.txt](https://github.com/oleksiy5/ckad/files/10380641/dep.txt)
-
-[dep2.txt](https://github.com/oleksiy5/ckad/files/10380675/dep2.txt)
+[dep1.txt](https://github.com/oleksiy5/ckad/files/10380855/dep1.txt)
 
 
 
