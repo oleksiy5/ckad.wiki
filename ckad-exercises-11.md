@@ -373,16 +373,25 @@ or
 
 `k describe po nginx{1..3} | grep -i  description`
 
+***
 
-> Check the annotations for pod nginx1
-show
+> Check the annotations for pod nginx1 nginx2 nginx3
 
+`k describe po nginx{1..3} | grep -i  description`
+
+***
 
 > Remove the annotations for these three pods
-show
 
+`k annotate po nginx{1..3} description-`
+
+`k describe po nginx{1..3} | grep -i  description`
+
+***
 
 > Remove these pods to have a clean state in your cluster
+
+`k delete po nginx{1..3}`
 
 
 
