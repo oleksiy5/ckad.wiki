@@ -397,17 +397,22 @@ or
 
 > Create a deployment with image nginx:1.18.0, called nginx, having 2 replicas, defining port 80 as the port that this container exposes (don't create a service for this deployment)
 
+`k create deployment nginx --image=nginx:1.18.0 --port=80 --replicas=2`
 
 > View the YAML of this deployment
 
+`k get deployments.apps/nginx -oyaml`
 
 > View the YAML of the replica set that was created by this deployment
 
+`k get rs -oyaml`
 
 > Get the YAML for one of the pods
 
+`k get po -oyaml`
 
 > Check how the deployment rollout is going
+
 
 > Update the nginx image to nginx:1.19.8
 
