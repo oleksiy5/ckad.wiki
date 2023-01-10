@@ -339,14 +339,21 @@ or
 
 > Add a new label tier=web to all pods having 'app=v2' or 'app=v1' labels
 
+`k label po -l "app in (v1, v2)" tire=web`
 
+***
 
 > Add an annotation 'owner: marketing' to all pods having 'app=v2' label
-show
 
+`k annotate po --selector=app=v2 owner=marketing`
+
+`k describe po --selector=app=v2 | grep -i owner`
+
+***
 
 > Remove the 'app' label from the pods we created before
-show
+
+`k label po nginx{1..3} app-`
 
 
 > Create a pod that will be deployed to a Node that has the label 'accelerator=nvidia-tesla-p100'
