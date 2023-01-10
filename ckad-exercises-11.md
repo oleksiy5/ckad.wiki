@@ -491,10 +491,11 @@ or
 
 [dep2.txt](https://github.com/oleksiy5/ckad/files/10381090/dep2.txt)
 
-k expose deployment dep1 --dry-run=client -oyaml > svc.txt
+`k expose deployment dep1 --dry-run=client -oyaml > svc.txt`
 
 [svc.txt](https://github.com/oleksiy5/ckad/files/10381178/svc.txt)
 
+`while sleep 1; do curl <svc ip>; done`
 
 
 https://github.com/dgkanatsios/CKAD-exercises/blob/main/c.pod_design.md << todo exercises from this
