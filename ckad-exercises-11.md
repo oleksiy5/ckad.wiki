@@ -195,13 +195,10 @@ _help_
 > 
 > args: ["hi my ..."]
 
-
 > command: ["/bin/sh"]
-
+>
 > args: ["-c", "while true; do echo hello; sleep 10;done"]
 
-
-https://github.com/dgkanatsios/CKAD-exercises/blob/main/b.multi_container_pods.md << todo exercises from this
 
 > sleep 1h
 
@@ -246,6 +243,21 @@ https://github.com/dgkanatsios/CKAD-exercises/blob/main/b.multi_container_pods.m
 > grep -C 5 -i text
 
 > curl IP
+
+***
+
+> Create a Pod with two containers, both with image busybox and command "echo hello; sleep 3600". Connect to the second container and run 'ls'.
+
+`k run mypod --image=busybox --dry-run=client -oyaml -- sh -c "echo hello; sleep 3600" > pod.txt`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10378697/pod.txt)
+
+`k describe pod mypod | grep -C 2 -i 'Container ID'`
+
+
+
+https://github.com/dgkanatsios/CKAD-exercises/blob/main/b.multi_container_pods.md << todo exercises from this
+
 
 https://www.educba.com/kubernetes-emptydir/ <<emptyDit NEXT
 to do << below scren doing it based on training
