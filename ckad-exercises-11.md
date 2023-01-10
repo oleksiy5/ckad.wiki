@@ -277,8 +277,21 @@ _help_
 
 ***
 
+# node selectors, node affinities
 
-https://github.com/dgkanatsios/CKAD-exercises/blob/main/b.multi_container_pods.md << todo exercises from this
+> Pod scheduling is one of the most important aspects of Kubernetes cluster management. Kubernetes scheduling is the process of selecting a suitable node to run pods. To understand Kubernetes node affinity, you first need to understand the basics of Kubernetes scheduling created to automate the process of pod placement. [Kube-scheduler](https://kubernetes.io/docs/reference/command-line-tools-reference/kube-scheduler/) is the default scheduler in K8s, but administrators [can use custom schedulers](https://www.cncf.io/blog/2020/08/10/why-the-kubernetes-scheduler-is-not-enough-for-your-ai-workloads/), too. The most basic approach to scheduling is through the nodeSelector available in Kubernetes since version 1.0. With nodeSelector, users can define label-key value pairs in nodes and use these labels to match when scheduling pods.
+
+You can specify the nodeSelector in the PodSpec using a key-value pair. If the key-value pair matches exactly the label defined in the node, the pod will get matched to the specific node. You can use the following command to add labels to the nodes.
+
+`kubectl label nodes <node-name> <key>=<value>`
+
+> Using the nodeSelector is the recommended way to match pods with nodes for simple use cases in small Kubernetes clusters. However, this method quickly becomes inadequate to facilitate complex use cases and larger K8s clusters. With Kubernetes affinity, administrators gain greater control over the pod scheduling process.
+
+>There are two types of affinity: Kubernetes node affinity and Kubernetes pod affinity. Node affinity attracts pods to nodes, and pod affinity attracts pods to pods.
+
+
+
+https://github.com/dgkanatsios/CKAD-exercises/blob/main/c.pod_design.md << todo exercises from this
 
 
 https://www.educba.com/kubernetes-emptydir/ <<emptyDit NEXT
