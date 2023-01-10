@@ -319,9 +319,15 @@ _help_
 
 `k label --overwrite po/nginx2 app=v2`
 
+***
 
 > Get the label 'app' for the pods (show a column with APP labels)
-show
+
+`k get po -L app`
+
+or
+
+`k get po -label-columns=app`
 
 
 > Get only the 'app=v2' pods
