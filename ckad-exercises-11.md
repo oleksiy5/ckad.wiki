@@ -306,17 +306,18 @@ _help_
 
 `k run nginx3 --image=nginx --labels=app=v1`
 
-`k get po --show-labels`
 
-
-
+***
 
 > Show all labels of the pods
-show
 
+`k get po --show-labels`
+
+***
 
 > Change the labels of pod 'nginx2' to be app=v2
-show
+
+`k label --overwrite po/nginx2 app=v2`
 
 
 > Get the label 'app' for the pods (show a column with APP labels)
