@@ -515,19 +515,30 @@ or
 
 `k create job busybox --image=busybox  -- sh -c 'echo hello;sleep 30;echo world'`
 
+
 > Follow the logs for the pod (you'll wait for 30 seconds)
 
+`k create job busybox --image=busybox  -- sh -c 'echo hello;sleep 30;echo world'`
 
 
 > See the status of the job, describe it and see the logs
 
+`k logs busybox-4hfp6 -f`
 
 
 > Delete the job
 
+`k delete job busybox`
 
 
 > Create a job but ensure that it will be automatically terminated by kubernetes if it takes more than 30 seconds to execute
+
+`k create job busybox --image=busybox --dry-run=client -oyaml -- sh -c 'while true; do echo hello; sleep 10; done' > job.txt`
+
+`# Add job.spec.activeDeadlineSeconds=30`
+
+[job.txt](https://github.com/oleksiy5/ckad/files/10381642/job.txt)
+
 
 
 > Create the same job, make it run 5 times, one after the other. Verify its status and delete it
