@@ -559,7 +559,7 @@ or
 
 > Create a cron job with image busybox that runs on a schedule of "*/1 * * * *" and writes 'date; echo Hello from the Kubernetes cluster' to standard output
 
-`k create cronjob myjob --image=busybox --schedule="*/1 * * * *" -- date; echo Hello from the Kubernetes cluster'`
+`k create cronjob myjob --image=busybox --schedule="*/1 * * * *" -- sh -c 'date; echo Hello from the Kubernetes cluster'`
 
 > See its logs and delete it
 
