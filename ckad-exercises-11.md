@@ -559,13 +559,21 @@ or
 
 > Create a cron job with image busybox that runs on a schedule of "*/1 * * * *" and writes 'date; echo Hello from the Kubernetes cluster' to standard output
 
-
+`k create cronjob myjob --image=busybox --schedule="*/1 * * * *" -- date; echo Hello from the Kubernetes cluster'`
 
 > See its logs and delete it
 
+`k logs <pod> <container>`
+
+`k delete cj myjob`
 
 > Create the same cron job again, and watch the status. Once it ran, check which job ran by the created cron job. Check the log, and delete the cron job
 
+`kubectl get cj`
+`kubectl get jobs --w`
+`kubectl get po --show-labels`
+`kubectl logs <pod name>`
+`kubectl delete cj busybox`
 
 > Create a cron job with image busybox that runs every minute and writes 'date; echo Hello from the Kubernetes cluster' to standard output. The cron job should be terminated if it takes more than 17 seconds to start execution after its scheduled time (i.e. the job missed its scheduled time).
 
