@@ -254,6 +254,12 @@ _help_
 
 `k describe pod mypod | grep -C 2 -i 'Container ID'`
 
+`k exec mypod -c mypod2 -it -- ls`
+
+> or
+
+`k exec mypod -c mypod2 -it -- sh`
+
 
 
 https://github.com/dgkanatsios/CKAD-exercises/blob/main/b.multi_container_pods.md << todo exercises from this
