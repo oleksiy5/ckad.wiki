@@ -300,7 +300,16 @@ _help_
 
 > Create 3 pods with names nginx1,nginx2,nginx3. All of them should have the label app=v1
 
-show
+`k run nginx1 --image=nginx --labels=app=v1`
+
+`k run nginx2 --image=nginx --labels=app=v1`
+
+`k run nginx3 --image=nginx --labels=app=v1`
+
+`k get po --show-labels`
+
+
+
 
 > Show all labels of the pods
 show
