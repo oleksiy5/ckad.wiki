@@ -497,7 +497,44 @@ or
 
 `while sleep 1; do curl <svc ip>; done`
 
+***
 
+# jobs
+
+> Create a job named pi with image perl:5.34 that runs the command with arguments "perl -Mbignum=bpi -wle 'print bpi(2000)'"
+
+
+> Wait till it's done, get the output
+
+
+
+> Create a job with the image busybox that executes the command 'echo hello;sleep 30;echo world'
+
+
+
+> Follow the logs for the pod (you'll wait for 30 seconds)
+
+
+
+> See the status of the job, describe it and see the logs
+
+
+
+> Delete the job
+
+
+
+> Create a job but ensure that it will be automatically terminated by kubernetes if it takes more than 30 seconds to execute
+
+
+> Create the same job, make it run 5 times, one after the other. Verify its status and delete it
+
+
+
+> Create the same job, but make it run 5 parallel times
+
+
+> 
 https://github.com/dgkanatsios/CKAD-exercises/blob/main/c.pod_design.md << todo exercises from this
 
 
