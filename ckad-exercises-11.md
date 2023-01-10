@@ -413,36 +413,55 @@ or
 
 > Check how the deployment rollout is going
 
+'k rollout status deployment/nginx'
 
 > Update the nginx image to nginx:1.19.8
 
+`k describe deployments.apps/nginx | grep -C 4 -i container`
+
+`k set image deploy/nginx nginx=nginx:1.19.8`
 
 > Check the rollout history and confirm that the replicas are OK
 
+`k rollout history deployment/nginx`
 
 > Undo the latest rollout and verify that new pods have the old image (nginx:1.18.0)
 
+`k rollout undo deployment nginx`
+
+`k describe deployments.apps/nginx | grep -C 4 -i container`
 
 > Do an on purpose update of the deployment with a wrong image nginx:1.91
 
+`k set image deploy/nginx nginx=nginx:1.91`
 
 > Verify that something's wrong with the rollout
 
+`k rollout status deployment nginx`
 
 > Return the deployment to the second revision (number 2) and verify the image is nginx:1.19.8
 
+`k rollout undo deployment nginx --to-revision=2`
+
+`k describe deployments.apps/nginx | grep -C 4 -i container`
 
 > Check the details of the fourth revision (number 4)
 
+`k rollout history deployment nginx --revision=4`
 
 > Scale the deployment to 5 replicas
 
+`k scale deployment nginx --replicas=4`
 
 > Autoscale the deployment, pods between 5 and 10, targetting CPU utilization at 80%
 
+`k autoscale deployment/nginx --max=10 --min=5 --cpu-percent=80`
+
+`k get hpa nginx`
 
 > Pause the rollout of the deployment
 
+`k rollout pause deployment/nginx`
 
 > Update the image to nginx:1.19.9 and check that there's nothing going on, since we paused the rollout
 
