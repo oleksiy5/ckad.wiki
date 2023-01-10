@@ -355,10 +355,17 @@ or
 
 `k label po nginx{1..3} app-`
 
+***
 
 > Create a pod that will be deployed to a Node that has the label 'accelerator=nvidia-tesla-p100'
-show
 
+`kubectl label nodes <your-node-name> accelerator=nvidia-tesla-p100`
+
+`kubectl get nodes --show-labels`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10378994/pod.txt)
+
+***
 
 > Annotate pods nginx1, nginx2, nginx3 with "description='my description'" value
 show
