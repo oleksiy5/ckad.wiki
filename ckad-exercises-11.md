@@ -329,15 +329,16 @@ or
 
 `k get po -label-columns=app`
 
+***
 
 > Get only the 'app=v2' pods
 
+`k get po --selector app=v2`
 
-show
-
+***
 
 > Add a new label tier=web to all pods having 'app=v2' or 'app=v1' labels
-show
+
 
 
 > Add an annotation 'owner: marketing' to all pods having 'app=v2' label
