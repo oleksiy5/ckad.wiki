@@ -491,9 +491,9 @@ or
 
 [dep2.txt](https://github.com/oleksiy5/ckad/files/10381090/dep2.txt)
 
+k expose deployment dep1 --dry-run=client -oyaml > svc.txt
 
-
-
+[svc.txt](https://github.com/oleksiy5/ckad/files/10381178/svc.txt)
 
 
 
