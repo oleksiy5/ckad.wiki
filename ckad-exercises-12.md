@@ -131,7 +131,15 @@
  
 > Create a hostPath PersistentVolume named task-pv-volume with storage 10Gi, access modes ReadWriteOnce, storageClassName manual, and volume at /mnt/data and verify
 
+[pv.txt](https://github.com/oleksiy5/ckad/files/10390327/pv.txt)
 
+`k get pv`
+
+_help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/)
+
+>
+
+``
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
