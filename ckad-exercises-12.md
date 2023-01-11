@@ -81,8 +81,17 @@
 [pod.txt](https://github.com/oleksiy5/ckad/files/10388992/pod.txt)
 
 
-NEXT 
-> 37. Create 5 nginx pods in which two of them is labeled env=prod and three of them is labeled env=dev
+> Create 5 nginx pods in which two of them is labeled env=prod and three of them is labeled env=dev
+
+`k run p1 --image=nginx --labels=env=prod`
+
+`k run p2 --image=nginx --labels=env=prod`
+
+`k run p3 --image=nginx --labels=env=dev`
+
+`k run p4 --image=nginx --labels=env=dev`
+
+`k run p5 --image=nginx --labels=env=dev`
 
 ***
 
