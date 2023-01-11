@@ -18,6 +18,13 @@
 
 `kubectl get pods -o=jsonpath="{.items[*]['metadata.name', 'metadata.namespace']}"`
 
+> Create the nginx pod with version 1.17.4 and expose it on port 80
+
+'k run nginx --image=nginx:1.17.4 --restart=Never --port=80'
+
+> Change the Image version to 1.15-alpine for the pod you just created and verify the image version is updated
+
+`k set image pod/nginx nginx=nginx:1.15-alpine`
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
