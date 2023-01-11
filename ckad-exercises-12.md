@@ -148,9 +148,9 @@ _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/co
 `k run r --image=redis --dry-run=client -oyaml > r.txt`
 
 
-[r.txt](https://github.com/oleksiy5/ckad/files/10390398/r.txt) _ << ver. with pv and pvc_
+[r.txt](https://github.com/oleksiy5/ckad/files/10390398/r.txt) _ver. with pv and pvc_
 
-[r.txt](https://github.com/oleksiy5/ckad/files/10390442/r.txt) _ << ver. with emptyDir_
+[r.txt](https://github.com/oleksiy5/ckad/files/10390442/r.txt) _ver. with emptyDir_
 
 > sss
 
