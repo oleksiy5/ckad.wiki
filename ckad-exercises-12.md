@@ -147,7 +147,8 @@ _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/co
 
 'k run r --image=redis --dry-run=client -oyaml > r.txt'
 
-[r.txt](https://github.com/oleksiy5/ckad/files/10390398/r.txt)
+
+_with pv and pvc_ [r.txt](https://github.com/oleksiy5/ckad/files/10390398/r.txt)
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
