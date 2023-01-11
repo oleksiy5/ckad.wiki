@@ -121,6 +121,15 @@
 
 `k label nodes ubuntu nodeName=nginxnode`
 
+> Create a Pod that will be deployed on this node with the label nodeName=nginxnode
+
+`k run ng --image=nginx --dry-run=client -oyaml > ng.txt`
+
+`k explain pod.spec.nodeSelector`
+
+[ng.txt](https://github.com/oleksiy5/ckad/files/10389277/ng.txt)
+
+
 ***
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
