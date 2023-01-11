@@ -26,6 +26,13 @@
 
 `k set image pod/nginx nginx=nginx:1.15-alpine`
 
+> Change the Image version back to 1.17.1 for the pod you just updated and observe the changes
+
+`k get po/nginx -oyaml | grep -i 'image: ng'`
+
+`k set image pod/nginx nginx=nginx:1.17.1`
+
+`k get po/nginx -oyaml | grep -i 'image: ng'`
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
