@@ -42,6 +42,19 @@
 
 'k logs busybox -p'
 
+> Create a busybox pod and echo message ‘How are you’ and have it deleted immediately
+
+`k run busybox --image=nginx --restart=Never -it --rm -- echo "How are you"`
+
+> Create an nginx pod and list the pod with different levels of verbosity
+
+`k run nginx --image=nginx --restart=Never --port=80`
+
+`k get po nginx --v=7`
+
+`k get po nginx --v=8`
+
+`k get po nginx --v=9`
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
