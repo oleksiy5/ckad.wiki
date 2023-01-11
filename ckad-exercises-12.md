@@ -152,9 +152,13 @@ _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/co
 
 [r.txt](https://github.com/oleksiy5/ckad/files/10390442/r.txt) _ver. with emptyDir_
 
-> 105. List all the configmaps in the cluster
+> Create a configmap called myconfigmap with literal value appname=myapp
 
-`ss`
+`k create cm myconfigmap --from-literal=appname=myapp`
+
+> Create a file called config.txt with two values key1=value1 and key2=value2 and verify the file
+
+`k create cm my-cm --from-file=config.txt`
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
