@@ -78,6 +78,9 @@
 
 `k run busybox --image=busybox --port=80 --dry-run=client -oyaml -- sh -c 'cmd' > pod.txt`
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10388992/pod.txt)
+
+
 ***
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
