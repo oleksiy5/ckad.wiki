@@ -93,6 +93,10 @@
 
 `k run p5 --image=nginx --labels=env=dev`
 
+> Get the pods with label env=dev
+
+`k get po -l env=dev`
+
 ***
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
