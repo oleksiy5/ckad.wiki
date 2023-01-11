@@ -595,18 +595,3 @@ or
 `k explain cronjob.spec.jobTemplate.spec.activeDeadlineSeconds`
 
 [cj.txt](https://github.com/oleksiy5/ckad/files/10388698/cj.txt)
-
-> 
-https://github.com/dgkanatsios/CKAD-exercises/blob/main/c.pod_design.md << todo exercises from this
-
-
-https://www.educba.com/kubernetes-emptydir/ <<emptyDit NEXT
-to do << below scren doing it based on training
-
-https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
-
-https://github.com/dgkanatsios/CKAD-exercises
-
-https://skillcertpro.com/product/certified-kubernetes-application-developer-ckad-exam-questions/ 
-
-
