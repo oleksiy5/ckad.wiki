@@ -70,7 +70,9 @@
 
 [mp.txt](https://github.com/oleksiy5/ckad/files/10388933/mp.txt)
 
+> Show metrics of the above pod containers and puts them into the file.log and verify
 
+'k top pod busybox --containers > file.log'
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
