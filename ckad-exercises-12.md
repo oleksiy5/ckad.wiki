@@ -14,15 +14,7 @@
 
 ***
 
-# roles and roles bindings (RBAC)
 
-[Role-based access control (_RBAC_)](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)
-
-[role](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-role-em-)
-
-
-https://www.educba.com/kubernetes-emptydir/ <<emptyDit NEXT
-to do << below scren doing it based on training
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
