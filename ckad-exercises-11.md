@@ -581,6 +581,7 @@ or
 
 > Create a cron job with image busybox that runs every minute and writes 'date; echo Hello from the Kubernetes cluster' to standard output. The cron job should be terminated if it takes more than 17 seconds to start execution after its scheduled time (i.e. the job missed its scheduled time).
 
+`k create cronjob bb --image=busybox --image=busybox --schedule="*/1 * * * *" --dry-run=client -oyaml  -- sh -c "date; echo 'Hello from the Kubernetes cluster'" > cj.txt`
 
 > Create a cron job with image busybox that runs every minute and writes 'date; echo Hello from the Kubernetes cluster' to standard output. The cron job should be terminated if it successfully starts but takes more than 12 seconds to complete execution.
 
