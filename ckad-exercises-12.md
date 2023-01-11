@@ -60,6 +60,10 @@
 
 `k get po -o=custom-columns="POD_NAME:.metadata.name, CR_DATE:.metadata.creationTimestamp, IMAGE:.spec.containers[].image"`
 
+> List all the pods sorted by creation time
+
+`k get po --sort-by=.metadata.creationTimestamp --all-namespaces -o=custom-columns="NAME:.metadata.name,CR_DATE:.metadata.creationTimestamp"`
+
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
