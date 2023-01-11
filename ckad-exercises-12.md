@@ -113,6 +113,14 @@
 
 `k label pod -l env=uat env- --overwrite`
 
+> Let’s add the label app=nginx for all the pods and verify
+
+`k label po p{1..5} app=nginx`
+
+> Label the node (minikube if you are using) nodeName=nginxnode
+
+`k label nodes ubuntu nodeName=nginxnode`
+
 ***
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
