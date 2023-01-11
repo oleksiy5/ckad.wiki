@@ -137,9 +137,11 @@
 
 _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/)
 
->
+> Create a PersistentVolumeClaim of at least 3Gi storage and access mode ReadWriteOnce and verify status is Bound
 
-``
+[pvc.txt](https://github.com/oleksiy5/ckad/files/10390359/pvc.txt)
+
+`k get pvc`
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
