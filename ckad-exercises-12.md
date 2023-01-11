@@ -81,6 +81,9 @@
 [pod.txt](https://github.com/oleksiy5/ckad/files/10388992/pod.txt)
 
 
+NEXT 
+> 37. Create 5 nginx pods in which two of them is labeled env=prod and three of them is labeled env=dev
+
 ***
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
