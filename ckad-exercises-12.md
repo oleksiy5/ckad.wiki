@@ -156,10 +156,11 @@ _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/co
 
 `k create cm myconfigmap --from-literal=appname=myapp`
 
-> Create a file called config.txt with two values key1=value1 and key2=value2 and verify the file
+> Create a file called config.txt with two values key1=value1 and key2=value2 and verify the file. Create a configmap named keyvalcfgmap and read data from the file config.txt and verify that configmap is created correctly.
 
-`k create cm my-cm --from-file=config.txt`
+`k create cm keyvalcfgmap --from-file=config.txt`
 
+>  Create an nginx pod and load environment values from the above configmap keyvalcfgmap and exec into the pod and verify the environment variables and delete the pod.
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
