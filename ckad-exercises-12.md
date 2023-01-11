@@ -174,7 +174,7 @@ _help_ (configure-pod-configmap)[https://kubernetes.io/docs/tasks/configure-pod-
 
 `echo var1=val1 > file.env`
 
-`k create cm envcfgmap --from-file=file.env`
+`k create cm envcfgmap --from-env-file=file.env`
 
 > Create an nginx pod and load environment values from the above configmap envcfgmap and exec into the pod and verify the environment variables and delete the pod.
 
@@ -182,7 +182,11 @@ _help_ (configure-pod-configmap)[https://kubernetes.io/docs/tasks/configure-pod-
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10392250/p.txt)
 
-`k exec -it nginx -- printenv`
+_or_
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10392343/p.txt)
+
+`k exec -it nginx -- printenv | grep -i var1`
 
 
 
