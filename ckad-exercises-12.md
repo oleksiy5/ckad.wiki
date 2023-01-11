@@ -105,6 +105,9 @@
 
 `k get po -l "env in (dev, prod)"`
 
+> Change the label for pods from env=prod to env=uat and list all the pods to verify
+
+`k label pod -l env=prod env=uat --overwrite `
 
 ***
 
