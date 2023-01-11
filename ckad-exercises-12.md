@@ -145,7 +145,7 @@ _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/co
 
 > Create a Pod with an image Redis and configure a volume that lasts for the lifetime of the Pod
 
-'k run r --image=redis --dry-run=client -oyaml > r.txt'
+`k run r --image=redis --dry-run=client -oyaml > r.txt`
 
 
 _with pv and pvc_ [r.txt](https://github.com/oleksiy5/ckad/files/10390398/r.txt)
