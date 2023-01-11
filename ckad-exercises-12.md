@@ -56,6 +56,11 @@
 
 `k get po nginx --v=9`
 
+> List the nginx pod with custom columns POD_NAME and POD_STATUS
+
+`k get po -o=custom-columns="POD_NAME:.metadata.name, CR_DATE:.metadata.creationTimestamp, IMAGE:.spec.containers[].image"`
+
+
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
