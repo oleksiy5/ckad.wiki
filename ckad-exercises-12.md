@@ -107,7 +107,11 @@
 
 > Change the label for pods from env=prod to env=uat and list all the pods to verify
 
-`k label pod -l env=prod env=uat --overwrite `
+`k label pod -l env=prod env=uat --overwrite`
+
+> Remove the labels for the pods that has label env=uat
+
+`k label pod -l env=uat env- --overwrite`
 
 ***
 
