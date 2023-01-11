@@ -170,6 +170,14 @@ _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/co
 
 _help_ (configure-pod-configmap)[https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/]
 
+> Create an env file file.env with var1=val1 and create a configmap envcfgmap from this env file and verify the configmap.
+
+`echo var1=val1 > file.env`
+
+`k create cm envcfgmap --from-file=file.env`
+
+
+
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
 https://github.com/dgkanatsios/CKAD-exercises
