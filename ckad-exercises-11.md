@@ -588,6 +588,7 @@ or
 
 > Create a cron job with image busybox that runs every minute and writes 'date; echo Hello from the Kubernetes cluster' to standard output. The cron job should be terminated if it successfully starts but takes more than 12 seconds to complete execution.
 
+`k create cronjob bb2 --image=busybox --image=busybox --schedule="* * * * *" --dry-run=client -oyaml  -- sh -c "date; echo 'Hello from the Kubernetes cluster'" > cj.txt`
 
 > 
 https://github.com/dgkanatsios/CKAD-exercises/blob/main/c.pod_design.md << todo exercises from this
