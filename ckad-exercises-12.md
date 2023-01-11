@@ -176,6 +176,14 @@ _help_ (configure-pod-configmap)[https://kubernetes.io/docs/tasks/configure-pod-
 
 `k create cm envcfgmap --from-file=file.env`
 
+> Create an nginx pod and load environment values from the above configmap envcfgmap and exec into the pod and verify the environment variables and delete the pod.
+
+`k run nginx --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10392250/p.txt)
+
+`k exec -it nginx -- printenv`
+
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
