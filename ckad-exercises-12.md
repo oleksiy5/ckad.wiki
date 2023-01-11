@@ -34,6 +34,16 @@
 
 `k get po/nginx -oyaml | grep -i 'image: ng'`
 
+> Check the Image version without the describe command
+
+`k get po/nginx -o jsonpath='{.spec.containers[].image}'`
+
+> If pod crashed check the previous logs of the pod
+
+'k logs busybox -p'
+
+
+
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
 https://github.com/dgkanatsios/CKAD-exercises
