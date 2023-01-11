@@ -16,6 +16,9 @@
 
 # roles and roles bindings (RBAC)
 
+[Role-based access control (_RBAC_)](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)
+
+[role](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-role-em-)
 
 
 https://www.educba.com/kubernetes-emptydir/ <<emptyDit NEXT
