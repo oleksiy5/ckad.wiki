@@ -14,6 +14,10 @@
 
 ***
 
+> List all the pods showing name and namespace with a json path expression
+
+`kubectl get pods -o=jsonpath="{.items[*]['metadata.name', 'metadata.namespace']}"`
+
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
