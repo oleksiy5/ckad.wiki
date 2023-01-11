@@ -189,6 +189,8 @@ _or_
 `k exec -it nginx -- printenv | grep -i var1`
 
 
+>> trainign CM attach to pod
+>> 114. Create a configmap called cfgvolume with values var1=val1, var2=val2 and create an nginx pod with volume nginx-volume which reads data from this configmap cfgvolume and put it on the path /etc/cfg
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
