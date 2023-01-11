@@ -64,6 +64,12 @@
 
 `k get po --sort-by=.metadata.creationTimestamp --all-namespaces -o=custom-columns="NAME:.metadata.name,CR_DATE:.metadata.creationTimestamp"`
 
+> Create a Pod with three busy box containers with commands “ls; sleep 3600;”, “echo Hello World; sleep 3600;” and “echo this is the third container; sleep 3600” respectively and check the status.
+
+`k run busybox --image=busybox --dry-run=client  -oyaml  -- sh -c 'ls; sleep 3600' > mp.txt`
+
+[mp.txt](https://github.com/oleksiy5/ckad/files/10388933/mp.txt)
+
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
