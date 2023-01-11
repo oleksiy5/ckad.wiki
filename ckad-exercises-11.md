@@ -583,12 +583,18 @@ or
 
 `k create cronjob bb --image=busybox --image=busybox --schedule="*/1 * * * *" --dry-run=client -oyaml  -- sh -c "date; echo 'Hello from the Kubernetes cluster'" > cj.txt`
 
+`k explain cronjob.spec.startingDeadlineSeconds`
+
 [cj.txt](https://github.com/oleksiy5/ckad/files/10388668/cj.txt)
 
 
 > Create a cron job with image busybox that runs every minute and writes 'date; echo Hello from the Kubernetes cluster' to standard output. The cron job should be terminated if it successfully starts but takes more than 12 seconds to complete execution.
 
 `k create cronjob bb2 --image=busybox --image=busybox --schedule="* * * * *" --dry-run=client -oyaml  -- sh -c "date; echo 'Hello from the Kubernetes cluster'" > cj.txt`
+
+`k explain cronjob.spec.jobTemplate.spec.activeDeadlineSeconds`
+
+[cj.txt](https://github.com/oleksiy5/ckad/files/10388698/cj.txt)
 
 > 
 https://github.com/dgkanatsios/CKAD-exercises/blob/main/c.pod_design.md << todo exercises from this
