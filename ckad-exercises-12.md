@@ -152,7 +152,7 @@ _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/co
 
 [r.txt](https://github.com/oleksiy5/ckad/files/10390442/r.txt) _ver. with emptyDir_
 
-> sss
+> 105. List all the configmaps in the cluster
 
 `ss`
 
