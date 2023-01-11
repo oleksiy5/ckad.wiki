@@ -143,6 +143,13 @@ _help_ [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/co
 
 `k get pvc`
 
+> Create a Pod with an image Redis and configure a volume that lasts for the lifetime of the Pod
+
+'k run r --image=redis --dry-run=client -oyaml > r.txt'
+
+[r.txt](https://github.com/oleksiy5/ckad/files/10390398/r.txt)
+
+
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
 https://github.com/dgkanatsios/CKAD-exercises
