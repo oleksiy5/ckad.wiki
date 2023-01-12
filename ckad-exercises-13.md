@@ -9,7 +9,9 @@
 
 > Shedule a nginx pod on specific node using NodeName.
 
+`k explain pod.spec.nodeName`
 
+`k run ng --image=nginx --dry-run=client -oyaml`
 
 > Schedule a nginx pod based on node label using nodeSelector.
 
