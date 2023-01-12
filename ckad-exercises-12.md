@@ -257,10 +257,20 @@ _or_
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10398030/p.txt)
 
+`k exec -it nginx -- env | grep -i user`
+
+`k exec -it nginx -- env | grep -i pass`
+
+> Create an nginx pod which loads the secret as environment variables
+
+`k run nginx --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10398130/p.txt)
 
 `k exec -it nginx -- env | grep -i user`
 
 `k exec -it nginx -- env | grep -i pass`
+
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
