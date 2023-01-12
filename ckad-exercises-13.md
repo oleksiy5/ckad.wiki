@@ -172,7 +172,11 @@
 
 > Create a new service account with the name pvviewer-practice. Grant this Service account access to list all PersistentVolumes in the cluster by creating an appropriate cluster role called pvviewer-role-practice and ClusterRoleBinding called pvviewer-role-binding-practice
 
+`k create serviceaccount pvviewer-practice`
 
+to do read and undersand
+
+[rbac](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)
 
 ***
 
