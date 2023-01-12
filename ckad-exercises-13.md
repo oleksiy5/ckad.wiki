@@ -93,9 +93,13 @@
 
 > Create a secret called mysecret with values password=mypass and check its yaml.
 
+`k create secret generic mysecret --from-literal=password=mypass`
+
+`k get secrets mysecret -o yaml`
+
 > Create an nginx pod that mounts the secret mysecret in a volume on path /etc/foo.
 
-
+> 
 
 DO THAT
 https://github.com/StenlyTU/K8s-training-official
