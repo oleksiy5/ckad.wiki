@@ -347,7 +347,11 @@ _or_
 
 `k expose pod/my-nginx --port=80`
 
+> Create the service for this nginx pod with the pod selector app: my-nginx
 
+[s.txt](https://github.com/oleksiy5/ckad/files/10398773/s.txt)
+
+`k label po/my-nginx app=my-nginx`
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
