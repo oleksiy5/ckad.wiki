@@ -69,7 +69,17 @@
 
 > Create a configmap anotherone with values var6=val6 and var7=val7. Load this configmap as an env variables into a nginx-sec pod.
 
+`k create configmap anotherone --from-literal=var6=val6 --from-literal=var7=val7`
+
+`k run nginx-sec --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10400004/p.txt)
+
+`k exec nginx-sec -it -- env | grep -i var`
+
 > Create a configMap cmvolume with values var8=val8 and var9=val9. Load this as a volume inside an nginx-cm pod on path /etc/spartaa. Create the pod and 'ls' into the /etc/spartaa directory.
+
+
 
 > Create an nginx-requests pod with requests cpu=100m, memory=256Mi and limits cpu=200m, memory=512Mi.
 
