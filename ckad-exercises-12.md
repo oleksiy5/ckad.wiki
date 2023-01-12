@@ -271,6 +271,22 @@ _or_
 
 `k exec -it nginx -- env | grep -i pass`
 
+> Create a service account called admin.
+
+`k create serviceaccount admin`
+
+> Output the YAML file for the service account we just created.
+
+`k get sa admin -oyaml`
+
+> Create a busybox pod which executes this command sleep 3600 with the service account admin and verify.
+
+`explain pod.spec --recursive | grep -i serviceAccount`
+
+`k run busybox --image=busybox --dry-run=client -oyaml -- sh -c "sleep 3600" > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10398160/p.txt)
+
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
