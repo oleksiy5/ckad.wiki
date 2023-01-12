@@ -287,6 +287,13 @@ _or_
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10398160/p.txt)
 
+> Create an nginx pod with containerPort 80 and it should only receive traffic only it checks the endpoint / on port 80 and verify and delete the pod.
+
+`k run nginx --image=nginx --port=80 --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10398191/p.txt)
+
+> 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
