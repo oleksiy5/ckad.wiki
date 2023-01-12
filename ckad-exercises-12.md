@@ -315,6 +315,23 @@ _or_
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10398236/p.txt)
 
+> Create a busybox pod with this command “echo I am from busybox pod; sleep 3600;” and verify the logs.
+
+`k run busybox --image=busybox -- sh -c "echo I am from busybox pod; sleep 3600;"`
+
+`k logs busybox`
+
+> copy the logs of the above pod to the busybox-logs.txt and verify
+
+`k logs busybox > busybox-logs.txt`
+
+> List all the events sorted by timestamp and put them into file.log and verify
+
+`k get events -oyaml`
+
+`k get events --sort-by=.metadata.creationTimestamp > file.log`
+
+
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
