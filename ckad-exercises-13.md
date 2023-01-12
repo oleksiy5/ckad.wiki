@@ -59,6 +59,14 @@
 
 > Create a configMap called opt with value key5=val5. Create a new nginx-opt pod that loads the value from key key5 in an env variable called OPTIONS.
 
+`k create cm opt --from-literal=key5=val5`
+
+`k run nginx-opt --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10399945/p.txt)
+
+'k exec nginx-opt -it -- env | grep -i OPTIONS'
+
 > Create a configmap anotherone with values var6=val6 and var7=val7. Load this configmap as an env variables into a nginx-sec pod.
 
 > Create a configMap cmvolume with values var8=val8 and var9=val9. Load this as a volume inside an nginx-cm pod on path /etc/spartaa. Create the pod and 'ls' into the /etc/spartaa directory.
