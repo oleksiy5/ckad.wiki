@@ -105,6 +105,87 @@
 
 `k exec -it ng -- cat /etc/foo/password`
 
+***
+
+# Observability
+
+    > Get the list of nodes in JSON format and store it in a file.
+    show
+
+    > Get CPU/memory utilization for nodes.
+    show
+
+    > Create an nginx pod with a liveness probe that just runs the command ls. Check probe status.
+    show
+
+    > Create an nginx pod (that includes port 80) with an HTTP readinessProbe on path '/' on port 80.
+    show
+
+    > Use JSON PATH query to retrieve the osImages of all the nodes.
+    show
+
+***
+
+# Storage
+
+    > Create a PersistentVolume of 1Gi, called 'myvolume-practice'. Make it have accessMode of 'ReadWriteOnce' and 'ReadWriteMany', storageClassName 'normal', mounted on hostPath '/etc/foo'. List all PersistentVolume
+    show
+
+    > Create a PersistentVolumeClaim called 'mypvc-practice' requesting 400Mi with accessMode of 'ReadWriteOnce' and storageClassName of normal. Check the status of the PersistenVolume.
+    show
+
+    > Create a busybox pod with command 'sleep 3600'. Mount the PersistentVolumeClaim mypvc-practice to '/etc/foo'. Connect to the 'busybox' pod, and copy the '/etc/passwd' file to '/etc/foo/passwd'.
+    show
+
+    > Create a second pod which is identical with the one you just created (use different name). Connect to it and verify that '/etc/foo' contains the 'passwd' file. Delete the pods.
+    show
+
+***
+
+# Security
+
+    > Create busybox-user pod that runs sleep for 1 hour and has user ID set to 101. Check the UID from within the container.
+    show
+
+    > Create the YAML for an nginx pod that has capabilities "NET_ADMIN" and "SYS_TIME".
+    show
+
+    > Create a new service account with the name pvviewer-practice. Grant this Service account access to list all PersistentVolumes in the cluster by creating an appropriate cluster role called pvviewer-role-practice and ClusterRoleBinding called pvviewer-role-binding-practice
+    show
+
+***
+
+# Networking
+
+    > Create a pod with image nginx called nginx-1 and expose its port 80.
+    show
+
+    > Get service's ClusterIP, create a temp busybox-1 pod and 'hit' that IP with wget.
+    show
+
+    > Convert the ClusterIP to NodePort for the same service and find the NodePort. Hit the service(create temp busybox pod) using Node's IP and Port.
+    show
+
+    > Create an nginx-last deployment of 2 replicas, expose it via a ClusterIP service on port 80. Create a NetworkPolicy so that only pods with labels 'access: granted' can access the deployment.
+    show
+
+***
+
+# Challenging
+
+    > Create an nginx pod called nginx-resolver using image nginx, expose it internally with a service called nginx-resolver-service. Test that you are able to look up the service and pod names from within the cluster. Use the image: busybox:1.28 for dns lookup.
+    show
+
+    > List the InternalIP of all nodes of the cluster.
+    show
+
+    > Taint one worker node to be Unschedulable. Once done, create a pod called dev-redis with image redis:alpine to ensure workloads are not scheduled to the tainted node. Finally, create a new pod called prod-redis with image redis:alpine with toleration to be scheduled on the tainted node.
+
+    > Create a Pod called redis-storage with image redis:alpine with a Volume of type emptyDir that lasts for the life of the Pod. Use volumeMount with mountPath = /data/redis.
+
+    > Create a new deployment called nginx-deploy, with image nginx:1.16 and 1 replica. Record the version. Next upgrade the deployment to version 1.17 using rolling update. Make sure that the version upgrade is recorded in the resource annotation.
+
+
 DO THAT
 https://github.com/StenlyTU/K8s-training-official
 
