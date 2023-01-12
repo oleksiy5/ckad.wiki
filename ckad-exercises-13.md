@@ -79,7 +79,13 @@
 
 > Create a configMap cmvolume with values var8=val8 and var9=val9. Load this as a volume inside an nginx-cm pod on path /etc/spartaa. Create the pod and 'ls' into the /etc/spartaa directory.
 
+`k create cm cmvolume --from-literal=var8=val8 --from-literal=var9=val9`
 
+`k run nginx-cm --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10400045/p.txt)
+
+`k exec -it nginx-cm -- ls /etc/spartaa`
 
 > Create an nginx-requests pod with requests cpu=100m, memory=256Mi and limits cpu=200m, memory=512Mi.
 
