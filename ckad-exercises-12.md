@@ -217,7 +217,21 @@ _or_
 
 `k exec -it secbusybox -- id`
 
-> ..
+> Create pod with an nginx image and configure the pod with capabilities NET_ADMIN and SYS_TIME verify the capabilities
+
+`k run nginx --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10397936/p.txt)
+
+`kubectl exec -it nginx -- sh`
+
+`cd /proc/1`
+
+`cat status`
+
+> Create a Pod nginx and specify a memory request and a memory limit of 100Mi and 200Mi respectively.
+
+
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
