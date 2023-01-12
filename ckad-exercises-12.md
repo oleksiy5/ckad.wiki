@@ -353,11 +353,6 @@ _or_
 
 `k label po/my-nginx app=my-nginx`
 
+> Delete the service and create the service again with type NodePort.
 
-https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
-
-https://github.com/dgkanatsios/CKAD-exercises
-
-https://skillcertpro.com/product/certified-kubernetes-application-developer-ckad-exam-questions/ 
-
-
+`k expose po/my-nginx --port=80 --type=NodePort`
