@@ -124,11 +124,13 @@
 `k describe po/ng | grep -i live`
 
 
-    > Create an nginx pod (that includes port 80) with an HTTP readinessProbe on path '/' on port 80.
-    show
+> Create an nginx pod (that includes port 80) with an HTTP readinessProbe on path '/' on port 80.
 
-    > Use JSON PATH query to retrieve the osImages of all the nodes.
-    show
+[p.txt](https://github.com/oleksiy5/ckad/files/10400556/p.txt)
+
+> JSON PATH query to retrieve the osImages of all the nodes.
+
+`k get nodes -o jsonpath="{.items[*].status.nodeInfo.osImage}"`
 
 ***
 
