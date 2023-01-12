@@ -235,6 +235,18 @@ _or_
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10397954/p.txt)
 
+> Create a Pod nginx and specify a CPU request and a CPU limit of 0.5 and 1 respectively.
+
+`k run nginx --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10397974/p.txt)
+
+> Create a Pod nginx and specify both CPU, memory requests and limits together and verify.
+
+`k run nginx --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10397989/p.txt)
+
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
