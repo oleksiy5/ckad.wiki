@@ -247,6 +247,9 @@ _or_
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10397989/p.txt)
 
+> Create a secret mysecret with values user=myuser and password=mypassword
+
+`k create secret generic mysecret --from-literal=user=myuser --from-literal=password=mypassword`
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
