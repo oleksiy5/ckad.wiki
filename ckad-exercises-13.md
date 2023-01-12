@@ -25,12 +25,19 @@
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10398999/p.txt)
 
-
-
 > Taint a node with key=spray, value=mortein and effect=NoSchedule. Check that new pods are not scheduled on it.
 
+`k taint node ubuntu spray=mortein:NoSchedule`
 
-> Create another pod called nginx-toleration with nginx image, which tolerates the above taint.
+`k run ng --image=nginx`
+
+`k get po`
+
+> Create another pod called ng with nginx image, which tolerates the above taint.
+
+`k explain pod.spec.tolerations --recursive | grep -C 15 -i tolerations`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10399040/p.txt)
 
 > Create a DaemonSet using image fluentd-elasticsearch:1.20.
 
