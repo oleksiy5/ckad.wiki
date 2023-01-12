@@ -305,7 +305,16 @@ _or_
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10398217/p.txt)
 
-> ddd
+> Check what all are the options that we can configure with readiness and liveness probes
+
+`k explain pod --recursive | grep -C 3 -i nessprobe`
+
+>  Create the pod nginx with the above liveness and readiness probes so that it should wait for 3 seconds before it checks liveness and readiness probes and it should check every 3 seconds.
+
+`k run nginx --image=nginx --port=80 --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10398236/p.txt)
+
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
