@@ -335,6 +335,11 @@ _or_
 
 `k run alpine --image=alpine -- sh -c "while true; do echo 'Hi I am from alpine'; sleep 5; done"`
 
+> Get the memory and CPU usage of all the pods and find out top 3 pods which have the highest usage and put them into the cpu-usage.txt file
+
+
+....
+
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
