@@ -159,11 +159,15 @@
 
 # Security
 
-    > Create busybox-user pod that runs sleep for 1 hour and has user ID set to 101. Check the UID from within the container.
-    show
+> Create busybox-user pod that runs sleep for 1 hour and has user ID set to 101. Check the UID from within the container.
 
-    > Create the YAML for an nginx pod that has capabilities "NET_ADMIN" and "SYS_TIME".
-    show
+[p.txt](https://github.com/oleksiy5/ckad/files/10400990/p.txt)
+
+`k exec -it pods/busybox-user -- id`
+
+> Create the YAML for an nginx pod that has capabilities "NET_ADMIN" and "SYS_TIME".
+
+
 
     > Create a new service account with the name pvviewer-practice. Grant this Service account access to list all PersistentVolumes in the cluster by creating an appropriate cluster role called pvviewer-role-practice and ClusterRoleBinding called pvviewer-role-binding-practice
     show
