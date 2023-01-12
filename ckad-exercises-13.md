@@ -167,10 +167,12 @@
 
 > Create the YAML for an nginx pod that has capabilities "NET_ADMIN" and "SYS_TIME".
 
+[p.txt](https://github.com/oleksiy5/ckad/files/10401016/p.txt)
 
 
-    > Create a new service account with the name pvviewer-practice. Grant this Service account access to list all PersistentVolumes in the cluster by creating an appropriate cluster role called pvviewer-role-practice and ClusterRoleBinding called pvviewer-role-binding-practice
-    show
+> Create a new service account with the name pvviewer-practice. Grant this Service account access to list all PersistentVolumes in the cluster by creating an appropriate cluster role called pvviewer-role-practice and ClusterRoleBinding called pvviewer-role-binding-practice
+
+
 
 ***
 
