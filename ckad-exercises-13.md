@@ -5,6 +5,25 @@
 
 ***
 
+# Scheduling
+
+> Shedule a nginx pod on specific node using NodeName.
+
+
+
+> Schedule a nginx pod based on node label using nodeSelector.
+
+
+> Taint a node with key=spray, value=mortein and effect=NoSchedule. Check that new pods are not scheduled on it.
+
+
+> Create another pod called nginx-toleration with nginx image, which tolerates the above taint.
+
+> Create a DaemonSet using image fluentd-elasticsearch:1.20.
+
+> Add label color=blue to one node and create nginx deployment called blue with 5 replicas and node Affinity rule to place the pods onto the labeled node.
+
+
 DO THAT
 https://github.com/StenlyTU/K8s-training-official
 
