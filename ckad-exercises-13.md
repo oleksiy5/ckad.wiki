@@ -15,6 +15,17 @@
 
 > Schedule a nginx pod based on node label using nodeSelector.
 
+`k label node ubuntu app=web`
+
+`k get node ubuntu --show-labels`
+
+`k explain pod.spec --recursive  | grep -i nodeSel`
+
+`k run ng --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10398999/p.txt)
+
+
 
 > Taint a node with key=spray, value=mortein and effect=NoSchedule. Check that new pods are not scheduled on it.
 
