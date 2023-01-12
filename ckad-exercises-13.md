@@ -99,7 +99,11 @@
 
 > Create an nginx pod that mounts the secret mysecret in a volume on path /etc/foo.
 
-> 
+`k run ng --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10400373/p.txt)
+
+`k exec -it ng -- cat /etc/foo/password`
 
 DO THAT
 https://github.com/StenlyTU/K8s-training-official
