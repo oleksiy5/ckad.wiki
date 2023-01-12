@@ -331,6 +331,9 @@ _or_
 
 `k get events --sort-by=.metadata.creationTimestamp > file.log`
 
+>  Create a pod with an image alpine which executes this command ”while true; do echo ‘Hi I am from alpine’; sleep 5; done” and verify and follow the logs of the pod.
+
+`k run alpine --image=alpine -- sh -c "while true; do echo 'Hi I am from alpine'; sleep 5; done"`
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
