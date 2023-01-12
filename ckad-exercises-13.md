@@ -109,14 +109,20 @@
 
 # Observability
 
-    > Get the list of nodes in JSON format and store it in a file.
-    show
+> Get the list of nodes in JSON format and store it in a file.
+    
+`k get nodes -o json > node.txt`
 
-    > Get CPU/memory utilization for nodes.
-    show
+> Get CPU/memory utilization for nodes.
 
-    > Create an nginx pod with a liveness probe that just runs the command ls. Check probe status.
-    show
+`k top node`
+
+> Create an nginx pod with a liveness probe that just runs the command ls. Check probe status.
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10400521/p.txt)
+
+`k describe po/ng | grep -i live`
+
 
     > Create an nginx pod (that includes port 80) with an HTTP readinessProbe on path '/' on port 80.
     show
