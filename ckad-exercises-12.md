@@ -251,6 +251,10 @@ _or_
 
 `k create secret generic mysecret --from-literal=user=myuser --from-literal=password=mypassword`
 
+> Create an nginx pod which reads username as the environment variable.
+
+
+
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
 https://github.com/dgkanatsios/CKAD-exercises
