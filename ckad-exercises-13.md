@@ -1,0 +1,1 @@
+https://skillcertpro.com/product/certified-kubernetes-application-developer-ckad-exam-questions/ 
