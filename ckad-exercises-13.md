@@ -11,7 +11,7 @@
 
 `k explain pod.spec.nodeName`
 
-`k run ng --image=nginx --dry-run=client -oyaml`
+`k run ng --image=nginx --dry-run=client -oyaml > p.txt`
 
 > Schedule a nginx pod based on node label using nodeSelector.
 
