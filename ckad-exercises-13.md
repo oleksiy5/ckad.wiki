@@ -89,9 +89,12 @@
 
 > Create an nginx-requests pod with requests cpu=100m, memory=256Mi and limits cpu=200m, memory=512Mi.
 
+[p.txt](https://github.com/oleksiy5/ckad/files/10400294/p.txt)
+
 > Create a secret called mysecret with values password=mypass and check its yaml.
 
 > Create an nginx pod that mounts the secret mysecret in a volume on path /etc/foo.
+
 
 
 DO THAT
