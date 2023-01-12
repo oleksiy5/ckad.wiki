@@ -53,17 +53,17 @@
 
 > Create a configmap named my-config with values key1=val1 and key2=val2. Check it's values.
 
+`k create configmap my-config --from-literal=key1=val1 --from-literal=key2=val2`
+
+`k describe cm my-config`
 
 > Create a configMap called opt with value key5=val5. Create a new nginx-opt pod that loads the value from key key5 in an env variable called OPTIONS.
 
-
 > Create a configmap anotherone with values var6=val6 and var7=val7. Load this configmap as an env variables into a nginx-sec pod.
-
 
 > Create a configMap cmvolume with values var8=val8 and var9=val9. Load this as a volume inside an nginx-cm pod on path /etc/spartaa. Create the pod and 'ls' into the /etc/spartaa directory.
 
 > Create an nginx-requests pod with requests cpu=100m, memory=256Mi and limits cpu=200m, memory=512Mi.
-
 
 > Create a secret called mysecret with values password=mypass and check its yaml.
 
