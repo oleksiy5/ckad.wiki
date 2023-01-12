@@ -178,6 +178,8 @@ to do read and undersand
 
 [rbac](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)
 
+[cmd](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-rolebinding-em-)
+
 ***
 
 # Networking
