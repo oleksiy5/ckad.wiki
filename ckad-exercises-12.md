@@ -337,8 +337,17 @@ _or_
 
 > Get the memory and CPU usage of all the pods and find out top 3 pods which have the highest usage and put them into the cpu-usage.txt file
 
+`kubectl top pod --all-namespaces | sort --reverse --key 3 --numeric | head -3`
 
-....
+`kubectl top pod --all-namespaces | sort --reverse --key 3 --numeric | head -3 > cpu-usage.txt`
+
+> Create an nginx pod with a yaml file with label my-nginx and expose the port 80.
+
+`k run my-nginx --image=nginx --port=80`
+
+`k expose pod/my-nginx --port=80`
+
+
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
