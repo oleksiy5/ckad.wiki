@@ -201,10 +201,23 @@ _or_
 
 `k run secbusybox --image=busybox --dry-run=client -oyaml -- sleep 3600 > p.txt`
 
+`explain pod.spec | grep -i securityContext`
+
 [p.txt](https://github.com/oleksiy5/ckad/files/10397876/p.txt)
 
 `k exec -it secbusybox -- id`
 
+> Create the same pod as above this time set the securityContext for the container as well and verify that the securityContext of container overrides the Pod level securityContext.
+
+`explain pod.spec.containers | grep -i securityContext`
+
+`k run secbusybox --image=busybox --dry-run=client -oyaml -- sleep 3600 > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10397920/p.txt)
+
+`k exec -it secbusybox -- id`
+
+> ..
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
