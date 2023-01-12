@@ -189,8 +189,13 @@ _or_
 `k exec -it nginx -- printenv | grep -i var1`
 
 
->> trainign CM attach to pod
->> 114. Create a configmap called cfgvolume with values var1=val1, var2=val2 and create an nginx pod with volume nginx-volume which reads data from this configmap cfgvolume and put it on the path /etc/cfg
+> Create a configmap called cfgvolume with values var1=val1, var2=val2 and create an nginx pod with volume nginx-volume which reads data from this configmap cfgvolume and put it on the path /etc/cfg
+
+`k run nginx --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10397856/p.txt)
+
+`k exec -it nginx -- sh`
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
