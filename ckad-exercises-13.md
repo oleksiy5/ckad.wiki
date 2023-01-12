@@ -3,7 +3,11 @@
 [ckad-remote-desktop](https://killercoda.com/kimwuestkamp/scenario/cks-cka-ckad-remote-desktop)
 
 
+***
+
+DO THAT
+https://github.com/StenlyTU/K8s-training-official
 
 
-
-https://skillcertpro.com/product/certified-kubernetes-application-developer-ckad-exam-questions/ 
+AFRET READ THIS:
+https://www.whizlabs.com/blog/ckad-exam-preparation/ 
