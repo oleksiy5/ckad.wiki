@@ -123,7 +123,6 @@
 
 `k describe po/ng | grep -i live`
 
-
 > Create an nginx pod (that includes port 80) with an HTTP readinessProbe on path '/' on port 80.
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10400556/p.txt)
@@ -152,7 +151,9 @@
 
 > Create a second pod which is identical with the one you just created (use different name). Connect to it and verify that '/etc/foo' contains the 'passwd' file. Delete the pods.
 
+[p.txt](https://github.com/oleksiy5/ckad/files/10400755/p.txt)
 
+`k exec -it busybox2 -- cat /etc/foo/passwd`
 
 ***
 
