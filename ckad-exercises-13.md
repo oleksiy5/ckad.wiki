@@ -39,10 +39,13 @@
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10399040/p.txt)
 
-> Create a DaemonSet using image fluentd-elasticsearch:1.20.
-
 > Add label color=blue to one node and create nginx deployment called blue with 5 replicas and node Affinity rule to place the pods onto the labeled node.
 
+`k label nodes ubuntu color=blue`
+
+`k explain pod.spec --recursive | grep -C 10 -i nodeA`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10399074/p.txt)
 
 DO THAT
 https://github.com/StenlyTU/K8s-training-official
