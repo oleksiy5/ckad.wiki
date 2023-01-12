@@ -231,6 +231,9 @@ _or_
 
 > Create a Pod nginx and specify a memory request and a memory limit of 100Mi and 200Mi respectively.
 
+`k run nginx --image=nginx --dry-run=client -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10397954/p.txt)
 
 
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
