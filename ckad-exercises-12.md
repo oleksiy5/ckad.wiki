@@ -197,6 +197,15 @@ _or_
 
 `k exec -it nginx -- sh`
 
+> Create a pod called secbusybox with the image busybox which executes command sleep 3600 and makes sure any Containers in the Pod, all processes run with user ID 1000 and with group id 2000 and verify.
+
+`k run secbusybox --image=busybox --dry-run=client -oyaml -- sleep 3600 > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10397876/p.txt)
+
+`k exec -it secbusybox -- id`
+
+
 https://medium.com/bb-tutorials-and-thoughts/practice-enough-with-these-questions-for-the-ckad-exam-2f42d1228552 
 
 https://github.com/dgkanatsios/CKAD-exercises
