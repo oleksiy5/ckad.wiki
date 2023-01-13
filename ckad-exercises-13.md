@@ -197,9 +197,15 @@
 
 > Get service's ClusterIP, create a temp busybox-1 pod and 'hit' that IP with wget.
 
+`k get svc nginx-1 -o wide`
+
+`k run busybox-1 --image=busybox -it --rm -- wget -qO- 10.43.177.145`
 
 > Convert the ClusterIP to NodePort for the same service and find the NodePort. Hit the service(create temp busybox pod) using Node's IP and Port.
 
+`k edit svc nginx-1`
+
+`k run busybox-1 --image=busybox -it --rm -- wget -qO- ubuntu:32082`
 
 > Create an nginx-last deployment of 2 replicas, expose it via a ClusterIP service on port 80. Create a NetworkPolicy so that only pods with labels 'access: granted' can access the deployment.
 
