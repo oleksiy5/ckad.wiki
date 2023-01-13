@@ -219,7 +219,7 @@
 
 `k expose deployment/nginx-last`
 
-[np.txt.txt](https://github.com/oleksiy5/ckad/files/10409081/np.txt.txt)
+[np.txt](https://github.com/oleksiy5/ckad/files/10409107/np.txt)
 
 `k run tmp3 --image=busybox --labels=access=granted  -it --rm -- sh`
 
@@ -227,23 +227,17 @@
 
 ***
 
-https://kubernetes.io/docs/concepts/services-networking/network-policies/
-
-***
-
 # Challenging
 
-    > Create an nginx pod called nginx-resolver using image nginx, expose it internally with a service called nginx-resolver-service. Test that you are able to look up the service and pod names from within the cluster. Use the image: busybox:1.28 for dns lookup.
-    show
+> Create an nginx pod called nginx-resolver using image nginx, expose it internally with a service called nginx-resolver-service. Test that you are able to look up the service and pod names from within the cluster. Use the image: busybox:1.28 for dns lookup.
 
-    > List the InternalIP of all nodes of the cluster.
-    show
+> List the InternalIP of all nodes of the cluster.
 
-    > Taint one worker node to be Unschedulable. Once done, create a pod called dev-redis with image redis:alpine to ensure workloads are not scheduled to the tainted node. Finally, create a new pod called prod-redis with image redis:alpine with toleration to be scheduled on the tainted node.
+> Taint one worker node to be Unschedulable. Once done, create a pod called dev-redis with image redis:alpine to ensure workloads are not scheduled to the tainted node. Finally, create a new pod called prod-redis with image redis:alpine with toleration to be scheduled on the tainted node.
 
-    > Create a Pod called redis-storage with image redis:alpine with a Volume of type emptyDir that lasts for the life of the Pod. Use volumeMount with mountPath = /data/redis.
+> Create a Pod called redis-storage with image redis:alpine with a Volume of type emptyDir that lasts for the life of the Pod. Use volumeMount with mountPath = /data/redis.
 
-    > Create a new deployment called nginx-deploy, with image nginx:1.16 and 1 replica. Record the version. Next upgrade the deployment to version 1.17 using rolling update. Make sure that the version upgrade is recorded in the resource annotation.
+> Create a new deployment called nginx-deploy, with image nginx:1.16 and 1 replica. Record the version. Next upgrade the deployment to version 1.17 using rolling update. Make sure that the version upgrade is recorded in the resource annotation.
 
 
 DO THAT
