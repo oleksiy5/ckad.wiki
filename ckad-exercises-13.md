@@ -177,19 +177,15 @@
 
 [cmd](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-rolebinding-em-)
 
-## Role
-
-## ClusterRole
-
-## RoleBinding 
-
-## ClusterRoleBinding
+`Role`, `ClusterRole`, `RoleBinding`, `ClusterRoleBinding`
 
 > Create a new service account with the name pvviewer-practice. Grant this Service account access to list all PersistentVolumes in the cluster by creating an appropriate cluster role called pvviewer-role-practice and ClusterRoleBinding called pvviewer-role-binding-practice
 
 `k create serviceaccount pvviewer-practice`
 
+`k create clusterrole pvviewer-role-practice --verb=list --resource=pv`
 
+`create clusterrolebinding pvviewer-role-binding-practice --clusterrole=pvviewer-role-practice --serviceaccount=default:pvviewer-practice`
 
 ***
 
