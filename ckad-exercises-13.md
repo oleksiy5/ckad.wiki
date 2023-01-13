@@ -231,7 +231,19 @@
 
 > Create an nginx pod called nginx-resolver using image nginx, expose it internally with a service called nginx-resolver-service. Test that you are able to look up the service and pod names from within the cluster. Use the image: busybox:1.28 for dns lookup.
 
+`k run nginx-resolver --image=nginx --port=80`
+
+`k expose pod/nginx-resolver`
+
+`k get all`
+
+`k run -it --rm --image=busybox:1.28 -- sh`
+
+`wget http://nginx-resolver`
+
 > List the InternalIP of all nodes of the cluster.
+
+`...`
 
 > Taint one worker node to be Unschedulable. Once done, create a pod called dev-redis with image redis:alpine to ensure workloads are not scheduled to the tainted node. Finally, create a new pod called prod-redis with image redis:alpine with toleration to be scheduled on the tainted node.
 
