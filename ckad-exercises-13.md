@@ -191,17 +191,18 @@
 
 # Networking
 
-    > Create a pod with image nginx called nginx-1 and expose its port 80.
-    show
+> Create a pod with image nginx called nginx-1 and expose its port 80.
 
-    > Get service's ClusterIP, create a temp busybox-1 pod and 'hit' that IP with wget.
-    show
+`k run nginx-1 --image=nginx --port=80 --expose`
 
-    > Convert the ClusterIP to NodePort for the same service and find the NodePort. Hit the service(create temp busybox pod) using Node's IP and Port.
-    show
+> Get service's ClusterIP, create a temp busybox-1 pod and 'hit' that IP with wget.
 
-    > Create an nginx-last deployment of 2 replicas, expose it via a ClusterIP service on port 80. Create a NetworkPolicy so that only pods with labels 'access: granted' can access the deployment.
-    show
+
+> Convert the ClusterIP to NodePort for the same service and find the NodePort. Hit the service(create temp busybox pod) using Node's IP and Port.
+
+
+> Create an nginx-last deployment of 2 replicas, expose it via a ClusterIP service on port 80. Create a NetworkPolicy so that only pods with labels 'access: granted' can access the deployment.
+
 
 ***
 
