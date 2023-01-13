@@ -207,7 +207,14 @@
 
 `k run busybox-1 --image=busybox -it --rm -- wget -qO- ubuntu:32082`
 
+`k describe nodes ubuntu | grep -i ip`
+
+`k run busybox-1 --image=busybox -it --rm -- sh`
+
+`wgte -qO- <ip>:<port>`
+
 > Create an nginx-last deployment of 2 replicas, expose it via a ClusterIP service on port 80. Create a NetworkPolicy so that only pods with labels 'access: granted' can access the deployment.
+
 
 
 ***
