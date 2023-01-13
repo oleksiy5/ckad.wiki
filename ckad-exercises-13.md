@@ -219,6 +219,14 @@
 
 `k expose deployment/nginx-last`
 
+[np.txt.txt](https://github.com/oleksiy5/ckad/files/10409081/np.txt.txt)
+
+`k run tmp3 --image=busybox --labels=access=granted  -it --rm -- sh`
+
+`wget -O- <svc ip>`
+
+***
+
 https://kubernetes.io/docs/concepts/services-networking/network-policies/
 
 ***
