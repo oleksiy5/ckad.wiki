@@ -215,7 +215,9 @@
 
 > Create an nginx-last deployment of 2 replicas, expose it via a ClusterIP service on port 80. Create a NetworkPolicy so that only pods with labels 'access: granted' can access the deployment.
 
+`k create deployment nginx-last --image=nginx --replicas=2 --port=80`
 
+`k expose deployment/nginx-last`
 
 ***
 
