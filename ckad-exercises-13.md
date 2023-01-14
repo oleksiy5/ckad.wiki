@@ -269,6 +269,11 @@
 
 `k create deployment nginx-deploy --image=nginx:1.16 --replicas=1`
 
+`k set image deploy/nginx-deploy nginx=nginx:1.17`
+
+`k annotate deployments.apps nginx-deploy v=1.17`
+
+`k get deployments.apps nginx-deploy -oyaml | grep -C 2 -i anno`
 
 DO THAT
 https://github.com/StenlyTU/K8s-training-official
