@@ -17,6 +17,8 @@
 
 #    [Network policy]
 
+
+>> to do whole exrercises...
 https://kubernetes-tutorial.schoolofdevops.com/network_policies/
 
 
