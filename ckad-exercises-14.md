@@ -17,7 +17,9 @@
 
 #    [Network policy]
 
+`wget https://raw.githubusercontent.com/wuestkamp/k8s-challenges/master/6/scenario.yaml`
 
+`k create -f scenario.yaml`
 
 
 https://faun.pub/kubernetes-ckad-weekly-challenge-6-networkpolicy-6cc1d390f289
