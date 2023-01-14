@@ -243,7 +243,11 @@
 
 > List the InternalIP of all nodes of the cluster.
 
-`...`
+`k describe nodes --all-namespaces | grep -i internal-ip`
+
+`k get nodes --all-namespaces -oyaml | grep -i internal-ip`
+
+
 
 > Taint one worker node to be Unschedulable. Once done, create a pod called dev-redis with image redis:alpine to ensure workloads are not scheduled to the tainted node. Finally, create a new pod called prod-redis with image redis:alpine with toleration to be scheduled on the tainted node.
 
