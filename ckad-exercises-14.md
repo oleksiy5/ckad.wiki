@@ -31,6 +31,8 @@ _setup_
 
 `k get po --show-labels`
 
+`k run worker --image=busybox -- sleep 1h`
+
 >> to do whole exrercises...
 https://kubernetes-tutorial.schoolofdevops.com/network_policies/
 
