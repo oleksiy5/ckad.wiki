@@ -21,17 +21,17 @@ _setup_
 
 `k create ns web`
 
-`k run db --image=redis`
+`k run db --image=redis --namespace web`
 
-`k run app --image=nginx`
+`k run app --image=nginx --namespace web`
 
-`k label po/db role=db`
+`k -n web label po/db role=db`
 
-`k label po/app role=app`
+`k -n web label po/app role=app`
 
-`k get po --show-labels`
+`k  -n web get po --show-labels`
 
-`k run worker --image=busybox -- sleep 1h`
+`k -n web run worker --image=busybox -- sleep 1h`
 
 _add netpol_ : `Block all incoming/outgoing connections`
 
