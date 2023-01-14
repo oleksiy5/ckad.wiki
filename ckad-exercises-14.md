@@ -13,9 +13,16 @@
 
 `curl <pod ip>`
 
+***
+
 #    [Network policy]
 
-(https://reuvenharrison.medium.com/an-introduction-to-kubernetes-network-policies-for-security-people-ba92dd4c809d)
+
+
+
+https://faun.pub/kubernetes-ckad-weekly-challenge-6-networkpolicy-6cc1d390f289
+
+
 
 #    [Commands & arguments]
 
