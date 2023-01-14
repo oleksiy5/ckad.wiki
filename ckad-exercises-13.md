@@ -247,9 +247,17 @@
 
 `k get nodes --all-namespaces -oyaml | grep -i internal-ip`
 
-
-
 > Taint one worker node to be Unschedulable. Once done, create a pod called dev-redis with image redis:alpine to ensure workloads are not scheduled to the tainted node. Finally, create a new pod called prod-redis with image redis:alpine with toleration to be scheduled on the tainted node.
+
+`kubectl taint nodes ubuntu key1=value1:NoSchedule`
+
+`k describe nodes ubuntu | grep -i taints`
+
+`k run dev-redis --image=redis:alpine`
+
+`k get po/dev-redis -oyaml > p.txt`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10416463/p.txt)
 
 > Create a Pod called redis-storage with image redis:alpine with a Volume of type emptyDir that lasts for the life of the Pod. Use volumeMount with mountPath = /data/redis.
 
