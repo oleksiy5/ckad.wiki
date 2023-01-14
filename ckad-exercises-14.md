@@ -15,7 +15,7 @@
 
 ***
 
-#    [Network policy]
+# [Network policy]
 
 _setup_
 
@@ -37,9 +37,10 @@ _add netpol_ : `Block all incoming/outgoing connections`
 
 [np.txt](https://github.com/oleksiy5/ckad/files/10416744/np.txt)
 
-_add netpo_ : 'Enabling external traffic to outward facing applications'
+_add netpol_ : `Enabling external traffic to outward facing applications`
 
-``  
+[np.txt](https://github.com/oleksiy5/ckad/files/10416778/np.txt)
+
 
 
 
