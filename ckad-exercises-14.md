@@ -6,6 +6,13 @@
 ***
 
 # [Sidecars]
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10416512/p.txt)
+
+`k get po -o wide`
+
+`curl <pod ip>`
+
 (https://medium.com/bb-tutorials-and-thoughts/kubernetes-learn-sidecar-container-pattern-6d8c21f873d) 
 
 https://medium.com/bb-tutorials-and-thoughts/kubernetes-learn-sidecar-container-pattern-6d8c21f873d
