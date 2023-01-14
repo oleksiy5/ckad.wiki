@@ -275,8 +275,6 @@
 
 `k get deployments.apps nginx-deploy -oyaml | grep -C 2 -i anno`
 
-DO THAT
-https://github.com/StenlyTU/K8s-training-official
 
 ***
 
