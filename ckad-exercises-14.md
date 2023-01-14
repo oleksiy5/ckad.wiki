@@ -21,6 +21,9 @@
 
 `k create -f scenario.yaml`
 
+`watch "kubectl config current-context; echo ''; kubectl config view | grep namespace; echo ''; kubectl get namespace,pod,svc,deployment,networkpolicy -o wide"`
+
+
 
 https://faun.pub/kubernetes-ckad-weekly-challenge-6-networkpolicy-6cc1d390f289
 
