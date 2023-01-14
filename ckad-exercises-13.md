@@ -274,20 +274,3 @@
 `k annotate deployments.apps nginx-deploy v=1.17`
 
 `k get deployments.apps nginx-deploy -oyaml | grep -C 2 -i anno`
-
-
-***
-
-# [Sidecars]
-(https://medium.com/bb-tutorials-and-thoughts/kubernetes-learn-sidecar-container-pattern-6d8c21f873d) 
-
-#    [Network policy]
-
-(https://reuvenharrison.medium.com/an-introduction-to-kubernetes-network-policies-for-security-people-ba92dd4c809d)
-
-#    [Commands & arguments]
-
-(https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/)
-
-AFRET READ THIS:
-https://www.whizlabs.com/blog/ckad-exam-preparation/ 
