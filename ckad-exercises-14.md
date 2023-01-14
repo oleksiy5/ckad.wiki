@@ -33,6 +33,12 @@ _setup_
 
 `k run worker --image=busybox -- sleep 1h`
 
+_add netpol_ : `Block all incoming/outgoing connections`
+
+  
+
+
+
 >> to do whole exrercises...
 https://kubernetes-tutorial.schoolofdevops.com/network_policies/
 
