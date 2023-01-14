@@ -17,15 +17,7 @@
 
 #    [Network policy]
 
-`wget https://raw.githubusercontent.com/wuestkamp/k8s-challenges/master/6/scenario.yaml`
-
-`k create -f scenario.yaml`
-
-`watch "kubectl config current-context; echo ''; kubectl config view | grep namespace; echo ''; kubectl get namespace,pod,svc,deployment,networkpolicy -o wide"`
-
-
-
-https://faun.pub/kubernetes-ckad-weekly-challenge-6-networkpolicy-6cc1d390f289
+https://kubernetes-tutorial.schoolofdevops.com/network_policies/
 
 
 
