@@ -37,12 +37,13 @@ _add netpol_ : `Block all incoming/outgoing connections`
 
 [np.txt](https://github.com/oleksiy5/ckad/files/10416744/np.txt)
 
+_test from other ns_ : `k run tmp -it --rm --image=busybox -- sh` _#deny_
+
 _add netpol_ : `Enabling external traffic to outward facing applications`
 
 [np.txt](https://github.com/oleksiy5/ckad/files/10416778/np.txt)
 
-
-
+_test from other ns_ : `k run tmp -it --rm --image=busybox -- sh` _#allow_
 
 >> to do whole exrercises...
 https://kubernetes-tutorial.schoolofdevops.com/network_policies/
