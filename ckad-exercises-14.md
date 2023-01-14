@@ -45,6 +45,9 @@ _add netpol_ : `Enabling external traffic to outward facing applications`
 
 _test from other ns_ : `k run tmp -it --rm --image=busybox -- sh` _#allow_
 
+>> next
+Enabling communication between pods in the same namespace
+
 >> to do whole exrercises...
 https://kubernetes-tutorial.schoolofdevops.com/network_policies/
 
