@@ -35,6 +35,8 @@ _setup_
 
 _add netpol_ : `Block all incoming/outgoing connections`
 
+[np.txt](https://github.com/oleksiy5/ckad/files/10416744/np.txt)
+
   
 
 
