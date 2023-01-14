@@ -17,6 +17,19 @@
 
 #    [Network policy]
 
+_setup_
+
+`k create ns web`
+
+`k run db --image=redis`
+
+`k run app --image=nginx`
+
+`k label po/db role=db`
+
+`k label po/app role=app`
+
+`k get po --show-labels`
 
 >> to do whole exrercises...
 https://kubernetes-tutorial.schoolofdevops.com/network_policies/
