@@ -65,6 +65,12 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k label nodes ubuntu nodeName=nginxnode`
 
+> Create a Pod that will be deployed on this node with the label nodeName=nginxnode
+
+`k explain pod.spec.nodeSelector`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419625/pod.txt)
+
 ***
 
 # Observability (18%) 
