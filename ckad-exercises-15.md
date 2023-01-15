@@ -39,7 +39,9 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k get po -l env --show-labels`
 
-> 
+> Get the pods with labels env=dev and env=prod
+
+`k get po --selector="env in (dev, prod)"`
 
 ***
 
