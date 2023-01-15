@@ -8,11 +8,17 @@
 # Observability (18%) 
 
 
-Create an nginx pod with containerPort 80 and it should only receive traffic only it checks the endpoint / on port 80 and verify and delete the pod
+> Create an nginx pod with containerPort 80 and it should only receive traffic only it checks the endpoint / on port 80 and verify and delete the pod
 
-Create an nginx pod with containerPort 80 and it should check the pod running at endpoint / healthz on port 80 and verify and delete the pod
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419517/pod.txt)
 
-Create an nginx pod with containerPort 80 and it should check the pod running at endpoint /healthz on port 80 and it should only receive traffic only it checks the endpoint / on port 80. verify the pod
+> Create an nginx pod with containerPort 80 and it should check the pod running at endpoint / healthz on port 80 and verify and delete the pod
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419520/pod.txt)
+
+> Create an nginx pod with containerPort 80 and it should check the pod running at endpoint /healthz on port 80 and it should only receive traffic only it checks the endpoint / on port 80. verify the pod
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419526/pod.txt)
 
 Check what all are the options that we can configure with readiness and liveness probes
 
