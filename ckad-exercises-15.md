@@ -22,9 +22,18 @@
 
 Check what all are the options that we can configure with readiness and liveness probes
 
-Create the pod nginx with the above liveness and readiness probes so that it should wait for 20 seconds before it checks liveness and readiness probes and it should check every 25 seconds.
+`k explain pod.spec.containers.livenessProbe`
+
+`k explain pod.spec.containers.readinessProbe`
+
+Create the pod nginx with the above liveness and readiness probes so that it should wait for 20 seconds before it checks liveness and re
+adiness probes and it should check every 25 seconds.
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419534/pod.txt)
 
 Create a busybox pod with this command “echo I am from busybox pod; sleep 3600;” and verify the logs
+
+
 
 copy the logs of the above pod to the busybox-logs.txt and verify
 
