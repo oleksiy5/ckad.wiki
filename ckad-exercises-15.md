@@ -101,6 +101,18 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k get rs`
 
+> Create a deployment of webapp with image nginx:1.17.1 with container port 80 and verify the image version
+
+`k create deployment webapp --image=nginx:1.17.1 --port=80`
+
+`k describe deploy webapp | grep -i image:`
+
+> Update the deployment with the image version 1.17.4 and verify
+
+`k set image deploy/webapp nginx=nginx:1.17.4`
+
+`k describe deployments.apps webapp | grep -i image:`
+
 
 
 ***
