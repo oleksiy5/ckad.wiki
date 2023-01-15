@@ -155,6 +155,10 @@ OR
 
 > Create an nginx pod which reads username as the environment variable
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419476/pod.txt)
+
+`k exec -it nginx -- printenv | grep -i username`
+
 > Create an nginx pod which loads the secret as environment variables
 
 > List all the service accounts in the default namespace
