@@ -31,8 +31,11 @@
 
 [svc.txt](https://github.com/oleksiy5/ckad/files/10419350/svc.txt)
 
-
 > Create the temporary busybox pod and hit the service. Verify the service that it should return the nginx page index.html
+
+`k run bb6 -it --rm --image=busybox -- sh`
+
+`wget -qO- <svc ip>:80`
 
 > Create a NetworkPolicy which denies all ingress traffic
 
