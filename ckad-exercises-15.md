@@ -9,6 +9,10 @@
 
 > Create an nginx pod with a yaml file with label my-nginx and expose the port 80
 
+`k run nginx --image=nginx --port=80 --labels=app=my-nginx --dry-run=client -oyaml > pod.txt`
+
+
+
 > Create the service for this nginx pod with the pod selector app: my-nginx
 
 > Find out the label of the pod and verify the service has the same label
