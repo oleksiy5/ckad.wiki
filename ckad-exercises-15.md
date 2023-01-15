@@ -39,6 +39,7 @@
 
 > Create a NetworkPolicy which denies all ingress traffic
 
+[np.txt](https://github.com/oleksiy5/ckad/files/10419378/np.txt)
 
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-services-and-networking-2o8a
