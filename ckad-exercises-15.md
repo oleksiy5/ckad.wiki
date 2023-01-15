@@ -121,6 +121,34 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k rollout undo deploy webapp`
 
+> Update the deployment with the image version 1.16.1 and verify the image and also check the rollout history
+
+`k set image deploy webapp nginx=nginx:1.16.1`
+
+> Update the deployment to the Image 1.17.1 and verify everything is ok
+
+`k set image deploy webapp nginx=nginx:1.17.1`
+
+> Update the deployment with the wrong image version 1.100 and verify something is wrong with the deployment
+
+`k set image deploy webapp nginx=ngxin:100`
+
+> Undo the deployment with the previous version and verify everything is Ok
+
+`k rollout undo deploy webapp`
+
+> Check the history of the specific revision of that deployment
+
+`k rollout history deploy webapp`
+
+`k rollout history deploy webapp --revision=7`
+
+> Pause the rollout of the deployment
+
+`k rollout pause deploy webapp`
+
+> 
+
 << NEXT cnoiniu net tatsk
 
 ***
