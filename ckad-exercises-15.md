@@ -5,6 +5,12 @@
 
 ***
 
+# Pod Design (20%) 
+
+https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
+
+***
+
 # Observability (18%) 
 
 
@@ -60,8 +66,6 @@ Get the memory and CPU usage of all the pods and find out top 3 pods which have 
 `k top  pod --all-namespaces --sort-by=cpu | head -4`
 
 `k top  pod --all-namespaces --sort-by=cpu | head -4 > cpu-usage.txt`
-
-https://dev.to/vijaydaswani/ckad-exam-practice-exercise-observability-2l06
 
 ***
 
@@ -248,7 +252,3 @@ OR
 [pod.txt](https://github.com/oleksiy5/ckad/files/10419487/pod.txt)
 
 `k describe po/busybox | grep -i 'Service Account'`
-
-https://dev.to/vijaydaswani/ckad-exam-practice-exercise-configuration-5gda
-
->> after all this exercise HELP recognise
