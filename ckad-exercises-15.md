@@ -79,6 +79,10 @@ OR
 
 > Create an nginx pod and load environment values from the above configmap keyvalcfgmap and exec into the pod and verify the environment variables and delete the pod
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419396/pod.txt) ; #envFrom
+
+`k exec -it po/nginx -- printenv | grep -i key`
+
 > Create an env file file.env with var1=val1 and create a configmap envcfgmap from this env file and verify the configmap
 
 > Create an nginx pod and load environment values from the above configmap envcfgmap and exec into the pod and verify the environment variables and delete the pod
