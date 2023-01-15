@@ -9,6 +9,38 @@
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
+> Get the pods with label information
+
+`k get po --show-labels`
+
+> Create 5 nginx pods in which two of them is labeled env=prod and three of them is labeled env=dev
+
+`k run nginx1 --image=nginx --labels=env=prod`
+`k run nginx2 --image=nginx --labels=env=prod`
+`k run nginx3 --image=nginx --labels=env=dev`
+`k run nginx4 --image=nginx --labels=env=dev`
+`k run nginx5 --image=nginx --labels=env=dev`
+
+> Verify all the pods are created with correct labels
+
+`k get po --show-labels`
+
+> Get the pods with label env=dev
+
+`k get po --selector=env=dev`
+
+> Get the pods with label env=dev and also output the labels
+
+`k get po --selector=env=dev --show-labels`
+
+> Get the pods with label env
+
+`k get po --selector=env --show-labels`
+
+`k get po -l env --show-labels`
+
+> 
+
 ***
 
 # Observability (18%) 
