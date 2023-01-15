@@ -43,12 +43,17 @@ _test from other ns_ : `k run tmp -it --rm --image=busybox -- sh` _#deny_
 
 _add netpol_ : `Enabling external traffic to outward facing applications`
 
-[np.txt](https://github.com/oleksiy5/ckad/files/10416778/np.txt)
+[np2.txt](https://github.com/oleksiy5/ckad/files/10419312/np2.txt)
 
 _test from other ns_ : `k run tmp -it --rm --image=busybox -- sh` _#allow_
 
->> next
-Enabling communication between pods in the same namespace
+_add netpol_ : `Enabling communication between pods in the same namespace`
+
+[np3.txt](https://github.com/oleksiy5/ckad/files/10419314/np3.txt)
+
+_test from web ns_ : `k exec -it worker -n web -- sh`
+
+`while true; do date; sleep 1;wget -qO- 10.42.0.10 | grep h1 ; done`
 
 >> to do whole exrercises...
 https://kubernetes-tutorial.schoolofdevops.com/network_policies/
