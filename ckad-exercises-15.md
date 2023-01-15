@@ -129,12 +129,13 @@ OR
 
 `cd proc/1`, `cat status | grep -i cap`
 
-
-> Create a Pod nginx and specify a memory request and a memory limit of 100Mi and 200Mi respectively.
-
-> Create a Pod nginx and specify a CPU request and a CPU limit of 0.5 and 1 respectively.
-
+> _Create a Pod nginx and specify a memory request and a memory limit of 100Mi and 200Mi respectively._
+> _Create a Pod nginx and specify a CPU request and a CPU limit of 0.5 and 1 respectively._
 > Create a Pod nginx and specify both CPU, memory requests and limits together and verify.
+
+`k run nginx --image=nginx --dry-run=client -oyaml > pod.txt`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419461/pod.txt)
 
 > Create a Pod nginx and specify a memory request and a memory limit of 100Gi and 200Gi respectively which is too big for the nodes and verify pod fails to start because of insufficient memory
 
