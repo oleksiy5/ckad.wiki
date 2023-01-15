@@ -33,9 +33,15 @@ adiness probes and it should check every 25 seconds.
 
 Create a busybox pod with this command “echo I am from busybox pod; sleep 3600;” and verify the logs
 
+`k run busybox --image=busybox -- /bin/sh -c "echo I am from busybox pod; sleep 3600;"`
 
+`k logs busybox`
 
 copy the logs of the above pod to the busybox-logs.txt and verify
+
+`k logs busybox > busybox-logs.txt`
+
+`cat busybox-logs.txt`
 
 List all the events sorted by timestamp and put them into file.log and verify
 
