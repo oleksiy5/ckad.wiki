@@ -71,6 +71,19 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10419625/pod.txt)
 
+> Annotate the pods with name=webapp
+
+`k annotate po/nginx{1..5} name=webapp`
+
+`k describe po | grep -i anno`
+
+> Remove the annotations on the pods and verify
+
+`k annotate po/nginx{1..5} name-`
+
+`k describe po | grep -i anno`
+
+
 ***
 
 # Observability (18%) 
