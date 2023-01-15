@@ -161,6 +161,12 @@ OR
 
 > Create an nginx pod which loads the secret as environment variables
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419480/pod.txt)
+
+`k exec -it nginx -- printenv | grep -i pass`
+
+`k exec -it nginx -- printenv | grep -i user`
+
 > List all the service accounts in the default namespace
 
 > List all the service accounts in all namespaces
