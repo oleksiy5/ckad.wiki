@@ -5,6 +5,35 @@
 
 ***
 
+# Observability (18%) 
+
+
+Create an nginx pod with containerPort 80 and it should only receive traffic only it checks the endpoint / on port 80 and verify and delete the pod
+
+Create an nginx pod with containerPort 80 and it should check the pod running at endpoint / healthz on port 80 and verify and delete the pod
+
+Create an nginx pod with containerPort 80 and it should check the pod running at endpoint /healthz on port 80 and it should only receive traffic only it checks the endpoint / on port 80. verify the pod
+
+Check what all are the options that we can configure with readiness and liveness probes
+
+Create the pod nginx with the above liveness and readiness probes so that it should wait for 20 seconds before it checks liveness and readiness probes and it should check every 25 seconds.
+
+Create a busybox pod with this command “echo I am from busybox pod; sleep 3600;” and verify the logs
+
+copy the logs of the above pod to the busybox-logs.txt and verify
+
+List all the events sorted by timestamp and put them into file.log and verify
+
+Create a pod with an image alpine which executes this command ”while true; do echo ‘Hi I am from alpine’; sleep 5; done” and verify and follow the logs of the pod
+
+Get the memory and CPU usage of all the pods and find out top 3 pods which have the highest usage and put them into the cpu-usage.txt file
+
+
+
+https://dev.to/vijaydaswani/ckad-exam-practice-exercise-observability-2l06
+
+***
+
 # Services and Networking (13%)
 
 > Create an nginx pod with a yaml file with label my-nginx and expose the port 80
