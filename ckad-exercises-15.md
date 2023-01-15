@@ -109,6 +109,12 @@ OR
 
 > Create a pod called secbusybox with the image busybox which executes command sleep 3600 and makes sure any Containers in the Pod, all processes run with user ID 1000 and with group id 2000 and verify.
 
+`k run secbusybox --image=busybox --dry-run=client -oyaml -- sh -c "sleep 3600" > pod.txt`
+
+`runAsUser`, `securityContext`
+
+`k exec -it secbusybox -- id`
+
 > Create the same pod as above this time set the securityContext for the container as well and verify that the securityContext of container overrides the Pod level securityContext.
 
 > Create pod with an nginx image and configure the pod with capabilities NET_ADMIN and SYS_TIME verify the capabilities
