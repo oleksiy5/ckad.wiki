@@ -19,9 +19,18 @@
 
 > Find out the label of the pod and verify the service has the same label
 
-> Delete the service and create the service with kubectl expose command and verify the label
+`k get po --show-labels`
+
+`k get svc -o wide`
 
 > Delete the service and create the service again with type NodePort
+
+`k delete svc/nginx`
+
+`k expose po/nginx --name=nginx  --port=80 --type=NodePort --dry-run=client -oyaml > svc.txt`
+
+[svc.txt](https://github.com/oleksiy5/ckad/files/10419350/svc.txt)
+
 
 > Create the temporary busybox pod and hit the service. Verify the service that it should return the nginx page index.html
 
