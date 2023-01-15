@@ -123,6 +123,13 @@ OR
 
 > Create pod with an nginx image and configure the pod with capabilities NET_ADMIN and SYS_TIME verify the capabilities
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419457/pod.txt)
+
+`k exec -it nginx -- sh`
+
+`cd proc/1`, `cat status | grep -i cap`
+
+
 > Create a Pod nginx and specify a memory request and a memory limit of 100Mi and 200Mi respectively.
 
 > Create a Pod nginx and specify a CPU request and a CPU limit of 0.5 and 1 respectively.
