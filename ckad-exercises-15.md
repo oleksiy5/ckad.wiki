@@ -11,9 +11,11 @@
 
 `k run nginx --image=nginx --port=80 --labels=app=my-nginx --dry-run=client -oyaml > pod.txt`
 
-
-
 > Create the service for this nginx pod with the pod selector app: my-nginx
+
+`k expose po nginx --dry-run=client -oyaml > svc.txt`
+
+[svc.txt](https://github.com/oleksiy5/ckad/files/10419345/svc.txt)
 
 > Find out the label of the pod and verify the service has the same label
 
