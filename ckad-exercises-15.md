@@ -169,15 +169,25 @@ OR
 
 > List all the service accounts in the default namespace
 
+`k -n default get serviceaccounts`
+
 > List all the service accounts in all namespaces
+
+`k get sa --all-namespaces`
 
 > Create a service account called admin
 
+`k create sa admin`
+
 > Output the YAML file for the service account we just created
+
+`k get sa admin -oyaml`
 
 > Create a busybox pod which executes this command sleep 3600 with the service account admin and verify
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419487/pod.txt)
 
+`k describe po/busybox | grep -i 'Service Account'`
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-configuration-5gda
 
