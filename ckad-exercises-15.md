@@ -73,6 +73,10 @@ or
 
 `k get cm keyvalcfgmap`
 
+OR
+
+`k get cm keyvalcfgmap -oyaml`
+
 > Create an nginx pod and load environment values from the above configmap keyvalcfgmap and exec into the pod and verify the environment variables and delete the pod
 
 > Create an env file file.env with var1=val1 and create a configmap envcfgmap from this env file and verify the configmap
