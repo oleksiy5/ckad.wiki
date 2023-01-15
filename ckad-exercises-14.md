@@ -21,6 +21,8 @@ _setup_
 
 `k create ns web`
 
+`k label ns web proj=web`
+
 `k run db --image=redis --namespace web`
 
 `k run app --image=nginx --namespace web`
