@@ -99,6 +99,14 @@ OR
 
 > Create a configmap called cfgvolume with values var1=val1, var2=val2 and create an nginx pod with volume nginx-volume which reads data from this configmap cfgvolume and put it on the path /etc/cfg
 
+`k create cm cfgvolume --from-literal=var1=val1 --from-literal=var2=val2`
+
+`k run nginx --image=nginx --dry-run=client -oyaml > pod.txt`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419423/pod.txt)
+
+`k exec -it po/nginx -- ls /etc/cfg`
+
 > Create a pod called secbusybox with the image busybox which executes command sleep 3600 and makes sure any Containers in the Pod, all processes run with user ID 1000 and with group id 2000 and verify.
 
 > Create the same pod as above this time set the securityContext for the container as well and verify that the securityContext of container overrides the Pod level securityContext.
