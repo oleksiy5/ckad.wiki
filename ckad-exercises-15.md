@@ -83,6 +83,25 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k describe po | grep -i anno`
 
+> Create a deployment called webapp with image nginx with 5 replicas
+
+`k create deployment webapp --image=nginx --replicas=5`
+
+> Scale the deployment from 5 replicas to 20 replicas and verify
+
+`k scale deployment webapp --replicas=20`
+
+`k get po -l app=webapp`
+
+> Get the deployment rollout status
+
+`k rollout status deployment webapp`
+
+> Get the replicaset that created with this deployment
+
+`k get rs`
+
+
 
 ***
 
