@@ -43,6 +43,12 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k get po --selector="env in (dev, prod)"`
 
+> Change the label for one of the pod to env=uat and list all the pods to verify
+
+`k label po/nginx5 --overwrite env=uat`
+
+`k get po -l "env in (dev,prod,uat)" --show-labels`
+
 ***
 
 # Observability (18%) 
