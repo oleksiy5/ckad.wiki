@@ -45,7 +45,13 @@ copy the logs of the above pod to the busybox-logs.txt and verify
 
 List all the events sorted by timestamp and put them into file.log and verify
 
+`k get events --sort-by=".metadata.creationTimestamp" > file.log`
+
 Create a pod with an image alpine which executes this command ”while true; do echo ‘Hi I am from alpine’; sleep 5; done” and verify and follow the logs of the pod
+
+`k run alpine --image=alpine -- /bin/sh -c "while true; do echo 'Hi am from alpine'; sleep 5; done"`
+
+`k logs alpine --follow`
 
 Get the memory and CPU usage of all the pods and find out top 3 pods which have the highest usage and put them into the cpu-usage.txt file
 
