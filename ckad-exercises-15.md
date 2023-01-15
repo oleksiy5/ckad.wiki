@@ -47,15 +47,31 @@
 
 > List all the configmaps in the cluster
 
+`k get cm`
+
 > Create a configmap called myconfigmap with literal value appname=myapp
+
+`k create cm myconfigmap --from-literal=appname=myapp`
 
 > Verify the configmap we just created has this data
 
+`k get cm myconfigmap`
+
 > delete the configmap myconfigmap we just created
+
+`k delete cm myconfigmap`
 
 > Create a file called config.txt with two values key1=value1 and key2=value2 and verify the file
 
+`vim config.txt`
+or
+`cat > config.txt` 
+
 > Create a configmap named keyvalcfgmap and read data from the file config.txt and verify that configmap is created correctly
+
+`k create cm keyvalcfgmap --from-file=config.txt`
+
+`k get cm keyvalcfgmap`
 
 > Create an nginx pod and load environment values from the above configmap keyvalcfgmap and exec into the pod and verify the environment variables and delete the pod
 
