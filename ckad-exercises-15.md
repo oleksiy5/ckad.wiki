@@ -55,7 +55,11 @@ Create a pod with an image alpine which executes this command ”while true; do 
 
 Get the memory and CPU usage of all the pods and find out top 3 pods which have the highest usage and put them into the cpu-usage.txt file
 
+`k top pod`
 
+`k top  pod --all-namespaces --sort-by=cpu | head -4`
+
+`k top  pod --all-namespaces --sort-by=cpu | head -4 > cpu-usage.txt`
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-observability-2l06
 
