@@ -54,15 +54,3 @@ _add netpol_ : `Enabling communication between pods in the same namespace`
 _test from web ns_ : `k exec -it worker -n web -- sh`
 
 `while true; do date; sleep 1;wget -qO- 10.42.0.10 | grep h1 ; done`
-
->> to do whole exrercises...
-https://kubernetes-tutorial.schoolofdevops.com/network_policies/
-
-
-
-#    [Commands & arguments]
-
-(https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/)
-
-AFRET READ THIS:
-https://www.whizlabs.com/blog/ckad-exam-preparation/ 
