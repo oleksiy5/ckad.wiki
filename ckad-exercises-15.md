@@ -49,6 +49,22 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k get po -l "env in (dev,prod,uat)" --show-labels`
 
+> Remove the labels for the pods that we created now and verify all the labels are removed
+
+`k label po nginx{1..5} env-`
+
+> Let’s add the label app=nginx for all the pods and verify
+
+`k label po/nginx{1..5} app=nginx`
+
+> Get all the nodes with labels (if using minikube you would get only master node)
+
+`k get nodes --show-labels`
+
+> Label the node (minikube if you are using) nodeName=nginxnode
+
+`k label nodes ubuntu nodeName=nginxnode`
+
 ***
 
 # Observability (18%) 
