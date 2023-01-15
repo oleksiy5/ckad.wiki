@@ -85,6 +85,12 @@ OR
 
 > Create an env file file.env with var1=val1 and create a configmap envcfgmap from this env file and verify the configmap
 
+`echo 'var1=val1' > file.env`
+
+`k create cm envcfgmap --from-file=file.env`
+
+`k get cm envcfgmap -oyaml`
+
 > Create an nginx pod and load environment values from the above configmap envcfgmap and exec into the pod and verify the environment variables and delete the pod
 
 > Create a configmap called cfgvolume with values var1=val1, var2=val2 and create an nginx pod with volume nginx-volume which reads data from this configmap cfgvolume and put it on the path /etc/cfg
