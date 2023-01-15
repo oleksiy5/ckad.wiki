@@ -113,7 +113,15 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k describe deployments.apps webapp | grep -i image:`
 
+> Check the rollout history and make sure everything is ok after the update
 
+`k rollout history deployment webapp`
+
+> Undo the deployment to the previous version 1.17.1 and verify Image has the previous version
+
+`k rollout undo deploy webapp`
+
+<< NEXT cnoiniu net tatsk
 
 ***
 
