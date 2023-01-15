@@ -117,6 +117,10 @@ OR
 
 > Create the same pod as above this time set the securityContext for the container as well and verify that the securityContext of container overrides the Pod level securityContext.
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10419452/pod.txt)
+
+`k exec -it po/secbusybox -- id`
+
 > Create pod with an nginx image and configure the pod with capabilities NET_ADMIN and SYS_TIME verify the capabilities
 
 > Create a Pod nginx and specify a memory request and a memory limit of 100Mi and 200Mi respectively.
