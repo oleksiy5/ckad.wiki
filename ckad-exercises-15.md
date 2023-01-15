@@ -137,7 +137,9 @@ OR
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10419461/pod.txt)
 
-> Create a Pod nginx and specify a memory request and a memory limit of 100Gi and 200Gi respectively which is too big for the nodes and verify pod fails to start because of insufficient memory
+> Create a Pod nginx and specify a memory request and a memory limit of 100Gi and 200Gi respectively which is too big for the nodes and verify pod fails to start because of insufficient memory.
+
+`Warning  FailedScheduling  10s   default-scheduler  0/1 nodes are available: 1 Insufficient memory. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.`
 
 > Create a secret mysecret with values user=myuser and password=mypassword
 
