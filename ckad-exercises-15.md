@@ -102,3 +102,5 @@
 
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-configuration-5gda
+
+>> after all this exercise HELP recognise
