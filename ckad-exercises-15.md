@@ -143,9 +143,15 @@ OR
 
 > Create a secret mysecret with values user=myuser and password=mypassword
 
+`k create secret generic mysecret --from-literal=user=myuser --from-literal=password=mypassword`
+
 > List the secrets in all namespaces
 
+`k get secrets --all-namespaces`
+
 > Output the yaml of the secret created above
+
+`k get secrets -oyaml`
 
 > Create an nginx pod which reads username as the environment variable
 
