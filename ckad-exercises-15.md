@@ -41,5 +41,64 @@
 
 [np.txt](https://github.com/oleksiy5/ckad/files/10419378/np.txt)
 
+***
 
-https://dev.to/vijaydaswani/ckad-exam-practice-exercise-services-and-networking-2o8a
+# Configuration (18%)
+
+> List all the configmaps in the cluster
+
+> Create a configmap called myconfigmap with literal value appname=myapp
+
+> Verify the configmap we just created has this data
+
+> delete the configmap myconfigmap we just created
+
+> Create a file called config.txt with two values key1=value1 and key2=value2 and verify the file
+
+> Create a configmap named keyvalcfgmap and read data from the file config.txt and verify that configmap is created correctly
+
+> Create an nginx pod and load environment values from the above configmap keyvalcfgmap and exec into the pod and verify the environment variables and delete the pod
+
+> Create an env file file.env with var1=val1 and create a configmap envcfgmap from this env file and verify the configmap
+
+> Create an nginx pod and load environment values from the above configmap envcfgmap and exec into the pod and verify the environment variables and delete the pod
+
+> Create a configmap called cfgvolume with values var1=val1, var2=val2 and create an nginx pod with volume nginx-volume which reads data from this configmap cfgvolume and put it on the path /etc/cfg
+
+> Create a pod called secbusybox with the image busybox which executes command sleep 3600 and makes sure any Containers in the Pod, all processes run with user ID 1000 and with group id 2000 and verify.
+
+> Create the same pod as above this time set the securityContext for the container as well and verify that the securityContext of container overrides the Pod level securityContext.
+
+> Create pod with an nginx image and configure the pod with capabilities NET_ADMIN and SYS_TIME verify the capabilities
+
+> Create a Pod nginx and specify a memory request and a memory limit of 100Mi and 200Mi respectively.
+
+> Create a Pod nginx and specify a CPU request and a CPU limit of 0.5 and 1 respectively.
+
+> Create a Pod nginx and specify both CPU, memory requests and limits together and verify.
+
+> Create a Pod nginx and specify a memory request and a memory limit of 100Gi and 200Gi respectively which is too big for the nodes and verify pod fails to start because of insufficient memory
+
+> Create a secret mysecret with values user=myuser and password=mypassword
+
+> List the secrets in all namespaces
+
+> Output the yaml of the secret created above
+
+> Create an nginx pod which reads username as the environment variable
+
+> Create an nginx pod which loads the secret as environment variables
+
+> List all the service accounts in the default namespace
+
+> List all the service accounts in all namespaces
+
+> Create a service account called admin
+
+> Output the YAML file for the service account we just created
+
+> Create a busybox pod which executes this command sleep 3600 with the service account admin and verify
+
+
+
+https://dev.to/vijaydaswani/ckad-exam-practice-exercise-configuration-5gda
