@@ -23,12 +23,11 @@
 
 `k exec -it redis -- sh`
 
-> Create PersistentVolume named task-pv-volume with storage 10Gi, access modes ReadWriteOnce, storageClassName manual, and volume at /mnt/data and Create a PersistentVolumeClaim of at least 3Gi storage and access mode ReadWriteOnce and verify status is Bound.
-
 > Create an nginx pod with containerPort 80 and with a PersistentVolumeClaim task-pv-claim and has a mouth path "/usr/share/nginx/html".
 
-> 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10424491/pod.txt)
 
+`k exec -it redis -- sh`
 
 
 
