@@ -147,8 +147,19 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k rollout pause deploy webapp`
 
-> 
+> Update the deployment with the image version latest and check the history and verify nothing is going on.
 
+`k set image deploy/webapp nginx=nginx:latest`
+
+> Resume the rollout of the deployment
+
+`k rollout resume deployment webapp`
+
+> Check the rollout history and verify it has the new version
+
+`k rollout history deployment webapp --revision 7`
+
+> 
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 << NEXT cnoiniu net tatsk
