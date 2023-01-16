@@ -2,12 +2,31 @@
 
 [ckad-remote-desktop](https://killercoda.com/kimwuestkamp/scenario/cks-cka-ckad-remote-desktop)
 
+*** 
+
+# Multi-Container Pods (10%) 
+
+> Create a Pod with three busy box containers with commands “ls; sleep 3600;”, “echo Hello World; sleep 3600;” and “echo this is the third container; sleep 3600” respectively and check the status
+
+> Check the logs of each container that you just created
+
+> Check the previous logs of the second container busybox2 if any
+
+> Run command ls in the third container busybox3 of the above pod
+
+> Show metrics of the above pod containers and puts them into the file.log and verify
+
+> Create a Pod with main container busybox and which executes this “while true; do echo ‘Hi I am from Main container’ >> /var/log/index.html; sleep 5; done” and with sidecar container with nginx image which exposes on port 80. Use emptyDir Volume and mount this volume on path /var/log for busybox and on path /usr/share/nginx/html for nginx container. Verify both containers are running.
+
+> Exec into both containers and verify that main.txt exist and query the main.txt from sidecar container with curl localhost
+
+
+
+https://dev.to/vijaydaswani/ckad-exam-practice-exercise-multi-container-pods-1ffi
 
 ***
 
 # Pod Design (20%) 
-
-https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 > Get the pods with label information
 
