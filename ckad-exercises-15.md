@@ -159,7 +159,14 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k rollout history deployment webapp --revision 7`
 
-> 
+> Apply the autoscaling to this deployment with minimum 10 and maximum 20 replicas and target CPU of 85% and verify hpa is created and replicas are increased to 10 from 1.
+
+`k autoscale deployment webapp --min=10 --max=20 --cpu-percent=85`
+
+`k get hpa`
+
+
+
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 << NEXT cnoiniu net tatsk
