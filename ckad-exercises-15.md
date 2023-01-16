@@ -189,6 +189,20 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k logs busybox-8jg28`
 
+> Create the same job and make it run 10 times one after one
+
+`k explain job.spec --recursive | grep -i completions`
+
+`k explain job.spec.completions`
+
+or
+
+[jobspec-v1-batch](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#jobspec-v1-batch)
+
+`k create job busybox --image=busybox --dry-run=client -oyaml -- sh -c "echo 'Hello I am from job'" > hello-job.yaml`
+
+`# add spec.completions: 10`
+
 
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
