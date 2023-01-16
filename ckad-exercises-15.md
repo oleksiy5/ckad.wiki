@@ -6,7 +6,16 @@
 
 # Multi-Container Pods (10%) 
 
-> Create a Pod with three busy box containers with commands “ls; sleep 3600;”, “echo Hello World; sleep 3600;” and “echo this is the third container; sleep 3600” respectively and check the status
+> Create a Pod with three busybox containers with commands “ls; sleep 3600;”, “echo Hello World; sleep 3600;” and “echo this is the third container; sleep 3600” respectively and check the status
+[pod.txt](https://github.com/oleksiy5/ckad/files/10422409/pod.txt)
+
+`run busybox --image=busybox --dry-run=client -oyaml -- /bin/sh -c "ls; sleep 3600" > pod.txt`
+
+`k logs busybox -c busybox1`
+
+`k logs busybox -c busybox2`
+
+`k logs busybox -c busybox3`
 
 > Check the logs of each container that you just created
 
