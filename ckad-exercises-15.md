@@ -203,6 +203,14 @@ or
 
 `# add spec.completions: 10`
 
+> Create the same job and make it run 10 times parallel
+
+`# add spec.parallelism: 10`
+
+> Create a Cronjob with busybox image that prints date and hello from kubernetes cluster message for every minute.
+
+`k create cronjob busybox --schedule="*/1 * * * *"  --image=busybox -- sh -c "date; echo Hello I am from K8s cluster"`
+
 
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
