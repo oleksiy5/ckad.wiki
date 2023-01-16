@@ -2,6 +2,33 @@
 
 [ckad-remote-desktop](https://killercoda.com/kimwuestkamp/scenario/cks-cka-ckad-remote-desktop)
 
+***
+
+# State Persistence (8%) 
+
+> Create a hostPath PersistentVolume named task-pv-volume with storage 10Gi, access modes ReadWriteOnce, storageClassName manual, and volume at /mnt/data and verify.
+
+> Create a PersistentVolumeClaim of at least 3Gi storage and access mode ReadWriteOnce and verify status is Bound.
+
+> Create a Pod with an image Redis and configure a volume that lasts for the lifetime of the Pod.
+
+> Exec into the above pod and create a file named file.txt with the text ‘This is called the file’ in the path /data/redis and open another tab and exec again with the same pod and verifies file exist in the same path.
+
+> Create PersistentVolume named task-pv-volume with storage 10Gi, access modes ReadWriteOnce, storageClassName manual, and volume at /mnt/data and Create a PersistentVolumeClaim of at least 3Gi storage and access mode ReadWriteOnce and verify status is Bound.
+
+> Create an nginx pod with containerPort 80 and with a PersistentVolumeClaim task-pv-claim and has a mouth path "/usr/share/nginx/html".
+
+> 
+
+
+
+
+
+
+
+
+https://dev.to/vijaydaswani/ckad-exam-practice-exercise-state-persistence-ic8 
+
 *** 
 
 # Multi-Container Pods (10%) 
@@ -47,8 +74,6 @@
 `k exec -it busybox -c busybox -- sh`
 
 `k exec -it busybox -c nginx -- sh`
-
-https://dev.to/vijaydaswani/ckad-exam-practice-exercise-multi-container-pods-1ffi
 
 ***
 
