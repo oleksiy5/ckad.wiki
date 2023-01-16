@@ -44,7 +44,9 @@
 
 > Exec into both containers and verify that main.txt exist and query the main.txt from sidecar container with curl localhost
 
+`k exec -it busybox -c busybox -- sh`
 
+`k exec -it busybox -c nginx -- sh`
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-multi-container-pods-1ffi
 
