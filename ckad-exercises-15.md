@@ -8,6 +8,9 @@
 
 > Create a hostPath PersistentVolume named task-pv-volume with storage 10Gi, access modes ReadWriteOnce, storageClassName manual, and volume at /mnt/data and verify.
 
+[pv.txt](https://github.com/oleksiy5/ckad/files/10424291/pv.txt)
+
+
 > Create a PersistentVolumeClaim of at least 3Gi storage and access mode ReadWriteOnce and verify status is Bound.
 
 > Create a Pod with an image Redis and configure a volume that lasts for the lifetime of the Pod.
