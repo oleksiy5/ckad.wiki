@@ -165,8 +165,15 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 `k get hpa`
 
+> Create a Job with an image node which prints node version and also verifies there is a pod created for this job
 
+`kubectl create job nodeversion --image=node -- node -v`
 
+`kubectl get job -w`
+
+`kubectl get pod`
+
+'k logs <pod name>`
 
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 << NEXT cnoiniu net tatsk
