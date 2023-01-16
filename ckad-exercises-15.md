@@ -34,7 +34,13 @@
 
 > Create a Pod with main container busybox and which executes this “while true; do echo ‘Hi I am from Main container’ >> /var/log/index.html; sleep 5; done” and with sidecar container with nginx image which exposes on port 80. Use emptyDir Volume and mount this volume on path /var/log for busybox and on path /usr/share/nginx/html for nginx container. Verify both containers are running.
 
-k run busybox --image=busybox --dry-run=client -oyaml -- /bin/sh -c "while true; do echo 'Hi I am from Main Container' > /var/log/index.html; sleep 5; done" > pod.txt
+`k run busybox --image=busybox --dry-run=client -oyaml -- /bin/sh -c "while true; do echo 'Hi I am from Main Container' > /var/log/index.html; sleep 5; done" > pod.txt`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10424130/pod.txt)
+
+`k get po -o wide`
+
+`curl <pod ip>: 80`
 
 > Exec into both containers and verify that main.txt exist and query the main.txt from sidecar container with curl localhost
 
