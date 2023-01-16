@@ -13,9 +13,15 @@
 
 > Create a PersistentVolumeClaim of at least 3Gi storage and access mode ReadWriteOnce and verify status is Bound.
 
+[pvc.txt](https://github.com/oleksiy5/ckad/files/10424324/pvc.txt)
+
 > Create a Pod with an image Redis and configure a volume that lasts for the lifetime of the Pod.
 
+[pod.txt](https://github.com/oleksiy5/ckad/files/10424364/pod.txt)
+
 > Exec into the above pod and create a file named file.txt with the text ‘This is called the file’ in the path /data/redis and open another tab and exec again with the same pod and verifies file exist in the same path.
+
+`k exec -it redis -- sh`
 
 > Create PersistentVolume named task-pv-volume with storage 10Gi, access modes ReadWriteOnce, storageClassName manual, and volume at /mnt/data and Create a PersistentVolumeClaim of at least 3Gi storage and access mode ReadWriteOnce and verify status is Bound.
 
