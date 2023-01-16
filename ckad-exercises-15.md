@@ -4,6 +4,42 @@
 
 ***
 
+***
+
+# Core Concepts (13%) 
+
+> List all the pods showing name and namespace with a json path expression
+
+> Create an rabbitmq pod in a default namespace and verify the pod running
+
+> Output the yaml file of the pod you just created without the cluster-specific information
+
+> Create the nginx pod with version 1.17.4 and expose it on port 80
+
+> Change the Image version to 1.15-alpine for the pod you just created and verify the image version is updated
+
+> Change the Image version back to 1.17.1 for the pod you just updated and observe the changes
+
+> Check the Image version without the describe command
+
+> Create a busybox pod with command sleep 3600
+
+> Check the connection of the nginx pod from the busybox pod 
+
+> Create a busybox pod and echo message ‘How are you’ and delete it manually
+
+> Create a busybox pod and echo message ‘How are you’ and have it deleted immediately
+
+> Create an nginx pod and list the pod with different levels of verbosity
+
+> List the nginx pod with custom columns POD_NAME and POD_STATUS
+
+> List all the pods sorted by name
+
+> List all the pods sorted by created timestamp
+
+
+
 # State Persistence (8%) 
 
 > Create a hostPath PersistentVolume named task-pv-volume with storage 10Gi, access modes ReadWriteOnce, storageClassName manual, and volume at /mnt/data and verify.
