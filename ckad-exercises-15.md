@@ -175,6 +175,22 @@ https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 
 'k logs <pod name>`
 
+> Output the yaml file for the Job with the image busybox which echos “Hello I am from job”
+
+`k create job busybox --image=busybox --dry-run=client -oyaml -- sh -c "echo 'Hello I am from job'"`
+
+> Copy the above YAML file to hello-job.yaml file and create the job
+
+`k create job busybox --image=busybox --dry-run=client -oyaml -- sh -c "echo 'Hello I am from job'" > hello-job.yaml`
+
+`k create -f hello-job.yaml`
+
+> Verify the job and the associated pod is created and check the logs as well
+
+`k logs busybox-8jg28`
+
+
+
 https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
 << NEXT cnoiniu net tatsk
 
