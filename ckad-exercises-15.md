@@ -12,19 +12,25 @@
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10422409/pod.txt)
 
+> Check the logs of each container that you just created
+
 `k logs busybox -c busybox1`
 
 `k logs busybox -c busybox2`
 
 `k logs busybox -c busybox3`
 
-> Check the logs of each container that you just created
-
 > Check the previous logs of the second container busybox2 if any
+
+`k logs busybox -c busybox2 --previous`
 
 > Run command ls in the third container busybox3 of the above pod
 
+`k exec -it busybox -c busybox3 -- ls`
+
 > Show metrics of the above pod containers and puts them into the file.log and verify
+
+`k top pod busybox --containers > file.log`
 
 > Create a Pod with main container busybox and which executes this “while true; do echo ‘Hi I am from Main container’ >> /var/log/index.html; sleep 5; done” and with sidecar container with nginx image which exposes on port 80. Use emptyDir Volume and mount this volume on path /var/log for busybox and on path /usr/share/nginx/html for nginx container. Verify both containers are running.
 
