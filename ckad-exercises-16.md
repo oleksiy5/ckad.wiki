@@ -74,7 +74,29 @@ Application packages in Helm are called charts, and you can install a chart from
 
 `helm install devesite bitnami/drupal`
 
+> List the installations
 
+`helm list`
+
+`helm list -A`
+
+> Upgrade an installation
+
+`helm install ng bitnami/nginx-intel --version 2.0.7`
+
+`k describe deployments.apps | grep -i image:`
+
+`helm list`
+
+> Upgrade a release. You will first install a new chart and then upgrade it to a more recent chart version.
+
+`helm list`
+
+`helm search repo bitnami/nginx-intel --versions`
+
+`helm upgrade ng bitnami/nginx-intel --version 2.1.15`
+
+`helm list`
 
 [helm cli](https://helm.sh/docs/helm/helm/)
 
