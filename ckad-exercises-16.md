@@ -62,6 +62,18 @@ Application packages in Helm are called charts, and you can install a chart from
 
 > Add the bitnami respository search a Chart repo Install a helm chart.
 
+`helm repo add bitnami https://charts.bitnami.com/bitnami`
+
+> Add the bitnami repository search a Chart repo Install a helm chart.
+
+`helm repo list`
+
+`helm search repo drupal`
+
+`helm search repo drupal --versions`
+
+`helm install devesite bitnami/drupal`
+
 
 
 [helm cli](https://helm.sh/docs/helm/helm/)
