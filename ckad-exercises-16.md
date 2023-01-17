@@ -38,7 +38,7 @@ But some apps need a stable environment, where objects are created in a known or
 
 StatefulSets are Pod controllers which can create multiple replicas in a stable environment. Replicas have known names, start consecutively and are individually addressable within the cluster.
 
-``
+[statefulset.txt](https://github.com/oleksiy5/ckad/files/10431120/statefulset.txt)
 
 [lab](https://kubernetes.courselabs.co/labs/statefulsets/)
 
