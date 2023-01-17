@@ -4,13 +4,11 @@
 
 ***
 
-***
-
 # Core Concepts (13%) 
 
-> List all the pods showing name and namespace with a json path expression
+> List all the pods showing name and namespace with a json path expression.
 
-> Create an rabbitmq pod in a default namespace and verify the pod running
+> Create an rabbitmq pod in a default namespace and verify the pod running.
 
 > Output the yaml file of the pod you just created without the cluster-specific information
 
@@ -37,8 +35,6 @@
 > List all the pods sorted by name
 
 > List all the pods sorted by created timestamp
-
-
 
 # State Persistence (8%) 
 
