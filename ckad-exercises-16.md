@@ -42,4 +42,6 @@ StatefulSets are Pod controllers which can create multiple replicas in a stable 
 
 [lab](https://kubernetes.courselabs.co/labs/statefulsets/)
 
+# Packaging and Deploying Apps with Helm
 
+[lab](https://kubernetes.courselabs.co/labs/helm/)
