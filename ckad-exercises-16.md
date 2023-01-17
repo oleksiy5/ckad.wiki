@@ -122,4 +122,8 @@ to do create my won chart and packages
 
 https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOykAW_q-SehGv62KgGQ:1673948785395&q=helm+ckad+exam+questions&sa=X&ved=2ahUKEwi05-aVqc78AhVK4qQKHV_kAToQ8ccDegQIDRAD&biw=1280&bih=593&dpr=1.5#fpstate=ive&vld=cid:b55ae257,vid:xySXLeVjtI0
 
+> You have access to multiple clusters from your main terminal throught `kubeclt` context. Write all those context names into `/opt/course/1/contexts`. 
+
+Next write a command to display the current context into `/opt/course/1/context_default_no_kubectl.sh`, but without the use of `kubectl`. 
+
 
