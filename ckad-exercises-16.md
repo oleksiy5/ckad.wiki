@@ -98,6 +98,8 @@ Application packages in Helm are called charts, and you can install a chart from
 
 `helm list`
 
+> Create a new release named ng2 of chart bitnami/apache.. make sure it has 2 replicas.
+
 [helm cli](https://helm.sh/docs/helm/helm/)
 
 to do create my won chart and packages
