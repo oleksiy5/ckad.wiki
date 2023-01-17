@@ -48,4 +48,6 @@ Helm adds a templating language on top of the standard Kubernetes YAML. You turn
 
 Application packages in Helm are called charts, and you can install a chart from a local folder, a compressed archive, or from a remote chart repository (similar to Docker Hub, but for apps). Charts just contain the YAML templates so they're small downloads - container images are still pulled from the image registry.
 
+[quickstart](https://helm.sh/docs/intro/quickstart/)
+
 [lab](https://kubernetes.courselabs.co/labs/helm/)
