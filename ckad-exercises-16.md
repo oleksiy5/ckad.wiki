@@ -60,6 +60,8 @@ Application packages in Helm are called charts, and you can install a chart from
 
 `helm install bitnami/mysql --generate-name`
 
+[helm cli](https://helm.sh/docs/helm/helm/)
+
 to do create my won chart and packages
 
 export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
