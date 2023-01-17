@@ -60,6 +60,10 @@ Application packages in Helm are called charts, and you can install a chart from
 
 `helm install bitnami/mysql --generate-name`
 
+> Add the bitnami respository search a Chart repo Install a helm chart.
+
+
+
 [helm cli](https://helm.sh/docs/helm/helm/)
 
 to do create my won chart and packages
