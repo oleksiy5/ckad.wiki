@@ -16,4 +16,10 @@ Deployments are better suited to most apps and DaemonSets are less common, but y
 
 [ds.txt](https://github.com/oleksiy5/ckad/files/10430911/ds.txt)
 
+[daemonset](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/)
+
+[daemonset.yaml](https://k8s.io/examples/controllers/daemonset.yaml)
+
+# ...
+
 
