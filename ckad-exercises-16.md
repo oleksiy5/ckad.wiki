@@ -154,9 +154,13 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 
 `k describe pod/pod1`
 
-`write reason to file`
+`write reason to file about Taints`
 
+> Use context 'kubectl config use-context default'. There are two Pods named `abs-*` in `default` namespace. C13 management asked you to scale the Pods down to one replica to save resources. Record the action.
 
+`k get all -n default`
+
+`k edit statefulset` -n default`
 
 
 
