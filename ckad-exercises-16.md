@@ -20,6 +20,8 @@ Deployments are better suited to most apps and DaemonSets are less common, but y
 
 [daemonset.yaml](https://k8s.io/examples/controllers/daemonset.yaml)
 
+[lab](https://kubernetes.courselabs.co/labs/daemonsets/)
+
 # ...
 
 
