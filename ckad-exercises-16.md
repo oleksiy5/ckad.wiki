@@ -48,6 +48,9 @@ Helm adds a templating language on top of the standard Kubernetes YAML. You turn
 
 Application packages in Helm are called charts, and you can install a chart from a local folder, a compressed archive, or from a remote chart repository (similar to Docker Hub, but for apps). Charts just contain the YAML templates so they're small downloads - container images are still pulled from the image registry.
 
+export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
+
+
 buntu $ helm install bitnami/mysql --generate-name
 Error: INSTALLATION FAILED: Kubernetes cluster unreachable: Get "http://localhost:8080/version": dial tcp 127.0.0.1:8080: connect: connection refused
 
