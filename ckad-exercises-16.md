@@ -108,15 +108,18 @@ Application packages in Helm are called charts, and you can install a chart from
 
 `helm uninstall`
 
-https://www.youtube.com/watch?v=Yvau_8GIFMM 
 [helm cli](https://helm.sh/docs/helm/helm/)
 
 to do create my won chart and packages
 
-export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
-buntu $ 
-Error: INSTALLATION FAILED: Kubernetes cluster unreachable: Get "http://localhost:8080/version": dial tcp 127.0.0.1:8080: connect: connection refused
-
 [quickstart](https://helm.sh/docs/intro/quickstart/)
 
 [lab](https://kubernetes.courselabs.co/labs/helm/)
+
+***
+
+# exercises
+
+https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOykAW_q-SehGv62KgGQ:1673948785395&q=helm+ckad+exam+questions&sa=X&ved=2ahUKEwi05-aVqc78AhVK4qQKHV_kAToQ8ccDegQIDRAD&biw=1280&bih=593&dpr=1.5#fpstate=ive&vld=cid:b55ae257,vid:xySXLeVjtI0
+
+
