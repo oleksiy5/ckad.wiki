@@ -124,6 +124,16 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 
 > You have access to multiple clusters from your main terminal throught `kubeclt` context. Write all those context names into `/opt/course/1/contexts`. 
 
-Next write a command to display the current context into `/opt/course/1/context_default_no_kubectl.sh`, but without the use of `kubectl`. 
+`k config get-contexts  > contexts`
+
+`echo `kubectl config get-contexts`  > context_default_kubectl.sh`
+
+> Next write a command to display the `current context` into `/opt/course/1/context_default_kubectl.sh`, the command should use `kubectl`. 
+
+`echo 'kubectl config current-context' > context_default_kubectl.sh`
+
+`bash context_default_kubectl.sh`
+
+`sh context_default_kubectl.sh`
 
 
