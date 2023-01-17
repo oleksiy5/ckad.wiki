@@ -140,7 +140,9 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 
 `echo 'bash context_default_kubectl.sh' > context_default_no_kubectl.sh`
 
+> Use context: `kubectl config use-context default`. Create a single pod of image `httpd:2.4.41-alpine` in namespace `default`. The pod should be named `pod1` and the container should be named `pod1-container`. This pod should only be schedule on a master node, do not add new labels any nodes.
 
+Shorty write the reason on why pods are by default not scheduled on master nodes into 'mester_schedule_reason'
 
 
 
