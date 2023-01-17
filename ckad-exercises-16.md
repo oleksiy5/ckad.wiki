@@ -104,7 +104,10 @@ Application packages in Helm are called charts, and you can install a chart from
 
 `helm install ng2 bitnami/apache --set replicaCount=2`
 
-helm install ng2 bitnami/apache --set replicaCount=2
+> Delete the installation
+
+`helm uninstall`
+
 https://www.youtube.com/watch?v=Yvau_8GIFMM 
 [helm cli](https://helm.sh/docs/helm/helm/)
 
