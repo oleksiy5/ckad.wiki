@@ -212,8 +212,12 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 
 `k get daemonset -n project-tiger --show-labels`
 
+> Use context `kubectl config use-context default`. Use ns `project-tiger` for the following. Create a deployment named `deploy-important` with label `id=very-important` (the pods should also have this label) and `3` replicas. It should contain two containers, the first named `container1` with image `nginx:1.17.6-alpine` and the second one named `container2` with image `kubernetes/pause`.
+> They should be only ever `one` pod of that deployment running on `one` worker node. We have two worker nodes: `cluser1-worker1` and `cluster1-worker2`. Because the deployment has three replicas the result should be that on both nodes `one` pod is running. The third pod won't be scheduled, unless a new worker node will be added.
+> In a way we kind of simulate the behaviour of DaemonSet here, but using a deployment and a fixed number of replicas.
 
-... 
+
+...
 
 
 
