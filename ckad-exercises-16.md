@@ -168,8 +168,8 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 [find_pods.txt](https://github.com/oleksiy5/ckad/files/10441811/find_pods.txt)
 
 > Use context `kubectl config use-context default`. 
-> Create a new `PersistentVolume` named `safari-pv`. It should have a capacity of `2Gi` accessMode `ReadWriteOnce`, hostPath `/Volumes/Data` and `no stogaeClassName defined`. 
-> Next create a new PersistentVolumeClaim in namespace `project-tiger` named `safari-pvc`. It should request `2Gi` storage, accessMode `ReadWriteOnce` and should `not define a storageClassName`. The PVC should bound to the PV correctly. 
+> Create a new `PersistentVolume` named `safari-pv`. It should have a capacity of `2Gi` accessMode `ReadWriteOnce`, hostPath `/Volumes/Data` and `stogaeClassName defined`. 
+> Next create a new PersistentVolumeClaim in namespace `project-tiger` named `safari-pvc`. It should request `2Gi` storage, accessMode `ReadWriteOnce` and should `define a storageClassName`. The PVC should bound to the PV correctly. 
 > Finally create a new Deployment `safari` in namespace `project-tiger` with mounts that volume at `tmp/safari-data`. The Pods of that Deployment should be of image `httpd:2/4/41/-alpine`.
 
 `kubectl config use-context default`
