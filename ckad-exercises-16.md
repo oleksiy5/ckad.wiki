@@ -200,8 +200,20 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 [rb.txt](https://github.com/oleksiy5/ckad/files/10444759/rb.txt)
 
 
+> Use context: `kubectl config use-context default`. Use namespace `project-tiger` for the following. Create a `DaemonSet` named `ds-important` with image `httpd:2.4-alpine` and labels `id=ds-important` and `uid=281`. The pods it creates should request `10` milicore CPU and `10` mebibite memory. The pods of that DaemonSet should run on all nodes, master and worker.
 
-46:00
+`k create ns project-tiger`
+
+`k explain daemonset.spec --recursive | grep -C 5 -i node`
+
+`k explain daemonset.spec.template.spec | grep -i nodeName`
+
+[ds.txt](https://github.com/oleksiy5/ckad/files/10444980/ds.txt)
+
+
+... 
+
+
 
 > Use context: `kubectl config use-context default`. Do the following in namespace `default`. Create a single pod named `ready-if-service-ready` of image `nginx:1.16.1-alpine`. Configure a LivenessProbe which simply runs `true`. Also, configure a ReadinessProbe which does check if the URL `http://service-am-i-ready:80` is reachable, you can use `wget -T2- -O- HTTP://service-am-i-ready:80` for this. Start the pod and confirm it isn't ready because of the ReadinessProbe. 
 
