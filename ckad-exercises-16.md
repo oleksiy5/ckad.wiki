@@ -170,7 +170,7 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 > Use context `kubectl config use-context default`. 
 > Create a new `PersistentVolume` named `safari-pv`. It should have a capacity of `2Gi` accessMode `ReadWriteOnce`, hostPath `/Volumes/Data` and `stogaeClassName defined`. 
 > Next create a new PersistentVolumeClaim in namespace `project-tiger` named `safari-pvc`. It should request `2Gi` storage, accessMode `ReadWriteOnce` and should `define a storageClassName`. The PVC should bound to the PV correctly. 
-> Finally create a new Deployment `safari` in namespace `project-tiger` with mounts that volume at `tmp/safari-data`. The Pods of that Deployment should be of image `httpd:2/4/41/-alpine`.
+> Finally create a new Deployment `safari` in namespace `project-tiger` with mounts that volume at `/tmp/safari-data`. The Pods of that Deployment should be of image `httpd:2.4.41-alpine`.
 
 `kubectl config use-context default`
 
@@ -179,7 +179,9 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 [pvc.txt](https://github.com/oleksiy5/ckad/files/10442056/pvc.txt)
 [pv.txt](https://github.com/oleksiy5/ckad/files/10442057/pv.txt)
 
+` k create deployment safari --image=httpd:2.4.41-alpine --dry-run=client -oyaml > d.txt`
 
+[d.txt](https://github.com/oleksiy5/ckad/files/10442092/d.txt)
 
 > Use context: `kubectl config use-context default`. Do the following in namespace `default`. Create a single pod named `ready-if-service-ready` of image `nginx:1.16.1-alpine`. Configure a LivenessProbe which simply runs `true`. Also, configure a ReadinessProbe which does check if the URL `http://service-am-i-ready:80` is reachable, you can use `wget -T2- -O- HTTP://service-am-i-ready:80` for this. Start the pod and confirm it isn't ready because of the ReadinessProbe. 
 
