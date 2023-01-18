@@ -227,6 +227,9 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 > Check the logs of container `c3` to confirm correct setup.
 
  next 53:17
+c3 probelm
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10446052/pod.txt)
 
 ...
 
