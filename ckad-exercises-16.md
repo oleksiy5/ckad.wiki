@@ -210,6 +210,8 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 
 [ds.txt](https://github.com/oleksiy5/ckad/files/10444980/ds.txt)
 
+`k get daemonset -n project-tiger --show-labels`
+
 
 ... 
 
