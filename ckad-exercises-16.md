@@ -176,10 +176,9 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 
 `k create ns project-tiger`
 
-[pv.txt](https://github.com/oleksiy5/ckad/files/10441883/pv.txt)
+[pvc.txt](https://github.com/oleksiy5/ckad/files/10442056/pvc.txt)
+[pv.txt](https://github.com/oleksiy5/ckad/files/10442057/pv.txt)
 
-
-[pvc.txt](https://github.com/oleksiy5/ckad/files/10441957/pvc.txt)
 
 
 > Use context: `kubectl config use-context default`. Do the following in namespace `default`. Create a single pod named `ready-if-service-ready` of image `nginx:1.16.1-alpine`. Configure a LivenessProbe which simply runs `true`. Also, configure a ReadinessProbe which does check if the URL `http://service-am-i-ready:80` is reachable, you can use `wget -T2- -O- HTTP://service-am-i-ready:80` for this. Start the pod and confirm it isn't ready because of the ReadinessProbe. 
