@@ -195,6 +195,7 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 
 [sa.txt](https://github.com/oleksiy5/ckad/files/10442164/sa.txt)
 
+[r.txt](https://github.com/oleksiy5/ckad/files/10442235/r.txt)
 
 
 
