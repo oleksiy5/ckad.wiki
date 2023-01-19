@@ -226,11 +226,15 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 > Container `c3` should be of image `busybox:1.31.1` and constantly send the content of the file `date.log` from the shared volume to `stdout`. You can use `tail -f /your/vol/path/date.log` for this.
 > Check the logs of container `c3` to confirm the correct setup.
 
- next 53:17
+`k exec -it multi-container-playgroud -c c1 -- env | grep -i my_node`
 
-[pod.txt](https://github.com/oleksiy5/ckad/files/10446052/pod.txt)
+`k exec -it multi-container-playgroud -c c2 -- cat /your/vol/path/date.log`
 
 `k logs multi-container-playgroud -c c3`
+
+[pod.txt](https://github.com/oleksiy5/ckad/files/10452919/pod.txt)
+
+
 
 ...
 
