@@ -32,7 +32,7 @@ https://kubernetes.courselabs.co/
 
 `k run ready-if-service-rady --image=nginx:1.16.1-alpine --dry-run=client -oyaml > p.txt`
 
-[p.txt](https://github.com/oleksiy5/ckad/files/10453553/p.txt)
+[p.txt](https://github.com/oleksiy5/ckad/files/10453627/p.txt)
 
 [p2.txt](https://github.com/oleksiy5/ckad/files/10453561/p2.txt)
 
