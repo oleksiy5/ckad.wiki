@@ -34,6 +34,10 @@ https://kubernetes.courselabs.co/
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10453627/p.txt)
 
+`k run  am-i-ready --image=nginx:1.16.1-alpine --labels=id=cross-server-read`
+
+or
+
 [p2.txt](https://github.com/oleksiy5/ckad/files/10453561/p2.txt)
 
 `k expose po/am-i-ready --name=service-am-i-ready --port=80`
