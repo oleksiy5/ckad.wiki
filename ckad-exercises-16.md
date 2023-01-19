@@ -20,6 +20,9 @@ https://kubernetes.courselabs.co/
 
 > Create a single pod of image `httpd:2.4.41-alpine` in ns `default`. The pod should be named `pod1` and the container should be named `pod1-c`. This pod should only be scheduled on a `master node`, do not add any labels any nodes. 
 
+`k get nodes`
+
+`k explain pod --recursive | grep -i node`
 
 
 ***
