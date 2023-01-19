@@ -28,8 +28,7 @@ https://kubernetes.courselabs.co/
 
 > Create a single pod names `ready-if-service-rady` of image `nginx:1.16.1-alpine`. Configure a `LivenessProbe` which simply runs `true`. Also configure a `ReadinessProbe` which does check it the url `http://service-am-i-ready:80` is reachable, you can use `wget -T2- -O- http://service-am-i-ready:80` for this. Start the pod and confirm it isn't ready because of the `ReadinessProbe`. 
 > Create a second pod named `am-i-ready` of image `nginx:1.16.1-alpine` which label `id: cross-server-ready`. The already existing service `service-am-i-ready` should now have that second pod as endpoint. 
-
-Now the first pod should be in a ready state, confirm that. 
+> Now the first pod should be in a ready state, confirm that. 
 
 
 ***
