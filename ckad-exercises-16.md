@@ -26,6 +26,7 @@ https://kubernetes.courselabs.co/
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10453260/p.txt)
 
+> Create 
 
 ***
 
