@@ -34,6 +34,9 @@ https://kubernetes.courselabs.co/
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10453553/p.txt)
 
+[p2.txt](https://github.com/oleksiy5/ckad/files/10453561/p2.txt)
+
+`k expose po/am-i-ready --name=service-am-i-ready --port=80`
 
 ***
 
