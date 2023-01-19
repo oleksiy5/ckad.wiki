@@ -214,14 +214,6 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 
 `k get daemonset -n project-tiger --show-labels`
 
-> Use context `kubectl config use-context default`. Use ns `project-tiger` for the following. Create a deployment named `deploy-important` with label `id=very-important` (the pods should also have this label) and `3` replicas. It should contain `two containers`, the first named `container1` with image `nginx:1.17.6-alpine` and the second one named `container2` with image `kubernetes/pause`.
-> They should be only ever `one` pod of that deployment running on `one` worker node. We have two worker nodes: `cluser1-worker1` and `cluster1-worker2`. Because the deployment has three replicas the result should be that on both nodes `one` pod is running. The third pod won't be scheduled, unless a new worker node will be added.
-> In a way we kind of simulate the behaviour of DaemonSet here, but using a deployment and a fixed number of replicas.
-
-`k create ns project-tiger`
-
-51:40
-
 > Create a pod names `multi-container-playgroud` in ns `default` with three containers, named `c1`, `c2`, `c3`. There should be a volume attached to that pod and mounted into every container, but the volume shouldn't be persisted or shared with other pods.
 > Container `c1` should be of image `nginx:1.17.6-alpine` and have the name of the node where its Pod is running on value available as environment variable `MY_NODE_NAME`.
 > Container `c2` should be of image `busybox:1.31.1` and write the output of the `date` command every second in the shared volume into file `date.log`. You can use `while true; do date > /your/vol/path/date.log; sleep 1; done`
@@ -235,18 +227,6 @@ https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOy
 `k logs multi-container-playgroud -c c3`
 
 [pod.txt](https://github.com/oleksiy5/ckad/files/10452919/pod.txt)
-
-
-
-
-
-> Use context: `kubectl config use-context default`. Do the following in namespace `default`. Create a single pod named `ready-if-service-ready` of image `nginx:1.16.1-alpine`. Configure a LivenessProbe which simply runs `true`. Also, configure a ReadinessProbe which does check if the URL `http://service-am-i-ready:80` is reachable, you can use `wget -T2- -O- HTTP://service-am-i-ready:80` for this. Start the pod and confirm it isn't ready because of the ReadinessProbe. 
-
-> Create a second pod named `am-i-ready` of image `nginx:1.16.1-alpine` with label `id: cross-server-ready`. The already existing service `service-am-i ready` should now have that second pod as endpoint. Now the first should be in ready state, confirm that.
-
-to d>>>
-https://www.youtube.com/watch?v=xySXLeVjtI0
-
 
 
 
