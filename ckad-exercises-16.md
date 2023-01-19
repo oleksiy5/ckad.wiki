@@ -2,6 +2,8 @@
 
 [ckad-remote-desktop](https://killercoda.com/kimwuestkamp/scenario/cks-cka-ckad-remote-desktop)
 
+[cheatsheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
+
 https://kubernetes.courselabs.co/
 
 ***
