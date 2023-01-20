@@ -41,6 +41,26 @@ Write the YAML file for the Service that meets these requirements.
 
 ***
 
+You have been asked to create a Kubernetes ConfigMap that will store the configuration for a web application. The ConfigMap should have the following requirements:
+
+    It should have two key-value pairs: "username" and "password"
+    The values for "username" and "password" should be stored as plain text
+    It should be created from a file named "config.txt" that is located in the local directory
+
+Write the command to create the ConfigMap using kubectl that meets these requirements."
+
+or
+
+"You have been asked to create a Kubernetes Secret that will store the sensitive information for a web application. The Secret should have the following requirements:
+
+    It should have two key-value pairs: "username" and "password"
+    The values for "username" and "password" should be stored as base64 encoded
+    It should be created from a file named "secret.txt" that is located in the local directory
+
+Write the command to create the Secret using kubectl that meets these requirements.
+
+***
+
 
 > Use context `k config use-context default`.
 > Write a command into `cluster_events.sh` which shows the latest events in the in the whole cluster, order by time. Use `kubectl` for it.
