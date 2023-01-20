@@ -18,6 +18,30 @@ https://kubernetes.courselabs.co/
 
 # exercises
 
+***
+
+You have been asked to create a Kubernetes Deployment that will run a containerized web application. The Deployment should have the following requirements:
+*     3 replicas of the container
+*     The container should run on ports 80 and 443
+*     The container should be pulled from a private registry
+*     The container should have a liveness probe on port 80
+*     The container should have a readiness probe on port 443
+Write the YAML file for the Deployment that meets these requirements.
+
+***
+
+You have been asked to create a Kubernetes Service that will load balance traffic to a set of Pods running a web application. The Service should have the following requirements:
+
+*     It should be a ClusterIP type service
+*     It should listen on port 80
+*     It should target Pods with the label "app=mywebapp"
+*     It should have a session affinity configuration to route client requests to the same Pod for a period of 60 minutes
+
+Write the YAML file for the Service that meets these requirements.
+
+***
+
+
 > Use context `k config use-context default`.
 > Write a command into `cluster_events.sh` which shows the latest events in the in the whole cluster, order by time. Use `kubectl` for it.
 > Now kill the `kube-proxy` pod running on node `ubuntu` and write the events this caused into `pod_kill.log`.
