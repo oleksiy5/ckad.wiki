@@ -18,6 +18,12 @@ https://kubernetes.courselabs.co/
 
 # exercises
 
+> Use context `k config use-context default`.
+> Write a command into `cluster_events.sh` which shows the latest events in the in the whole cluster, order by time. Use `kubectl` for it.
+> Now kill the `kube-proxy` pod running on node `ubuntu` and write the events this caused into `pod_kill.log`.
+> Finaly kill the containered container of the `kube-proxy` pod on node `ubuntu` and write the events into `container_kill.log`
+> Do you noticed differences in the events both actions caused?
+
 > Create a single pod of image `httpd:2.4.41-alpine` in ns `default`. The pod should be named `pod1` and the container should be named `pod1-c`. This pod should only be scheduled on a `master node`, do not add any labels any nodes. 
 
 `k get nodes`
