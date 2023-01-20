@@ -21,41 +21,40 @@ https://kubernetes.courselabs.co/
 ***
 
 You have been asked to create a Kubernetes Deployment that will run a containerized web application. The Deployment should have the following requirements:
-*     3 replicas of the container
-*     The container should run on ports 80 and 443
-*     The container should be pulled from a private registry
-*     The container should have a liveness probe on port 80
-*     The container should have a readiness probe on port 443
+1. 3 replicas of the container
+1. The container should run on ports 80 and 443
+1. The container should be pulled from a private registry
+1. The container should have a liveness probe on port 80
+1. The container should have a readiness probe on port 443
 Write the YAML file for the Deployment that meets these requirements.
 
 ***
 
 You have been asked to create a Kubernetes Service that will load balance traffic to a set of Pods running a web application. The Service should have the following requirements:
 
-*     It should be a ClusterIP type service
-*     It should listen on port 80
-*     It should target Pods with the label "app=mywebapp"
-*     It should have a session affinity configuration to route client requests to the same Pod for a period of 60 minutes
+1. It should be a ClusterIP type service
+1. It should listen on port 80
+1. It should target Pods with the label "app=mywebapp"
+1. It should have a session affinity configuration to route client requests to the same Pod for a period of 60 minutes
 
 Write the YAML file for the Service that meets these requirements.
 
 ***
 
 You have been asked to create a Kubernetes ConfigMap that will store the configuration for a web application. The ConfigMap should have the following requirements:
-
-    It should have two key-value pairs: "username" and "password"
-    The values for "username" and "password" should be stored as plain text
-    It should be created from a file named "config.txt" that is located in the local directory
+1. It should have two key-value pairs: "username" and "password"
+1. The values for "username" and "password" should be stored as plain text
+1. It should be created from a file named "config.txt" that is located in the local directory
 
 Write the command to create the ConfigMap using kubectl that meets these requirements."
 
-or
+***
 
 "You have been asked to create a Kubernetes Secret that will store the sensitive information for a web application. The Secret should have the following requirements:
 
-    It should have two key-value pairs: "username" and "password"
-    The values for "username" and "password" should be stored as base64 encoded
-    It should be created from a file named "secret.txt" that is located in the local directory
+1. It should have two key-value pairs: "username" and "password"
+1. The values for "username" and "password" should be stored as base64 encoded
+1. It should be created from a file named "secret.txt" that is located in the local directory
 
 Write the command to create the Secret using kubectl that meets these requirements.
 
