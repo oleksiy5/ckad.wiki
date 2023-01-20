@@ -28,6 +28,8 @@ https://kubernetes.courselabs.co/
 
 [cluster_events.txt](https://github.com/oleksiy5/ckad/files/10462972/cluster_events.txt)
 
+`bash cluster_events.txt > pod_kill.log`
+
 > Create a single pod of image `httpd:2.4.41-alpine` in ns `default`. The pod should be named `pod1` and the container should be named `pod1-c`. This pod should only be scheduled on a `master node`, do not add any labels any nodes. 
 
 `k get nodes`
