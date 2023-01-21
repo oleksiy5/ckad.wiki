@@ -24,28 +24,17 @@ https://kubernetes.courselabs.co/
 
 How would you configure network policies to restrict communication between pods in a namespace?
 
-> apiVersion: networking.k8s.io/v1
-> kind: NetworkPolicy
-> metadata:
->   name: my-network-policy
->   namespace: my-namespace
-> spec:
->   podSelector:
->     matchLabels:
->       app: my-app
->   policyTypes:
->   - Ingress
->   ingress:
->   - from:
->     - podSelector:
->         matchLabels:
->           app: my-app
 
 
 ***
 
 How would you configure a Kubernetes service to use a load balancer?
+
+***
+
 How would you configure a Kubernetes ingress to route traffic to multiple services based on the hostname or path?
+
+
 How would you configure a pod to use a specific network interface?
 How would you configure a Kubernetes service to use a specific port?
 How would you configure a Kubernetes service to use a NodePort?
