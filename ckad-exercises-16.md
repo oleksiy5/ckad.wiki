@@ -21,6 +21,18 @@ https://kubernetes.courselabs.co/
 # exercises
 
 ***
+Create a ConfigMap named "web-app-config" with two key-value pairs: "username" and "password". You can create it by using the command kubectl create configmap web-app-config --from-literal=username=myuser --from-literal=password=mypassword.
+
+Create a Secret named "web-app-secret" with two key-value pairs: "username" and "password". The values for "username" and "password" should be stored as base64 encoded. You can create it by using the command kubectl create secret generic web-app-secret --from-literal=username=$(echo -n "myuser" | base64) --from-literal=password=$(echo -n "mypassword" | base64)
+
+Create a Pod named "web-app-pod" that uses an image of your choice and runs a simple command such as "sleep infinity". You can use the command kubectl create -f pod.yaml where pod.yaml is the yaml file that defines the pod resource with the image and command you want to use.
+
+In the pod.yaml file, add the following under the spec section:
+1. Update the pod by using the command kubectl apply -f pod.yaml
+1. Verify that the ConfigMap and Secret are correctly attached to the Pod by using the command kubectl describe pod web-app-pod
+1. Verify that the pod is able to access the ConfigMap and Secret data by using the command kubectl exec -it web-app-pod -- bash and then running echo $username and echo $password inside the pod.
+
+***
 
 You have been asked to create a Kubernetes Deployment that will run a containerized web application. The Deployment should have the following requirements:
 1. 3 replicas of the container
