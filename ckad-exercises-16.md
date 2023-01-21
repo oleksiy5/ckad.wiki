@@ -31,6 +31,10 @@ How would you configure network policies to restrict communication between pods 
 
 How would you configure a Kubernetes service to use a load balancer?
 
+`k run ng --image=nginx`
+
+`k expose pod ng --name=lb --type=LoadBalancer --port=80`
+
 ***
 
 How would you configure a Kubernetes ingress to route traffic to multiple services based on the hostname or path?
