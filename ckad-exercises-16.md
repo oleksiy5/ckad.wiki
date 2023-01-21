@@ -60,6 +60,8 @@ You have been asked to create a Kubernetes ConfigMap that will store the configu
 
 Write the command to create the ConfigMap using kubectl that meets these requirements."
 
+`k create configmap mycfg --from-file=config.txt`
+
 ***
 
 "You have been asked to create a Kubernetes Secret that will store the sensitive information for a web application. The Secret should have the following requirements:
@@ -69,6 +71,8 @@ Write the command to create the ConfigMap using kubectl that meets these require
 1. It should be created from a file named "secret.txt" that is located in the local directory
 
 Write the command to create the Secret using kubectl that meets these requirements.
+
+`k create secret generic mysec --from-file=secret.txt`
 
 ***
 
