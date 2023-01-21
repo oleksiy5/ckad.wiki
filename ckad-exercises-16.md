@@ -24,18 +24,16 @@ https://kubernetes.courselabs.co/
 
 You have been asked to create a Kubernetes Deployment that will run a containerized web application. The Deployment should have the following requirements:
 1. 3 replicas of the container
-1. The container should run on ports 80 and 443
+1. The container should run on ports 80
 1. The container should be pulled from a private registry
 1. The container should have a liveness probe on port 80
-1. The container should have a readiness probe on port 443
+1. The container should have a readiness probe on port 80
 
 Write the YAML file for the Deployment that meets these requirements.
 
 `k create deployment ng --image=nginx --port=80 --replicas=3 --dry-run=client -oyaml > d.txt`
 
-
-[d.txt](https://github.com/oleksiy5/ckad/files/10463137/d.txt)
-... todo and ask bota
+[d.txt](https://github.com/oleksiy5/ckad/files/10471368/d.txt)
 
 ***
 
