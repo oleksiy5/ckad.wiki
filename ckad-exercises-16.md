@@ -46,6 +46,11 @@ You have been asked to create a Kubernetes Service that will load balance traffi
 
 Write the YAML file for the Service that meets these requirements.
 
+`k run ng --image=nginx --port=80 --labels=app=mywebapp`
+
+[s.txt](https://github.com/oleksiy5/ckad/files/10471398/s.txt)
+
+
 ***
 
 You have been asked to create a Kubernetes ConfigMap that will store the configuration for a web application. The ConfigMap should have the following requirements:
