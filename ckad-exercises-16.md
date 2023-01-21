@@ -24,6 +24,7 @@ https://kubernetes.courselabs.co/
 
 How would you configure network policies to restrict communication between pods in a namespace?
 
+[np.txt](https://github.com/oleksiy5/ckad/files/10471524/np.txt)
 
 
 ***
