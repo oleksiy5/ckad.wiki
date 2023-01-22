@@ -41,6 +41,8 @@ How would you configure a Kubernetes ingress to route traffic to multiple servic
 
 [p1.txt](https://github.com/oleksiy5/ckad/files/10473611/p1.txt)
 
+[p2.txt](https://github.com/oleksiy5/ckad/files/10473616/p2.txt)
+
 
 ***
 
