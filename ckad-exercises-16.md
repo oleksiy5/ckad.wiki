@@ -39,6 +39,10 @@ How would you configure a Kubernetes service to use a load balancer?
 
 How would you configure a Kubernetes ingress to route traffic to multiple services based on the hostname or path?
 
+[p1.txt](https://github.com/oleksiy5/ckad/files/10473611/p1.txt)
+
+
+***
 
 How would you configure a pod to use a specific network interface?
 How would you configure a Kubernetes service to use a specific port?
