@@ -51,6 +51,8 @@ to do help to undersrand (https://killercoda.com/killer-shell-ckad/scenario/ingr
 
 [p2.txt](https://github.com/oleksiy5/ckad/files/10473616/p2.txt)
 
+[in.txt](https://github.com/oleksiy5/ckad/files/10474000/in.txt)
+
 
 ***
 
