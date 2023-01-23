@@ -51,7 +51,27 @@ _change listening port on 8099_
 
 ***
 
-How would you configure a Kubernetes service to use a NodePort? <<
+How would you configure a Kubernetes service to use a NodePort?
+
+_setup_
+
+[ng.txt](https://github.com/oleksiy5/ckad/files/10479117/ng.txt)
+
+_solution_
+
+[np.txt](https://github.com/oleksiy5/ckad/files/10479120/np.txt)
+
+_check_
+
+`k get nodes -o wide`
+
+'#get ip'
+
+`# in browser http://<ip>:30007 you should see nginx page`
+
+
+
+
 
 
 
