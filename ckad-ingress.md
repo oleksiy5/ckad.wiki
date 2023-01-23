@@ -24,10 +24,6 @@ In Kubernetes (K8s), an Ingress is a resource that allows you to configure an HT
 
 [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 
-
-# setup
-
-
 # ingress
 
 _setup_
