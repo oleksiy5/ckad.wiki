@@ -79,6 +79,20 @@ _test_
 ***
 
 
->> than back to exercises 16
+How would you configure a Kubernetes ingress to route traffic to multiple services based on the hostname or path?
+
+example: [ingress-create](https://killercoda.com/killer-shell-ckad/scenario/ingress-create)
+
+`kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.3.0/deploy/static/provider/cloud/deploy.yaml`
+
+`kubectl get pods --namespace ingress-nginx`
+
+`kubectl get service ingress-nginx-controller --namespace=ingress-nginx`
+
+[p1.txt](https://github.com/oleksiy5/ckad/files/10473655/p1.txt)
+
+[p2.txt](https://github.com/oleksiy5/ckad/files/10473616/p2.txt)
+
+[in.txt](https://github.com/oleksiy5/ckad/files/10474000/in.txt)
 
 
