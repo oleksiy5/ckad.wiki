@@ -39,7 +39,8 @@ How would you configure a Kubernetes service to use a load balancer?
 
 How would you configure a Kubernetes ingress to route traffic to multiple services based on the hostname or path?
 
-to do help to undersrand (https://killercoda.com/killer-shell-ckad/scenario/ingress-create)
+to do help to undersrand (https://killercoda.com/killer-shell-ckad/scenario/ingress-create
+https://github.com/oleksiy5/ckad/wiki/ckad-exercises-11 )
 
 `kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.3.0/deploy/static/provider/cloud/deploy.yaml`
 
