@@ -51,6 +51,12 @@ _change listening port on 8099_
 
 ***
 
+How would you configure a Kubernetes service to use a NodePort? <<
+
+
+
+***
+
 How would you configure a pod to use a specific network interface?
 
 ***
