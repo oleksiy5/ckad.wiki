@@ -93,6 +93,19 @@ _setup_
 
 How would you configure a Kubernetes service to use a ClusterIP?
 
+_setup_
+
+[ng1.txt](https://github.com/oleksiy5/ckad/files/10479517/ng1.txt)
+
+_solution_
+
+`k expose deployment ng1`
+
+_check_
+
+`k get svc ng1`
+
+`curl <svc ip>:port`
 
 
 ***
