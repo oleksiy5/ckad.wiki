@@ -39,6 +39,16 @@ How would you configure a Kubernetes service to use a load balancer?
 
 How would you configure a Kubernetes service to use a specific port?
 
+_setup_
+
+[ng1.txt](https://github.com/oleksiy5/ckad/files/10478820/ng1.txt)
+
+_find svc ip_
+
+_check on with port it listen_
+
+_change listening port on 8099_
+
 ***
 
 How would you configure a pod to use a specific network interface?
