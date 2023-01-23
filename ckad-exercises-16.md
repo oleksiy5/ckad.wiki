@@ -37,28 +37,15 @@ How would you configure a Kubernetes service to use a load balancer?
 
 ***
 
-How would you configure a Kubernetes ingress to route traffic to multiple services based on the hostname or path?
-
-to do help to undersrand (https://killercoda.com/killer-shell-ckad/scenario/ingress-create
-https://github.com/oleksiy5/ckad/wiki/ckad-exercises-11 )
-
-`kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.3.0/deploy/static/provider/cloud/deploy.yaml`
-
-`kubectl get pods --namespace ingress-nginx`
-
-`kubectl get service ingress-nginx-controller --namespace=ingress-nginx`
-
-[p1.txt](https://github.com/oleksiy5/ckad/files/10473655/p1.txt)
-
-[p2.txt](https://github.com/oleksiy5/ckad/files/10473616/p2.txt)
-
-[in.txt](https://github.com/oleksiy5/ckad/files/10474000/in.txt)
-
+How would you configure a Kubernetes service to use a specific port?
 
 ***
 
 How would you configure a pod to use a specific network interface?
-How would you configure a Kubernetes service to use a specific port?
+
+***
+
+
 How would you configure a Kubernetes service to use a NodePort?
 How would you troubleshoot a connection issue between a pod and a service?
 How would you configure a Kubernetes service to use a ClusterIP?
