@@ -69,8 +69,11 @@ _check_
 
 `# in browser http://<ip>:30007 you should see nginx page`
 
+***
 
+How would you troubleshoot a connection issue between a pod and a service?
 
+_setup_
 
 
 
@@ -82,8 +85,7 @@ How would you configure a pod to use a specific network interface?
 ***
 
 
-How would you configure a Kubernetes service to use a NodePort?
-How would you troubleshoot a connection issue between a pod and a service?
+
 How would you configure a Kubernetes service to use a ClusterIP?
 
 ***
