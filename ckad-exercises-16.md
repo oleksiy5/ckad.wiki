@@ -65,7 +65,7 @@ _check_
 
 `k get nodes -o wide`
 
-'#get ip'
+`#get ip`
 
 `# in browser http://<ip>:30007 you should see nginx page`
 
