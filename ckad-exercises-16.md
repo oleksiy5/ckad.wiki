@@ -75,6 +75,19 @@ How would you troubleshoot a connection issue between a pod and a service?
 
 _setup_
 
+[ng1.txt](https://github.com/oleksiy5/ckad/files/10479462/ng1.txt)
+
+`k get svc`
+
+`curl <ip svc>:<port>`
+
+`k get po -oyaml | grep -i port`
+
+`k get svc ng1 -oyaml | grep -i targetport`
+
+`k edit svc ng1`, `# set targetPort on 80`
+
+`curl <ip svc>:<port>`, `# should work`
 
 
 
