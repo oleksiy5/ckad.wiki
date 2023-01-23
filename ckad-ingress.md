@@ -14,7 +14,70 @@ In Kubernetes (K8s), an Ingress is a resource that allows you to configure an HT
 
 # setup
 
-#exercises
+
+# ingress
+
+_setup_
+
+`k create configmap cm-ng --from-literal=key1=foo --from-literal=key2=boo`
+
+[ng2.txt](https://github.com/oleksiy5/ckad/files/10367727/ng2.txt)
+[ng1.txt](https://github.com/oleksiy5/ckad/files/10367728/ng1.txt)
+
+`k expose deploy ng1`
+
+`k expose deploy ng2`
+
+`k get svc`
+
+`curl <ip svc 1>:<port>` 
+
+`curl <ip svc 2>:<port>`
+
+_create ingress_
+
+`kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.5.1/deploy/static/provider/cloud/deploy.yaml
+`
+
+`kubectl wait --namespace ingress-nginx \
+  --for=condition=ready pod \
+  --selector=app.kubernetes.io/component=controller \
+  --timeout=120s`
+
+[ingress.txt](https://github.com/oleksiy5/ckad/files/10367816/ingress.txt)
+
+`k create -f ingress.txt`
+
+`kubectl port-forward --namespace=ingress-nginx service/ingress-nginx-controller 8080:80`
+
+_test_
+
+`http://ng1.localdev.me:8080/`
+
+> foo
+
+`http://ng2.localdev.me:8080/`
+
+> boo
+
+
+_help_
+
+> kubectl create ingress NAME --rule=host/path=service:port[,tls[=secret]]
+
+> kubectl create ingress simple --rule="foo.com/bar=svc1:8080,tls=my-cert"
+
+[ingress-nginx/deploy](https://kubernetes.github.io/ingress-nginx/deploy/)
+
+[kubernetes-ingress-for-beginners](https://thenewstack.io/kubernetes-ingress-for-beginners/)
+
+![obraz](https://user-images.githubusercontent.com/17309300/211177154-62af50ae-7a77-4d3e-a867-fa1ca88bf7a0.png)
+
+
+[ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+
+
+***
 
 
 >> than back to exercises 16
