@@ -17,4 +17,6 @@ In Kubernetes (K8s), an Ingress is a resource that allows you to configure an HT
 #exercises
 
 
+>> than back to exercises 16
+
 
