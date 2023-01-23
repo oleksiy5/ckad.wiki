@@ -89,6 +89,10 @@ _setup_
 
 `curl <ip svc>:<port>`, `# should work`
 
+***
+
+How would you configure a Kubernetes service to use a ClusterIP?
+
 
 
 ***
@@ -98,8 +102,6 @@ How would you configure a pod to use a specific network interface?
 ***
 
 
-
-How would you configure a Kubernetes service to use a ClusterIP?
 
 ***
 Create a ConfigMap named "web-app-config" with two key-value pairs: "username" and "password". You can create it by using the command kubectl create configmap web-app-config --from-literal=username=myuser --from-literal=password=mypassword.
