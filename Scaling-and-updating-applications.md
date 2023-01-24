@@ -77,4 +77,4 @@ To release a new version of your application with this strategy, you must mainta
 
 Canary deployment: Create a deployment with a replica count of 1, then use the kubectl set image command to update the deployment with a new image. Gradually increase the replica count of the new image and verify that the application continues to function as expected.
 
-[do like on this post](https://medium.com/@itay.m/blue-green-deployment-with-kubernetes-fe5926eb0973)
+...
