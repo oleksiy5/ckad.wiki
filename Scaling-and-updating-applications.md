@@ -63,6 +63,8 @@ Blue-green deployment: Create two identical deployments, one as the "blue" versi
 
 _explain_
 
+To release a new version of your application with this strategy, you must maintain all live traffic in a blue environment while deploying code to a green environment. Test the new update in the green environment and, once you’re satisfied with the results, migrate all live traffic to the green environment and execute the actual release. [kubernetes-deployment-strategies-blue-green-canary ...](https://traefik.io/glossary/kubernetes-deployment-strategies-blue-green-canary/)
+
 ![obraz](https://user-images.githubusercontent.com/17309300/214211958-c0c34392-37a9-4f50-829e-d5dba2c356bf.png)
 
 [setup.txt](https://github.com/oleksiy5/ckad/files/10486284/setup.txt)
