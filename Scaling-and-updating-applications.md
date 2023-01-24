@@ -39,7 +39,18 @@ _solution_
 
 ***
 
-    Rollback a deployment: Use the kubectl rollout undo command to rollback a deployment to a previous revision. Verify that the pods are updated with the previous image and that the application continues to function as expected.
+Rollback a deployment: Use the `kubectl rollout undo` command to rollback a deployment to a previous revision. Verify that the pods are updated with the previous image and that the application continues to function as expected.
+
+_solution_
+
+`k rollout undo deployment ng`
+
+`k get deploy/ng -oyaml | grep -i image`
+
+`k get po -oyaml | grep -i image`
+
+***
+
 
     Autoscaling: Create a deployment and configure autoscaling based on CPU utilization. Use a load generator tool to increase the CPU utilization of the pods and verify that the replica count of the deployment increases as expected.
 
