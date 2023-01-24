@@ -69,9 +69,11 @@ To release a new version of your application with this strategy, you must mainta
 
 [setup.txt](https://github.com/oleksiy5/ckad/files/10486284/setup.txt)
 
-`k expose deployment ng-blue --port=80`
+[svc-blue.txt](https://github.com/oleksiy5/ckad/files/10489649/svc-blue.txt)
 
-`k expose deployment ng-green --port=80`
+`k edit svc/svc-blue`, `# change selector from ng-blue to ng-green`
+
+`while true; do curl 10.43.49.178; sleep 3;done`, `# for test`
 
 ***
 
