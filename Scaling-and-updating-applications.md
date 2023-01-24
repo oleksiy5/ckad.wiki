@@ -61,7 +61,7 @@ Autoscaling: Create a deployment and configure autoscaling based on CPU utilizat
 
 Blue-green deployment: Create two identical deployments, one as the "blue" version and the other as the "green" version. Use a service to route traffic to the "blue" version. Then update the "green" version with a new image and use the service to route traffic to the "green" version. Verify that the update is successful and that the application continues to function as expected.
 
-[setup.txt](https://github.com/oleksiy5/ckad/files/10486193/setup.txt)
+[setup.txt](https://github.com/oleksiy5/ckad/files/10486201/setup.txt)
 
 
 ***
