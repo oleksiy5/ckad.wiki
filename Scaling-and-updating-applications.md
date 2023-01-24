@@ -61,6 +61,10 @@ Autoscaling: Create a deployment and configure autoscaling based on CPU utilizat
 
 Blue-green deployment: Create two identical deployments, one as the "blue" version and the other as the "green" version. Use a service to route traffic to the "blue" version. Then update the "green" version with a new image and use the service to route traffic to the "green" version. Verify that the update is successful and that the application continues to function as expected.
 
+_explain_
+![obraz](https://user-images.githubusercontent.com/17309300/214211908-051ba8ab-8ec4-4c54-80b6-b3c909cba5ee.png)
+
+
 [setup.txt](https://github.com/oleksiy5/ckad/files/10486284/setup.txt)
 
 `k expose deployment ng-blue --port=80`
