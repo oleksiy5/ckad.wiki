@@ -57,10 +57,13 @@ Autoscaling: Create a deployment and configure autoscaling based on CPU utilizat
 
 `k get hpa`
 
+***
+
+Blue-green deployment: Create two identical deployments, one as the "blue" version and the other as the "green" version. Use a service to route traffic to the "blue" version. Then update the "green" version with a new image and use the service to route traffic to the "green" version. Verify that the update is successful and that the application continues to function as expected.
+
+[setup.txt](https://github.com/oleksiy5/ckad/files/10486193/setup.txt)
 
 
 ***
-
-    Blue-green deployment: Create two identical deployments, one as the "blue" version and the other as the "green" version. Use a service to route traffic to the "blue" version. Then update the "green" version with a new image and use the service to route traffic to the "green" version. Verify that the update is successful and that the application continues to function as expected.
 
     Canary deployment: Create a deployment with a replica count of 1, then use the kubectl set image command to update the deployment with a new image. Gradually increase the replica count of the new image and verify that the application continues to function as expected.
