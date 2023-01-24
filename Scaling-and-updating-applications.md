@@ -23,7 +23,21 @@ _solution_
 
 ***
 
-    Update a deployment: Make a change to the container image of a deployment and then use the kubectl set image command to update the deployment. Verify that the pods are updated with the new image and that the application continues to function as expected.
+Update a deployment: Make a change to the container image of a deployment and then use the `kubectl set image` command to update the deployment. Verify that the pods are updated with the new image and that the application continues to function as expected.
+
+`setup`
+
+`k create deployment ng --image=nginx:1.16.0`
+
+_solution_
+
+`k set image  deploy/ng nginx=nginx:latest`
+
+`k get deploy/ng -oyaml | grep -i image`
+
+`k get po -oyaml | grep -i image`
+
+***
 
     Rollback a deployment: Use the kubectl rollout undo command to rollback a deployment to a previous revision. Verify that the pods are updated with the previous image and that the application continues to function as expected.
 
