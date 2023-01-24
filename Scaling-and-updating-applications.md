@@ -63,6 +63,10 @@ Blue-green deployment: Create two identical deployments, one as the "blue" versi
 
 [setup.txt](https://github.com/oleksiy5/ckad/files/10486284/setup.txt)
 
+`k expose deployment ng-blue --port=80`
+
+`k expose deployment ng-green --port=80`
+
 ***
 
 Canary deployment: Create a deployment with a replica count of 1, then use the kubectl set image command to update the deployment with a new image. Gradually increase the replica count of the new image and verify that the application continues to function as expected.
