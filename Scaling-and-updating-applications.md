@@ -13,6 +13,14 @@
 ***
 Scale a deployment: Create a deployment with a replica count of `1` and then use the `kubectl scale` command to increase the replica count to 3. Verify that the new pods are created and running.
 
+_setup_
+
+`k create deployment ng --image=nginx --replicas=1`
+
+_solution_
+
+`k scale deployment ng --replicas=3`
+
 ***
 
     Update a deployment: Make a change to the container image of a deployment and then use the kubectl set image command to update the deployment. Verify that the pods are updated with the new image and that the application continues to function as expected.
