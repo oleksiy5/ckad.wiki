@@ -65,8 +65,6 @@ _explain_
 
 To release a new version of your application with this strategy, you must maintain all live traffic in a blue environment while deploying code to a green environment. Test the new update in the green environment and, once you’re satisfied with the results, migrate all live traffic to the green environment and execute the actual release. [kubernetes-deployment-strategies-blue-green-canary ...](https://traefik.io/glossary/kubernetes-deployment-strategies-blue-green-canary/)
 
-[do like on this post](https://medium.com/@itay.m/blue-green-deployment-with-kubernetes-fe5926eb0973)
-
 [setup.txt](https://github.com/oleksiy5/ckad/files/10486284/setup.txt)
 
 [svc-blue.txt](https://github.com/oleksiy5/ckad/files/10489649/svc-blue.txt)
@@ -78,3 +76,5 @@ To release a new version of your application with this strategy, you must mainta
 ***
 
 Canary deployment: Create a deployment with a replica count of 1, then use the kubectl set image command to update the deployment with a new image. Gradually increase the replica count of the new image and verify that the application continues to function as expected.
+
+[do like on this post](https://medium.com/@itay.m/blue-green-deployment-with-kubernetes-fe5926eb0973)
