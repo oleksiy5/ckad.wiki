@@ -7,16 +7,6 @@
 [cheatsheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 
 ***
-***
-https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzXL7pVmlL6h7mce0_9-Mkp8JL3p1A:1674097211123&q=ckad+exam+simulator&sa=X&ved=2ahUKEwjipdqM0tL8AhWxgv0HHTZ_C2MQ8ccDegQIMxAD&biw=1280&bih=616&dpr=1.5#fpstate=ive&vld=cid:f73dda98,vid:uUUwvPUcTBg
-
-https://www.google.com/search?client=firefox-b-d&tbm=vid&sxsrf=AJOqlzUUeVUpGEbOykAW_q-SehGv62KgGQ:1673948785395&q=helm+ckad+exam+questions&sa=X&ved=2ahUKEwi05-aVqc78AhVK4qQKHV_kAToQ8ccDegQIDRAD&biw=1280&bih=593&dpr=1.5#fpstate=ive&vld=cid:b55ae257,vid:xySXLeVjtI0
-
-https://www.youtube.com/watch?v=xySXLeVjtI0
-
-https://kubernetes.courselabs.co/
-
-***
 
 # exercises
 
