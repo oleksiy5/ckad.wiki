@@ -104,10 +104,19 @@ Here is an example of a rolling deployment using the kubectl command-line tool:
 >
 > `kubectl rollout undo deployment/my-app`
 
-You can also configure the `.spec.strategy` (_Recreate_ or _RollingUpdate_) in the Deployment resource to have more control over the rolling update process.
-For example, you can configure the maximum number of pods that can be unavailable or the maximum number of pods that can be updated at the same time.
+You can also configure the `.spec.strategy.type` (_Recreate_ or _RollingUpdate_) in the Deployment resource to have more control over the rolling update process.
+For example, you can configure the maximum number of pods that can be unavailable (_maxUnavailable _) or the maximum number of pods that can be updated at the same time (_maxSurge_). 
 
-Additionally, you can use other tools like Istio, Linkerd or Flagger to Implement Rolling Deployment in Kubernetes
+`.spec.strategy.rollingUpdate.maxUnavailable` is an optional field that specifies the maximum number of Pods that can be unavailable during the update process. The value can be an absolute number (for example, 5) or a percentage of desired Pods (for example, 10%). The absolute number is calculated from percentage by rounding down. The value cannot be 0 if .spec.strategy.rollingUpdate.maxSurge is 0. `The default value is 25%`.
+
+For example, when this value is set to `30%`, the old ReplicaSet can be scaled down to `70%` of desired Pods immediately when the rolling update starts. Once new Pods are ready, old ReplicaSet can be scaled down further, followed by scaling up the new ReplicaSet, ensuring that the total number of Pods available at all times during the update is at least `70%` of the desired Pods.
+Max Surge
+
+`.spec.strategy.rollingUpdate.maxSurge` is an optional field that specifies the maximum number of Pods that can be created over the desired number of Pods. The value can be an absolute number (for example, 5) or a percentage of desired Pods (for example, 10%). The value cannot be 0 if MaxUnavailable is 0. The absolute number is calculated from the percentage by rounding up. The default value is `25%`.
+
+For example, when this value is set to 30%, the new ReplicaSet can be scaled up immediately when the rolling update starts, such that the total number of old and new Pods does not exceed `130%` of desired Pods. Once old Pods have been killed, the new ReplicaSet can be scaled up further, ensuring that the total number of Pods running at any time during the update is at most `130%` of desired Pods.
+
+[deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
 ***
 
