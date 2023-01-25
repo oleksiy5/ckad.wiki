@@ -77,4 +77,13 @@ To release a new version of your application with this strategy, you must mainta
 
 Canary deployment: Create a deployment with a replica count of 1, then use the kubectl set image command to update the deployment with a new image. Gradually increase the replica count of the new image and verify that the application continues to function as expected.
 
+_explain_
+
+To implement canary deployment in Kubernetes, you can use a combination of Kubernetes features such as Deployments, Services, and Ingress. Here are the basic steps:
+
+1.     Create a Deployment for the canary version of your application.
+1.     Create a Service that exposes the canary Deployment.
+1.     Create an Ingress that routes a small percentage of traffic to the canary Service.
+1.     Monitor the canary deployment for any issues and adjust the Ingress routing as needed.
+
 ...
