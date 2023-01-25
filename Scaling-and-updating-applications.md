@@ -81,9 +81,14 @@ _explain_
 
 To implement canary deployment in Kubernetes, you can use a combination of Kubernetes features such as Deployments, Services, and Ingress. Here are the basic steps:
 
-1.     Create a Deployment for the canary version of your application.
-1.     Create a Service that exposes the canary Deployment.
-1.     Create an Ingress that routes a small percentage of traffic to the canary Service.
-1.     Monitor the canary deployment for any issues and adjust the Ingress routing as needed.
+1.     Create a two Deployments (replicas=3 and replicas=1) for the canary version of your application (25/75 strategy).
+1.     Create a Service that exposes this two Deployment based on label selector.
+1.     Monitor the canary deployment.
 
-...
+[setup.txt](https://github.com/oleksiy5/ckad/files/10495975/setup.txt)
+
+
+[svc25-75.txt](https://github.com/oleksiy5/ckad/files/10495976/svc25-75.txt)
+
+`while true; do curl 10.43.176.16;sleep 0.5;done`, `#test`
+
