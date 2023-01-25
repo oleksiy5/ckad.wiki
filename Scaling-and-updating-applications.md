@@ -104,7 +104,7 @@ Here is an example of a rolling deployment using the kubectl command-line tool:
 >
 > `kubectl rollout undo deployment/my-app`
 
-You can also configure the `.spec.strategy` in the Deployment resource to have more control over the rolling update process.
+You can also configure the `.spec.strategy` (_Recreate_ or _RollingUpdate_) in the Deployment resource to have more control over the rolling update process.
 For example, you can configure the maximum number of pods that can be unavailable or the maximum number of pods that can be updated at the same time.
 
 Additionally, you can use other tools like Istio, Linkerd or Flagger to Implement Rolling Deployment in Kubernetes
