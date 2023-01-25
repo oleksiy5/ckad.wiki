@@ -82,9 +82,7 @@ to do https://medium.com/@ihernandezjr/the-ckad-exam-question-you-havent-seen-b4
 https://www.briansdevblog.com/2021/06/ckad-prep-part-13-rolling-updates-rollbacks/ 
 > Experiment with different values for maxUnavailable and maxSurge. For example, set maxUnavailable to 1 and maxSurge to 1, then observe how the rolling update process behaves. Next, set maxUnavailable to 50% and maxSurge to 25%, and observe the impact on the availability of your application.
 
-...
-
-> Use kubectl to set the maxUnavailable and maxSurge for a deployment and then simulate a failure by shutting down a node and see how it affects the rolling update process.
+[d-roll-up.txt](https://github.com/oleksiy5/ckad/files/10498846/d-roll-up.txt)
 
 _explain_
 
