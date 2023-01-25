@@ -76,10 +76,7 @@ To release a new version of your application with this strategy, you must mainta
 ***
 
 Rolling deployment
-
-after next https://nahuelhernandez.com/blog/kubernetes_application_developer_certification_notes/
-to do https://medium.com/@ihernandezjr/the-ckad-exam-question-you-havent-seen-b434ba160093
-https://www.briansdevblog.com/2021/06/ckad-prep-part-13-rolling-updates-rollbacks/ 
+ 
 > Experiment with different values for maxUnavailable and maxSurge. For example, set maxUnavailable to 1 and maxSurge to 1, then observe how the rolling update process behaves. Next, set maxUnavailable to 50% and maxSurge to 25%, and observe the impact on the availability of your application.
 
 [d-roll-up.txt](https://github.com/oleksiy5/ckad/files/10498846/d-roll-up.txt)
