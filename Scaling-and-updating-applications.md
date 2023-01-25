@@ -75,6 +75,38 @@ To release a new version of your application with this strategy, you must mainta
 
 ***
 
+Rolling deployment
+
+_explain_
+
+A rolling deployment in Kubernetes is a deployment strategy that involves gradually updating the replicas of a deployment to a new version of the application, while ensuring that the application remains available throughout the process. The basic steps to implement a rolling deployment in Kubernetes are:
+
+1.     Create a new Deployment for the updated version of your application.
+1.     Use the kubectl rollout command to update the existing Deployment to use the new image or configuration.
+1.     Monitor the status of the deployment using the kubectl rollout status command.
+1.     Use the kubectl rollout undo command to roll back to the previous version of the application if necessary.
+
+Here is an example of a rolling deployment using the kubectl command-line tool:
+
+> `# Create a new deployment`
+>
+> `kubectl create deployment my-app --image=my-new-image`
+
+> `# Update the existing deployment to use the new image`
+>
+> `kubectl set image deployment/my-app my-app=my-new-image`
+
+> `# Monitor the status of the rollout`
+>
+> `kubectl rollout status deployment/my-app`
+
+> `# Rollback to the previous version of the application`
+>
+> `kubectl rollout undo deployment/my-app`
+
+
+***
+
 Canary deployment: Create a deployment with a replica count of 1, then use the kubectl set image command to update the deployment with a new image. Gradually increase the replica count of the new image and verify that the application continues to function as expected.
 
 _explain_
