@@ -77,6 +77,14 @@ To release a new version of your application with this strategy, you must mainta
 
 Rolling deployment
 
+to do https://medium.com/@ihernandezjr/the-ckad-exam-question-you-havent-seen-b434ba160093
+
+> Experiment with different values for maxUnavailable and maxSurge. For example, set maxUnavailable to 1 and maxSurge to 1, then observe how the rolling update process behaves. Next, set maxUnavailable to 50% and maxSurge to 25%, and observe the impact on the availability of your application.
+
+...
+
+> Use kubectl to set the maxUnavailable and maxSurge for a deployment and then simulate a failure by shutting down a node and see how it affects the rolling update process.
+
 _explain_
 
 A rolling deployment in Kubernetes is a deployment strategy that involves gradually updating the replicas of a deployment to a new version of the application, while ensuring that the application remains available throughout the process. The basic steps to implement a rolling deployment in Kubernetes are:
