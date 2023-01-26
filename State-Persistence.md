@@ -10,8 +10,13 @@
 
 # exercises
 
-    How would you configure a StatefulSet to ensure that a specific pod always gets a specific hostPath for storage?
-    Explain the difference between a Deployment and a StatefulSet in Kubernetes. How would you use a StatefulSet to ensure that a specific pod always gets a specific hostPath for storage?
+***
+
+How would you configure a StatefulSet to ensure that a specific pod always gets a specific hostPath for storage?
+
+***
+ 
+Explain the difference between a Deployment and a StatefulSet in Kubernetes. How would you use a StatefulSet to ensure that a specific pod always gets a specific hostPath for storage?
     How would you use Persistent Volumes and Persistent Volume Claims in Kubernetes to provide storage for a StatefulSet?
     How would you use a ConfigMap to store database configuration information for a StatefulSet running a database service?
     How would you use Kubernetes to create a highly available, stateful application that uses a shared storage volume for data persistence?
