@@ -21,6 +21,9 @@ How would you configure a StatefulSet to ensure that a specific pod always gets 
 ***
 
 Create a PV with a storage capacity of 1Gi and an access mode of ReadWriteOnce.
+
+
+
 ***
 
 Create a PVC that requests a storage capacity of 1Gi and an access mode of ReadWriteOnce. Bind the PVC to the PV created in exercise 1.
