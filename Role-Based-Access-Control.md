@@ -14,7 +14,12 @@ First, you would create a Role that defines the set of actions that can be perfo
 
 Next, you would create a RoleBinding that binds the Role to a specific user or group of users. For example, you might create a RoleBinding named read-pods that binds the pod-reader role to the developers group:
 
+`k create serviceaccount my`
+
 [rolebinding.txt](https://github.com/oleksiy5/ckad/files/10507536/rolebinding.txt)
+
+
+[pp.txt](https://github.com/oleksiy5/ckad/files/10507592/pp.txt)
 
 
 syllabus:
