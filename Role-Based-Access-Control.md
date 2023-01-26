@@ -10,6 +10,10 @@
 
 First, you would create a Role that defines the set of actions that can be performed on a specific resource. For example, you might create a Role named pod-reader that allows users to view, but not modify, pods in the default namespace:
 
+[role.txt](https://github.com/oleksiy5/ckad/files/10507239/role.txt)
+
+
+
 syllabus:
 
     Core Concepts: Understand the basic concepts of Kubernetes, including pods, services, and replication controllers.
