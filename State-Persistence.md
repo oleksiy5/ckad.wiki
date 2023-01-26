@@ -22,6 +22,7 @@ How would you configure a StatefulSet to ensure that a specific pod always gets 
 
 Create a PV with a storage capacity of 1Gi and an access mode of ReadWriteOnce.
 
+[pv.txt](https://github.com/oleksiy5/ckad/files/10506251/pv.txt)
 
 
 ***
