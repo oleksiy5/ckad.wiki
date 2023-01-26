@@ -40,20 +40,19 @@ Check the status of the PV and PVC created in exercises 1 and 2.
 `k get pvc`
 
 ***
-Increase the storage capacity of the PV created in exercise 1 to 2Gi and verify the change.
-***
+
 Create a PVC that requests a specific hostPath on a Kubernetes node to be mounted.
+
+
 ***
-Create a PVC that requests a specific subPath within a PV to be mounted.
-***
-Create a PVC that requests a specific subPath within a PV to be mounted and also configure a specific access mode and storage capacity.
-***
-Troubleshoot an issue where a PVC is not being bound to a PV.
-***
-Troubleshoot an issue where a pod using a PVC is unable to access the data stored on the PV.
-***
-Create a StatefulSet that uses a PVC to provide persistent storage for its pods, and ensure that a specific pod always gets a specific ***
-subPath within the PV.
+
+Create pod, with PVC claim. Add file on pod and check it on specific direction on node.
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10506356/p.txt)
+
+`k exec -it mypod -- sh`, `#add file`
+
+`ssh <node name>`, `#find file`
 
 ***
 
