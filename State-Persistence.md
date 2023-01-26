@@ -78,5 +78,26 @@ Create pod, with PVC claim. Add file on pod and check it on specific direction o
 
 ***
 
-sylabus:
+syllabus:
+
+    Core Concepts: Understand the basic concepts of Kubernetes, including pods, services, and replication controllers.
+
+    Configuration: Create and manage config maps and secrets.
+
+    Multi-Container Pods: Understand how to use multi-container pods to deploy and manage multiple containers in a single pod.
+
+    Observability: Monitor applications using Kubernetes built-in tools like logs, metrics, and health checks.
+
+    Pod Design: Design and create pods that are scalable, resilient, and maintainable.
+
+    Services & Networking: Understand how to create and manage services and network policies in Kubernetes.
+
+    State Persistence: Understand how to use persistent volumes and persistent volume claims to store data in a Kubernetes cluster.
+
+    Scheduling: Understand how to schedule pods and resources in a Kubernetes cluster.
+
+    Security: Understand Kubernetes security best practices and how to secure a cluster.
+
+ten punkt z security to do ...  
+
 https://nahuelhernandez.com/blog/kubernetes_application_developer_certification_notes/
