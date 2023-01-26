@@ -12,7 +12,7 @@ First, you would create a Role that defines the set of actions that can be perfo
 
 [role.txt](https://github.com/oleksiy5/ckad/files/10507239/role.txt)
 
-
+[rolebinding.txt](https://github.com/oleksiy5/ckad/files/10507268/rolebinding.txt)
 
 syllabus:
 
