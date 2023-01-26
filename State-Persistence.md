@@ -8,6 +8,23 @@
 
 ***
 
+# info
+The access modes are:
+
+    ReadWriteOnce – the volume can be mounted as read-write by a single node
+    ReadOnlyMany – the volume can be mounted read-only by many nodes
+    ReadWriteMany – the volume can be mounted as read-write by many nodes
+
+In the CLI, the access modes are abbreviated to:
+
+    RWO - ReadWriteOnce
+    ROX - ReadOnlyMany
+    RWX - ReadWriteMany
+
+
+
+***
+
 # exercises
 
 ***
@@ -53,6 +70,11 @@ Create pod, with PVC claim. Add file on pod and check it on specific direction o
 `k exec -it mypod -- sh`, `#add file`
 
 `ssh <node name>`, `#find file`
+
+
+***
+
+
 
 ***
 
