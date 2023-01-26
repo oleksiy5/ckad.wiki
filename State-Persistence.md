@@ -28,8 +28,17 @@ Create a PV with a storage capacity of 1Gi and an access mode of ReadWriteOnce.
 ***
 
 Create a PVC that requests a storage capacity of 1Gi and an access mode of ReadWriteOnce. Bind the PVC to the PV created in exercise 1.
+
+[pvc.txt](https://github.com/oleksiy5/ckad/files/10506267/pvc.txt)
+
 ***
+
 Check the status of the PV and PVC created in exercises 1 and 2.
+
+`k get pv`
+
+`k get pvc`
+
 ***
 Increase the storage capacity of the PV created in exercise 1 to 2Gi and verify the change.
 ***
