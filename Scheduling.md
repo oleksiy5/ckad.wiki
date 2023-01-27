@@ -11,6 +11,11 @@
 
 How do you configure a pod to run on specific nodes in a cluster?
 
+_based on nodeName_[p.txt](https://github.com/oleksiy5/ckad/files/10515323/p.txt)
+
+_based on affinity_
+
+
 [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
 
 
