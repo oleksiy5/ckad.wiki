@@ -29,7 +29,11 @@ How do you configure a pod to run on a specific node based on taints?
 
 `k describe nodes ubuntu | grep -i taints`
 
+[p.txt](https://github.com/oleksiy5/ckad/files/10518550/p.txt)
 
+or
+
+[p2.txt](https://github.com/oleksiy5/ckad/files/10518552/p2.txt)
 
 _explain_ [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
 
