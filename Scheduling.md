@@ -17,7 +17,7 @@ _based on **nodeAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/10517
 
 _based on **podAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/10518197/p.txt)
 
-_based on podAntiAffinity_ <<
+_based on **podAntiAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/10518455/p.txt) 
 
 _explain_
 
