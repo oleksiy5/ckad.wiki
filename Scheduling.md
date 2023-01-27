@@ -15,6 +15,9 @@ _based on **nodeName**_ [p.txt](https://github.com/oleksiy5/ckad/files/10515323/
 
 _based on **nodeAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/10517885/p.txt)
 
+_based on **podAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/10518197/p.txt)
+
+
 > PodAffinity is used to specify that a pod should be scheduled on the same node as other specified pods. This is useful when you want to co-locate pods that are part of the same service or application, for example, a pod that runs a database and a pod that runs a service that uses the database.
 
 _based on antiAffinity_ 
