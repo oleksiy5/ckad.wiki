@@ -41,6 +41,14 @@ _explain_ [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-
 
 How do you configure a pod to run on a specific node based on labels?
 
+`k explain pod.spec.nodeSelector`
+
+`k label node/ubuntu app=db`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10518662/p.txt)
+
+_explain_ (assign-pod-node)[https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/]
+
 ***
 
 How do you set resource limits for a pod?
