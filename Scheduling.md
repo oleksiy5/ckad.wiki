@@ -11,6 +11,9 @@
 
 How do you configure a pod to run on specific nodes in a cluster?
 
+[assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
+
+
 
 
 ***
