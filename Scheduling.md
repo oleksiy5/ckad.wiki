@@ -11,11 +11,19 @@
 
 How do you configure a pod to run on specific nodes in a cluster?
 
-_based on nodeName_[p.txt](https://github.com/oleksiy5/ckad/files/10515323/p.txt)
+_based on nodeName_ [p.txt](https://github.com/oleksiy5/ckad/files/10515323/p.txt)
 
 _based on affinity_
 
+> PodAffinity is used to specify that a pod should be scheduled on the same node as other specified pods. This is useful when you want to co-locate pods that are part of the same service or application, for example, a pod that runs a database and a pod that runs a service that uses the database.
+
 _based on antiAffinity_
+
+> On the other hand, PodAntiAffinity is used to specify that a pod should not be scheduled on the same node as other specified pods. This is useful when you want to ensure that pods are spread out across the cluster for fault tolerance, or to avoid having too many pods on the same node.
+
+_explain_
+
+
 
 [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
 
