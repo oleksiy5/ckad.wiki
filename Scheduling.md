@@ -17,19 +17,11 @@ _based on **nodeAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/10517
 
 _based on **podAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/10518197/p.txt)
 
-
 _based on podAntiAffinity_ <<
-
-> On the other hand, PodAntiAffinity is used to specify that a pod should not be scheduled on the same node as other specified pods. This is useful when you want to ensure that pods are spread out across the cluster for fault tolerance, or to avoid having too many pods on the same node.
 
 _explain_
 
-
-
 [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
-
-
-
 
 ***
 
