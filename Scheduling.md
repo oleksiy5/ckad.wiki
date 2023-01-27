@@ -25,6 +25,11 @@ _explain_ [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-evict
 
 How do you configure a pod to run on a specific node based on taints?
 
+`kubectl taint nodes ubuntu key1=value1:NoSchedule`
+
+`k describe nodes ubuntu | grep -i taints`
+
+
 
 _explain_ [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
 
