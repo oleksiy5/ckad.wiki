@@ -25,11 +25,7 @@ _explain_
 
 ***
 
-How do you set resource limits for a pod?
-
-***
-
-What is the difference between a Deployment and a ReplicationController in terms of scheduling?
+How do you configure a pod to run on a specific node based on taints?
 
 ***
 
@@ -37,7 +33,11 @@ How do you configure a pod to run on a specific node based on labels?
 
 ***
 
-How do you configure a pod to run on a specific node based on taints?
+How do you set resource limits for a pod?
+
+***
+
+What is the difference between a Deployment and a ReplicationController in terms of scheduling?
 
 ***
 
