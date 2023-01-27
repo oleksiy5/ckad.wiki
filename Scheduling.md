@@ -14,7 +14,7 @@ How do you configure a pod to run on specific nodes in a cluster?
 _based on nodeName_ [p.txt](https://github.com/oleksiy5/ckad/files/10515323/p.txt)
 
 _based on affinity_ [p.txt](https://github.com/oleksiy5/ckad/files/10515423/p.txt)
-
+(nie rozumiem dlacego sie zdepljowal na tym co nie ma labelki)
 > PodAffinity is used to specify that a pod should be scheduled on the same node as other specified pods. This is useful when you want to co-locate pods that are part of the same service or application, for example, a pod that runs a database and a pod that runs a service that uses the database.
 
 _based on antiAffinity_ 
