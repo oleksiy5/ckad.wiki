@@ -19,13 +19,14 @@ _based on **podAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/105181
 
 _based on **podAntiAffinity**_ [p.txt](https://github.com/oleksiy5/ckad/files/10518455/p.txt) 
 
-_explain_
-
-[assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
+_explain_ [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
 
 ***
 
 How do you configure a pod to run on a specific node based on taints?
+
+
+_explain_ [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
 
 ***
 
