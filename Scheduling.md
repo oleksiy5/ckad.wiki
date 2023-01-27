@@ -15,6 +15,7 @@ _based on nodeName_[p.txt](https://github.com/oleksiy5/ckad/files/10515323/p.txt
 
 _based on affinity_
 
+_based on antiAffinity_
 
 [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
 
