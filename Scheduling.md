@@ -9,7 +9,10 @@
 
 ***
 
-How do you configure a pod to run on specific nodes in a cluster?
+1. How do you configure a pod to run on specific nodes in a cluster?
+1. How do you configure a pod to run on a specific node based on node affinity?
+1. How do you configure pod anti-affinity to ensure pods are not scheduled on the same node?
+1. How do you configure a pod to run on a specific node based on node selector?
 
 _based on **nodeName**_ [p.txt](https://github.com/oleksiy5/ckad/files/10515323/p.txt)
 
@@ -97,18 +100,6 @@ What is the difference between a Pod and a Job in terms of scheduling?
 > A Job, on the other hand, is a higher-level abstraction that is used to run a specific number of pods to completion. A Job ensures that a specified number of replicas of a pod completes successfully. A Job is intended for short-lived and fault-tolerant workloads. Once the specified number of replicas completes successfully, the Job is completed and no more replicas will be created, even if one or more of the replicas fail.
 
 > In summary, Pods are intended for long-running processes, while Jobs are intended for short-lived and fault-tolerant workloads. Pods are scheduled by the Kubernetes scheduler, while Jobs are scheduled by the Kubernetes controller manager. Jobs are intended to run to completion and will create a specified number of replicas of a pod. Once the replicas complete successfully, the Job is completed and no more replicas will be created.
-
-***
-
-How do you configure a pod to run on a specific node based on node affinity?
-
-***
-
-How do you configure pod anti-affinity to ensure pods are not scheduled on the same node?
-
-***
-
-How do you configure a pod to run on a specific node based on node selector?
 
 ***
 
