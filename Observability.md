@@ -45,13 +45,10 @@ Create a deployment that automatically restarts the container if the liveness pr
 
 ***
 
-    Create an alert in Prometheus and Grafana for specific health check results and test how they work.
+Create a readiness and liveness probe using command or exec.
 
-    Use kubectl to check the status of the application, its pods, and its replicas, and troubleshoot any issues that arise.
+[web.txt](https://github.com/oleksiy5/ckad/files/10525310/web.txt)
 
-    Create a custom health check for external resources and use it to take action on the application.
-
-    Create a readiness and liveness probe using command or exec.
 
 syllabus:
 
