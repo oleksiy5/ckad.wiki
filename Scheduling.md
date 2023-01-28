@@ -78,6 +78,16 @@ or
 
 What is the difference between a Deployment and a ReplicationController in terms of scheduling?
 
+> A Deployment and a ReplicationController in Kubernetes both manage the scheduling and scaling of pods, but they have some important differences in how they accomplish this.
+
+> A ReplicationController (RC) is a basic building block for scaling in Kubernetes. It ensures that a specified number of replicas of a pod are running at all times. If a pod goes down, the ReplicationController will automatically create a new one to replace it. However, it does not provide any automatic roll-out and roll-back capabilities.
+
+> A Deployment, on the other hand, is a higher-level abstraction that builds on top of ReplicationController. It provides additional functionality for rolling out and rolling back changes to pods, such as updating the image of the pod or changing the configuration. It also provides declarative updates, means you can describe the desired state in the deployment yaml and it will make sure that the current state matches the desired state.
+
+> In terms of scheduling, a Deployment is more advanced than a ReplicationController. A Deployment allows you to perform rolling updates and rollbacks, and it also allows you to define various update strategies, such as blue-green or canary deployments.
+
+> In short, RC is great for simple scaling needs and Deployment is recommended when you need more advanced deployment capabilities.
+
 ***
 
 What is the difference between a Pod and a Job in terms of scheduling?
