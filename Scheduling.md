@@ -65,6 +65,10 @@ _explain_
 >         cpu: "0.5"
 >         memory: "256Mi"
 
+or
+
+>       kubectl set resources <pod-name> --limits=cpu=1,memory=512Mi
+
 ***
 
 What is the difference between a Deployment and a ReplicationController in terms of scheduling?
