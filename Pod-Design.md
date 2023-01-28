@@ -18,6 +18,9 @@ How would you design a pod that can automatically scale up or down based on the 
 
 How would you design a pod that can automatically recover from a failure, such as a container crash?
 
+[d.txt](https://github.com/oleksiy5/ckad/files/10526964/d.txt)
+
+
 ***
 
 How would you ensure that your pods are maintainable, and can be easily updated or replaced?
