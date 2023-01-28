@@ -12,9 +12,13 @@
 1. Create a deployment for a simple application (e.g. a web server) in a Kubernetes cluster.
 1. Configure liveness probe using http endpoint for the application.
 
+`k create deployment web --image=nginx`
+
+[web.txt](https://github.com/oleksiy5/ckad/files/10525276/web.txt)
+
 ***
 
-  Test the liveness probe by making requests to the application and monitoring the Pod's status using kubectl.
+Test the liveness probe by making requests to the application and monitoring the Pod's status using kubectl.
 
     Create a readiness probe using http endpoint for the application.
 
