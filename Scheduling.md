@@ -92,6 +92,12 @@ What is the difference between a Deployment and a ReplicationController in terms
 
 What is the difference between a Pod and a Job in terms of scheduling?
 
+> A Pod is the smallest and simplest unit in the Kubernetes object model. A pod represents a single process or container running on a node. A pod can contain one or more containers, and all containers in a pod share the same network namespace and storage. Pods are scheduled by the Kubernetes scheduler, which assigns them to nodes based on the available resources and constraints. Pods are intended for long-running processes, and they are not intended to terminate.
+
+> A Job, on the other hand, is a higher-level abstraction that is used to run a specific number of pods to completion. A Job ensures that a specified number of replicas of a pod completes successfully. A Job is intended for short-lived and fault-tolerant workloads. Once the specified number of replicas completes successfully, the Job is completed and no more replicas will be created, even if one or more of the replicas fail.
+
+> In summary, Pods are intended for long-running processes, while Jobs are intended for short-lived and fault-tolerant workloads. Pods are scheduled by the Kubernetes scheduler, while Jobs are scheduled by the Kubernetes controller manager. Jobs are intended to run to completion and will create a specified number of replicas of a pod. Once the replicas complete successfully, the Job is completed and no more replicas will be created.
+
 ***
 
 How do you configure a pod to run on a specific node based on node affinity?
