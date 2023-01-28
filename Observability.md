@@ -55,6 +55,11 @@ Create a Startup probe.
 
 
 
+
+>>> Troubleshooting Kubernetes objects
+
+Monitoring
+
 ***
 
 
