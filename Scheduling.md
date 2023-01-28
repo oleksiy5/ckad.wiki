@@ -53,6 +53,18 @@ _explain_ (assign-pod-node)[https://kubernetes.io/docs/concepts/scheduling-evict
 
 How do you set resource limits for a pod?
 
+_explain_
+
+> In Kubernetes, resource limits for a pod can be set using the resources field in the pod's configuration file. The resources field takes a limits and requests subfield, which can be used to specify the maximum and minimum resources that the pod is allowed to consume.
+
+>     resources:
+>       limits:
+>         cpu: "1"
+>         memory: "512Mi"
+>       requests:
+>         cpu: "0.5"
+>         memory: "256Mi"
+
 ***
 
 What is the difference between a Deployment and a ReplicationController in terms of scheduling?
