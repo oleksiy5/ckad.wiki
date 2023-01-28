@@ -32,9 +32,11 @@
 
 ***
 
-Test the liveness probe by making requests to the application and monitoring the Pod's status using kubectl.
+Create a readiness probe using http endpoint for the application.
 
-    Create a readiness probe using http endpoint for the application.
+
+
+***
 
     Test the readiness probe by making requests to the application and monitoring the Pod's status using kubectl.
 
