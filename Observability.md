@@ -34,13 +34,14 @@
 
 Create a readiness probe using http endpoint for the application.
 
+[web.txt](https://github.com/oleksiy5/ckad/files/10525297/web.txt)
 
 
 ***
 
-    Test the readiness probe by making requests to the application and monitoring the Pod's status using kubectl.
+Create a deployment that automatically restarts the container if the liveness probe fails.
 
-    Create a deployment that automatically restarts the container if the liveness probe fails.
+***
 
     Create an alert in Prometheus and Grafana for specific health check results and test how they work.
 
