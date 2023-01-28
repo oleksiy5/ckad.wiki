@@ -10,6 +10,10 @@
 
 How would you design a pod that can automatically scale up or down based on the number of requests it receives?
 
+[d.txt](https://github.com/oleksiy5/ckad/files/10526952/d.txt)
+
+`k autoscale deployment d --min=1 --max=100 --cpu-percent=80`
+
 ***
 
 How would you design a pod that can automatically recover from a failure, such as a container crash?
