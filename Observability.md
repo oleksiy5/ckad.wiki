@@ -51,18 +51,6 @@ Create a readiness and liveness probe using command or exec.
 
 ***
 
-Create a Startup probe.
-
-
-
-
->>> Troubleshooting Kubernetes objects
-
-Monitoring
-
-***
-
-
 syllabus:
 
     Core Concepts: Understand the basic concepts of Kubernetes, including pods, services, and replication controllers.
