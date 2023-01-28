@@ -41,6 +41,8 @@ Create a readiness probe using http endpoint for the application.
 
 Create a deployment that automatically restarts the container if the liveness probe fails.
 
+[web.txt](https://github.com/oleksiy5/ckad/files/10525305/web.txt)
+
 ***
 
     Create an alert in Prometheus and Grafana for specific health check results and test how they work.
