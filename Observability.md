@@ -51,6 +51,12 @@ Create a readiness and liveness probe using command or exec.
 
 ***
 
+Create a Startup probe.
+
+
+
+***
+
 
 syllabus:
 
