@@ -26,7 +26,8 @@ _explain_ [assign-pod-node](https://kubernetes.io/docs/concepts/scheduling-evict
 
 ***
 
-How do you configure a pod to run on a specific node based on taints?
+1. How do you configure a pod to run on a specific node based on taints?
+1. How do you configure a pod to run on a specific node based on tolerations?
 
 `kubectl taint nodes ubuntu key1=value1:NoSchedule`
 
@@ -55,7 +56,6 @@ _explain_ (assign-pod-node)[https://kubernetes.io/docs/concepts/scheduling-evict
 ***
 
 How do you set resource limits for a pod?
-
 
 `k run p01 --image=nginx`
 
@@ -102,32 +102,3 @@ What is the difference between a Pod and a Job in terms of scheduling?
 > In summary, Pods are intended for long-running processes, while Jobs are intended for short-lived and fault-tolerant workloads. Pods are scheduled by the Kubernetes scheduler, while Jobs are scheduled by the Kubernetes controller manager. Jobs are intended to run to completion and will create a specified number of replicas of a pod. Once the replicas complete successfully, the Job is completed and no more replicas will be created.
 
 ***
-
-How do you configure a pod to run on a specific node based on tolerations?
-
-***
-
-***
-syllabus:
-
-    Core Concepts: Understand the basic concepts of Kubernetes, including pods, services, and replication controllers.
-
-    Configuration: Create and manage config maps and secrets.
-
-    Multi-Container Pods: Understand how to use multi-container pods to deploy and manage multiple containers in a single pod.
-
-    Observability: Monitor applications using Kubernetes built-in tools like logs, metrics, and health checks.
-
-    Pod Design: Design and create pods that are scalable, resilient, and maintainable.
-
-    Services & Networking: Understand how to create and manage services and network policies in Kubernetes.
-
-    State Persistence: Understand how to use persistent volumes and persistent volume claims to store data in a Kubernetes cluster.
-
-    Scheduling: Understand how to schedule pods and resources in a Kubernetes cluster.
-
-    Security: Understand Kubernetes security best practices and how to secure a cluster.
-
-ten punkt z security to do ...  
-
-https://nahuelhernandez.com/blog/kubernetes_application_developer_certification_notes/
