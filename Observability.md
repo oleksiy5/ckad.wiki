@@ -9,6 +9,25 @@
 
 ***
 
+1.Create a deployment for a simple application (e.g. a web server) in a Kubernetes cluster.
+1.Configure liveness probe using http endpoint for the application.
+
+  
+  Test the liveness probe by making requests to the application and monitoring the Pod's status using kubectl.
+
+    Create a readiness probe using http endpoint for the application.
+
+    Test the readiness probe by making requests to the application and monitoring the Pod's status using kubectl.
+
+    Create a deployment that automatically restarts the container if the liveness probe fails.
+
+    Create an alert in Prometheus and Grafana for specific health check results and test how they work.
+
+    Use kubectl to check the status of the application, its pods, and its replicas, and troubleshoot any issues that arise.
+
+    Create a custom health check for external resources and use it to take action on the application.
+
+    Create a readiness and liveness probe using command or exec.
 
 syllabus:
 
