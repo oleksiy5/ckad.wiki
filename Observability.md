@@ -49,6 +49,7 @@ Create a readiness and liveness probe using command or exec.
 
 [web.txt](https://github.com/oleksiy5/ckad/files/10525485/web.txt)
 
+***
 
 
 syllabus:
