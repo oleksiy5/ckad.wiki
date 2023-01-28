@@ -9,6 +9,20 @@
 
 ***
 
+### Liveness Vs Readiness
+
+> Liveness and readiness probes are two types of health checks in Kubernetes that are used to determine the state of a Pod.
+
+> A liveness probe is used to determine whether the application inside a Pod is running and responsive. If the liveness probe fails, Kubernetes will consider the Pod to be "unhealthy" and will take action to bring it back to a healthy state, such as restarting the container. Liveness probes are typically used to detect and recover from scenarios where an application has become "stuck" or unresponsive.
+
+> A readiness probe is used to determine whether the application inside a Pod is ready to handle requests. If the readiness probe fails, Kubernetes will consider the Pod to be "not ready" and will temporarily stop routing traffic to it. Readiness probes are typically used to detect and recover from scenarios where an application is still starting up, initializing, or performing a task that causes it to be temporarily unable to handle requests.
+
+> Both liveness and readiness probes can be configured using HTTP or TCP requests, or by running a command inside the container. You can configure both probes to use different endpoints, or to use the same endpoint with different parameters.
+
+> In general, Liveness probe is used to check if the container is running and healthy. If it is not running Kubernetes will restart the container. While readiness probe is used to check if the container is ready to serve traffic. If it is not ready, traffic will be blocked to that container.
+
+***
+
 1. Create a deployment for a simple application (e.g. a web server) in a Kubernetes cluster.
 1. Configure liveness probe using http endpoint for the application.
 
