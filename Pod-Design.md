@@ -42,17 +42,9 @@ How would you design a pod that can handle traffic bursts, and prevent excessive
 
 ***
 
-How would you design a pod that can be deployed on multiple nodes, and ensure that it is highly available?
-
-< problem sanity affinity doesn't work
-
-***
-
-How would you design a pod that can be accessed from outside the cluster, and ensure that it is secure?
-
-***
-
 How would you design a pod that can handle data storage, and ensure that data is not lost if a pod crashes or is deleted?
+
+[pv-pvc-pod.txt](https://github.com/oleksiy5/ckad/files/10529012/pv-pvc-pod.txt)
 
 ***
 
