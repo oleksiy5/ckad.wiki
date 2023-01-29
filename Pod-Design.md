@@ -29,11 +29,16 @@ How would you ensure that your pods are maintainable, and can be easily updated 
 
 `k set image pod/p p=nginx:1.17.0`
 
-
-
 ***
 
 How would you design a pod that can handle traffic bursts, and prevent excessive resource usage?
+
+`k create deployment p2 --image=nginx`
+
+`k autoscale deployment/p2 --max=5 --cpu-percent=70`
+
+`k get hpa`
+
 
 ***
 
