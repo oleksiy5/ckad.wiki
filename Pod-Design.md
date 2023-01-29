@@ -25,6 +25,12 @@ How would you design a pod that can automatically recover from a failure, such a
 
 How would you ensure that your pods are maintainable, and can be easily updated or replaced?
 
+`k run p --image=nginx:1.16.0`
+
+`k set image pod/p p=nginx:1.17.0`
+
+
+
 ***
 
 How would you design a pod that can handle traffic bursts, and prevent excessive resource usage?
