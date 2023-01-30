@@ -65,6 +65,8 @@ How would you design a pod that can handle multiple services, such as a `web ser
 
 > Additionally, you can use Kubernetes network policies to restrict network traffic between the different services, to ensure security and isolation.
 
+[sc.txt](https://github.com/oleksiy5/ckad/files/10531964/sc.txt)
+
 ***
     How would you design a pod that can handle multiple data stores, such as a relational database and a NoSQL database?
 
