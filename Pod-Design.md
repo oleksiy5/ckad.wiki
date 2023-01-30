@@ -74,6 +74,7 @@ Create a service account named `inspector` in the `dwx7eq` namespace. Then creat
 
 [setup.txt](https://github.com/oleksiy5/ckad/files/10535602/setup.txt)
 
+`k describe po -n dwx7eq | grep -i "service account:"`
 
 https://www.youtube.com/watch?v=DSBF875AtF0&list=PLxxMOy6Qn2wRFjn61EhkerEayGqtOYXRs
 
