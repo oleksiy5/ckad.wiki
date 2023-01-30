@@ -72,7 +72,9 @@ How would you design a pod that can handle multiple services, such as a `web ser
 ***
 Create a service account named `inspector` in the `dwx7eq` namespace. Then create a deployment named `calins` in the same namespace. Use the image `busybox:1.31.1` for the only pod container and pass the argument `sleep 24h` to the container.  Ste the number of replicas  to `1`. Lastly, make sure that the deployments' pod is use the `inspector` service account.
 
-https://www.youtube.com/watch?v=vWYtnP8rZ4I 
+[setup.txt](https://github.com/oleksiy5/ckad/files/10535602/setup.txt)
+
+
 https://www.youtube.com/watch?v=DSBF875AtF0&list=PLxxMOy6Qn2wRFjn61EhkerEayGqtOYXRs
 
 ***
