@@ -70,7 +70,20 @@ How would you design a pod that can handle multiple services, such as a `web ser
 `k exec -it web-db -c web-service -- cat /etc/nginx/conf.d/port`
 
 ***
-
+    What are the requirements for the pod in terms of resources (e.g. CPU, memory, storage)?
+    What are the dependencies between the services running within the pod?
+    How will the pod be deployed and scaled in the cluster?
+    How will the pod handle failures and self-healing?
+    How will the pod handle networking and communication with other pods and services?
+    How will the pod handle data persistence and data volumes?
+    How will the pod handle security and access controls?
+    How will the pod be monitored and logged?
+    How will the pod handle multiple versions of the same application?
+    How will the pod handle multiple environments such as development, staging, and production?
+    How will the pod handle multiple services such as a web service and a database service?
+    How the pod will handle the configuration of the services running inside the pod?
+    How the pod will handle the rollback and upgrades of the services running inside the pod?
+    How the pod will handle the scaling of the services running inside the pod?
 
 ***
 
