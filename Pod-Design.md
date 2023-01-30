@@ -70,6 +70,7 @@ How would you design a pod that can handle multiple services, such as a `web ser
 `k exec -it web-db -c web-service -- cat /etc/nginx/conf.d/port`
 
 ***
+https://www.youtube.com/watch?v=vWYtnP8rZ4I 
 https://www.youtube.com/watch?v=DSBF875AtF0&list=PLxxMOy6Qn2wRFjn61EhkerEayGqtOYXRs
 
 ***
