@@ -69,20 +69,11 @@ How would you design a pod that can handle multiple services, such as a `web ser
 
 `k exec -it web-db -c web-service -- cat /etc/nginx/conf.d/port`
 
+***
 
 
 ***
-    How would you design a pod that can handle multiple data stores, such as a relational database and a NoSQL database?
 
-    How would you design a pod that can handle multiple security requirements, such as authentication and encryption?
-
-    How would you design a pod that can handle multiple scaling requirements, such as horizontal and vertical scaling?
-
-    How would you design a pod that can handle multiple load balancing requirements, such as internal and external load balancing?
-
-    How would you design a pod that can handle multiple deployment requirements, such as blue-green deployment and canary deployment?
-
-    How would you design a pod that can handle multiple monitoring requirements, such as log monitoring, metric monitoring, and health monitoring?
 syllabus:
 
     Core Concepts: Understand the basic concepts of Kubernetes, including pods, services, and replication controllers.
