@@ -67,6 +67,10 @@ How would you design a pod that can handle multiple services, such as a `web ser
 
 [sc.txt](https://github.com/oleksiy5/ckad/files/10531964/sc.txt)
 
+`k exec -it web-db -c web-service -- cat /etc/nginx/conf.d/port`
+
+
+
 ***
     How would you design a pod that can handle multiple data stores, such as a relational database and a NoSQL database?
 
