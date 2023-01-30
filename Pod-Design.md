@@ -48,26 +48,25 @@ How would you design a pod that can handle data storage, and ensure that data is
 
 ***
 
-How would you design a pod that uses multiple containers, and ensure that they are able to communicate with each other effectively?
+How would you design a pod that can handle multiple services, such as a web service and a database service?
+
+_To design a pod that can handle multiple services, such as a web service and a database service, you can use a technique called "sidecar pattern"
+
+Here are the steps to implement sidecar pattern:
+
+    Create two containers in the same pod, one for the web service and the other for the database service.
+    Use Kubernetes Services to expose the web and database service to the rest of the cluster.
+    Use Kubernetes ConfigMaps or Secrets to store the configuration data for the web and database service, and mount them as volumes in the respective containers.
+    In order to ensure that the two containers in the pod can communicate with each other, you can use localhost or the container's IP address.
+    Use Kubernetes Deployments or ReplicaSets to manage the pods that run the different services.
+
+By using sidecar pattern, you can easily manage and deploy different services as a single unit, while keeping the configuration separate and secure. It also allows you to manage the lifecycle of multiple services, as they will be deployed and scaled together.
+
+It's also important to keep monitoring the different services, and have a rollback strategy in case of an issue, and also to keep the data persistent. You can use Kubernetes Persistent Volume Claims (PVCs) to ensure data persistence for the database service, for example.
+
+Additionally, you can use Kubernetes network policies to restrict network traffic between the different services, to ensure security and isolation._
 
 ***
-
-How would you design a pod that can handle multiple versions of the same application, and ensure that the correct version is running at all times?
-
-***
-
-How would you design a pod that can handle rolling updates, and ensure that the update process is smooth and does not result in any service disruptions?
-
-***
-    
-How would you design a pod that can handle different types of traffic, such as web traffic and background job traffic?
-
-    How would you design a pod that can handle multiple environments, such as development, staging, and production?
-
-    How would you design a pod that can handle multiple languages, such as Java and Python?
-
-    How would you design a pod that can handle multiple services, such as a web service and a database service?
-
     How would you design a pod that can handle multiple data stores, such as a relational database and a NoSQL database?
 
     How would you design a pod that can handle multiple security requirements, such as authentication and encryption?
