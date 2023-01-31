@@ -85,6 +85,11 @@ Create a service account named `inspector` in the `dwx7eq` namespace. Then creat
 
 > Pod `resource quotas` refer to constraints placed on the amount of CPU and memory that a pod can consume in a Kubernetes cluster. These quotas are defined and enforced by the cluster administrator to ensure efficient resource utilization and to prevent a single pod from monopolizing cluster resources. The resource quota can be set at the namespace level and is applied to all pods in that namespace.
 
+> In Kubernetes, a pod's resource "limit" and "request" define the amount of CPU and memory resources the pod is allowed to consume.
+
+> 1. Limit: Specifies the maximum amount of CPU and memory resources a pod is allowed to consume. If the pod needs more resources, it will be terminated.
+> 1. Request: Specifies the minimum amount of CPU and memory resources a pod requires to run. The scheduler will use this information to determine which node to place the pod on.
+
 https://www.youtube.com/watch?v=DSBF875AtF0&list=PLxxMOy6Qn2wRFjn61EhkerEayGqtOYXRs
 
 ***
