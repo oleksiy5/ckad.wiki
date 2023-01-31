@@ -90,7 +90,7 @@ Create a service account named `inspector` in the `dwx7eq` namespace. Then creat
 > 1. Limit: Specifies the maximum amount of CPU and memory resources a pod is allowed to consume. If the pod needs more resources, it will be terminated.
 > 1. Request: Specifies the minimum amount of CPU and memory resources a pod requires to run. The scheduler will use this information to determine which node to place the pod on.
 
-`k api-resources | grep -i quota`, 'k get quota'
+`k api-resources | grep -i quota`, `k get quota`
 
 [resource-quotas](https://kubernetes.io/docs/concepts/policy/resource-quotas/)
 
