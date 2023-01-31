@@ -81,6 +81,10 @@ Create a service account named `inspector` in the `dwx7eq` namespace. Then creat
 
 `k describe po -n dwx7eq | grep -i "service account:"`
 
+***
+
+> Pod `resource quotas` refer to constraints placed on the amount of CPU and memory that a pod can consume in a Kubernetes cluster. These quotas are defined and enforced by the cluster administrator to ensure efficient resource utilization and to prevent a single pod from monopolizing cluster resources. The resource quota can be set at the namespace level and is applied to all pods in that namespace.
+
 https://www.youtube.com/watch?v=DSBF875AtF0&list=PLxxMOy6Qn2wRFjn61EhkerEayGqtOYXRs
 
 ***
