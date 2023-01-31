@@ -8,6 +8,11 @@
 
 ***
 
+![cksg_0101](https://user-images.githubusercontent.com/17309300/215654201-86db0e15-21c0-4878-8bac-21598fae3922.png)
+
+
+***
+
 How would you design a pod that can automatically scale up or down based on the number of requests it receives?
 
 [d.txt](https://github.com/oleksiy5/ckad/files/10526952/d.txt)
