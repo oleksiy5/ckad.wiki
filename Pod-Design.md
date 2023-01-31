@@ -106,6 +106,7 @@ Create `ResourceQuota` with limit `pod=1`, try to upload two pods. Then increase
 
 Create a `CronJob` named `show-date` that runs every minute and executes the shell command `echo "Current date: $(date)"`. Wath the jobs as they are being scheduled. Identify one of the pods that ran the `CronJob` and render the logs. Determine the number of successful executions the Cronjob will keep in its history. Delete the job.
 
+[cj.txt](https://github.com/oleksiy5/ckad/files/10542868/cj.txt)
 
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
