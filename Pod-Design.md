@@ -120,6 +120,13 @@ or
 
 K8s runs `init container` before the main container. In this question, the init container retrieves configuration files from a remote location and makes it available to the application running in the main container. The configuration files are shared through a volume mounted by both containers.
 
+
+_v1: add config by command_ [p.txt](https://github.com/oleksiy5/ckad/files/10553326/p.txt)
+
+
+_v2: to do add config by ConfigMap_ [p.txt](https://github.com/oleksiy5/ckad/files/10553326/p.txt)
+
+
 [configure-pod-initialization](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-initialization/)
 
 ***
