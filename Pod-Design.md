@@ -116,6 +116,9 @@ or
 
 ![obraz](https://user-images.githubusercontent.com/17309300/215938444-70f22ff5-6c25-48a3-8d04-b7c7102d7b23.png)
 
+***
+
+K8s runs `init container` before the main container. In this question, the init container retrieves configuration files from a remote location and makes it available to the application running in the main container. The configuration files are shared through a volume mounted by both containers.
 
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
