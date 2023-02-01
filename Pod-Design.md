@@ -114,6 +114,8 @@ or
 
 ![obraz](https://user-images.githubusercontent.com/17309300/215938134-1f0ec1ca-1148-46c2-9536-f543dd68233f.png)
 
+![obraz](https://user-images.githubusercontent.com/17309300/215938444-70f22ff5-6c25-48a3-8d04-b7c7102d7b23.png)
+
 
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
