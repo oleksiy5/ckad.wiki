@@ -125,9 +125,12 @@ _v1: add config by command_ [p.txt](https://github.com/oleksiy5/ckad/files/10553
 
 
 _v2: to do add config by ConfigMap_ [p.txt](https://github.com/oleksiy5/ckad/files/10553326/p.txt)
-
+https://kubernetes.io/docs/concepts/configuration/configmap/
 
 [configure-pod-initialization](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-initialization/)
+
+
+
 
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
