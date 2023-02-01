@@ -108,6 +108,10 @@ Create a `CronJob` named `show-date` that runs every minute and executes the she
 
 [cj.txt](https://github.com/oleksiy5/ckad/files/10553007/cj.txt)
 
+or
+
+`kubectl create cronjob my-job --image=busybox --schedule="*/1 * * * *" --dry-run=client -oyaml -- echo "Current date: $(date)" > cj.txt`
+
 ![obraz](https://user-images.githubusercontent.com/17309300/215938134-1f0ec1ca-1148-46c2-9536-f543dd68233f.png)
 
 
