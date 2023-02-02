@@ -146,7 +146,7 @@ Create a new `Service Account` named `backed-team`. Print out the Token for the 
 
 ***
 
-
+![obraz](https://user-images.githubusercontent.com/17309300/216215348-c427dbae-30f1-4ba0-9a5f-0ba8588595ad.png)
 
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
