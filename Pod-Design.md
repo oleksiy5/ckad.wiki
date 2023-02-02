@@ -146,6 +146,8 @@ Create a new `Service Account` named `backed-team`. Print out the Token for the 
 
 ***
 
+Create a deployment with the name `secretservice`. Use image `alpine`. Create a secret which two variables `username=trixie` and `password=mach5`. This variables should be added to the pod.
+
 ![obraz](https://user-images.githubusercontent.com/17309300/216215348-c427dbae-30f1-4ba0-9a5f-0ba8588595ad.png)
 
 ***
