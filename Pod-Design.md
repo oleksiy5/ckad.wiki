@@ -130,6 +130,24 @@ _v2: config by ConfigMap_ [p.txt](https://github.com/oleksiy5/ckad/files/1055667
 
 Create a new `Service Account` named `backed-team`. Print out the Token for the service account in YAML format. Create a pod named `backend` that uses the image `nginx` and the identity `backend-team` for running process. Shell to the running container and print out the token of the service account.
 
+`k create sa backed-team`
+
+`k get sa backed-team -oyaml`
+
+`k describe po | grep -i "service account:"`
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10564181/p.txt)
+
+`k exec -it backend -- sh`
+
+`cd /var/run/secrets/kubernetes.io/serviceaccount`
+
+`cat token`
+
+***
+
+
+
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
