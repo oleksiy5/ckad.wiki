@@ -152,7 +152,13 @@ Create a deployment with the name `secretservice`. Use image `alpine`. Create a 
 
 `kubectl create secret generic my-secret --from-literal=username=trixie --from-literal=password=mach5`
 
-`k create deployment secretservice --image=alpine` --dry-run=client -oyaml > d.txt`
+`k create deployment secretservice --image=alpine --dry-run=client -oyaml > d.txt`
+
+[d_v1.txt](https://github.com/oleksiy5/ckad/files/10564265/d_v1.txt)
+
+[d_v2.txt](https://github.com/oleksiy5/ckad/files/10564301/d_v2.txt)
+
+`k exec -it secretservice-7ffdcdd967-6n7wj -- env | grep -C 2 -i username`
 
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
