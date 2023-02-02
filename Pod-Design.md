@@ -202,6 +202,10 @@ Use labels selector to query for all production belong to `web` and `batch`. Rem
 
 Create a YAML manifest for pod named `complex-pod`. Tha main application container named `app` should use the image `nginx` and expose the container on port `80`. Modify the YAML manifest so that the pod defines an `init container` named `setup` that uses the image `busybox`. The init container runs the command `wget -O- google.com`. Create the pod from YAML manifest. Download the logs of the `init container`. You should see the output of the wget command. Open an interactive shell to the main container and run the `ls` command.  
 
+[p.txt](https://github.com/oleksiy5/ckad/files/10564712/p.txt)
+
+`k logs complex-pod -c setup`
+
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
