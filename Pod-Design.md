@@ -184,9 +184,19 @@ Create `3` different pods with names of `web`, `bath` and `db` and use image of 
 
 /3/ db: env=prod, tire=db
 
-Use labels selector to query for all production belong to web and batch. Remove the label `tire` from the `db` prod.
+Use labels selector to query for all production belong to `web` and `batch`. Remove the label `tire` from the `db` prod.
 
+`k run web --image=nginx --labels=env=prod,tire=web`
 
+`k run bath --image=nginx --labels=env=prod,tire=bath`
+
+`k run db --image=nginx --labels=env=prod,tire=db`
+
+`k get po --selector='env in (prod),tire in (web,bath)'`
+
+`k label po/db tire-`
+
+`k get po/db --show-labels`
 
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
