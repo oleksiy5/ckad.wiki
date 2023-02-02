@@ -166,10 +166,13 @@ Create a deployment with the name `secretservice`. Use image `alpine`. Create a 
 
 ***
 
-Create a pod named secured that uses the image nginx. Mount an `emptyDir` volume to the directory `data/app`. Files created on the volume should use the filesystem `group ID 3000`. Shell to the running and create a new file named `logs.txt` in the directory `data/app`. List the contents of the directory and write them down. 
+Create a pod named `secured` that uses the image `nginx`. Mount an `emptyDir` volume to the directory `data/app`. Files created on the volume should use the filesystem `group ID 3000`. Shell to the running and create a new file named `logs.txt` in the directory `data/app`. List the contents of the directory and write them down. 
 
+[p.txt](https://github.com/oleksiy5/ckad/files/10564461/p.txt)
 
+`k exec -it secured -- sh', 'touch /data/app/logs.txt'
 
+`k exec -it secured -- ls /data/app -l`, '#-rw-r--r-- 1 root 3000 0 Feb  2 03:22 logs.txt`
 
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
