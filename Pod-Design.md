@@ -206,6 +206,8 @@ Create a YAML manifest for pod named `complex-pod`. Tha main application contain
 
 `k logs complex-pod -c setup`
 
+`k exec -it complex-pod -c app -- ls`
+
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
