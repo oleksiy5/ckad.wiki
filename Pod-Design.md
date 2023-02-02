@@ -160,6 +160,12 @@ Create a deployment with the name `secretservice`. Use image `alpine`. Create a 
 
 `k exec -it secretservice-7ffdcdd967-6n7wj -- env | grep -C 2 -i username`
 
+[d_v3.txt](https://github.com/oleksiy5/ckad/files/10564319/d_v3.txt)
+
+`k logs secretservice-75dc65f97-st62p | grep -i user`
+
+
+
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
