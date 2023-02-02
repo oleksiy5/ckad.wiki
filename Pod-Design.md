@@ -175,6 +175,20 @@ Create a pod named `secured` that uses the image `nginx`. Mount an `emptyDir` vo
 `k exec -it secured -- ls /data/app -l`, `#-rw-r--r-- 1 root 3000 0 Feb  2 03:22 logs.txt`
 
 ***
+
+Create `3` different pods with names of `web`, `bath` and `db` and use image of `nginx`. Declare labels for these pods as follows: 
+
+/1/ web: env=prod, tire=web
+
+/2/ batch: env=prod, tire=batch
+
+/3/ db: env=prod, tire=db
+
+Use labels selector to query for all production belong to web and batch. Remove the label `tire` from the `db` prod.
+
+
+
+***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
 
