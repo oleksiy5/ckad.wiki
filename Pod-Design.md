@@ -172,7 +172,7 @@ Create a pod named `secured` that uses the image `nginx`. Mount an `emptyDir` vo
 
 `k exec -it secured -- sh', 'touch /data/app/logs.txt'
 
-`k exec -it secured -- ls /data/app -l`, '#-rw-r--r-- 1 root 3000 0 Feb  2 03:22 logs.txt`
+`k exec -it secured -- ls /data/app -l`, `#-rw-r--r-- 1 root 3000 0 Feb  2 03:22 logs.txt`
 
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
