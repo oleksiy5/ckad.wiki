@@ -150,6 +150,10 @@ Create a deployment with the name `secretservice`. Use image `alpine`. Create a 
 
 ![obraz](https://user-images.githubusercontent.com/17309300/216215348-c427dbae-30f1-4ba0-9a5f-0ba8588595ad.png)
 
+`kubectl create secret generic my-secret --from-literal=username=trixie --from-literal=password=mach5`
+
+`k create deployment secretservice --image=alpine` --dry-run=client -oyaml > d.txt`
+
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
 ***
