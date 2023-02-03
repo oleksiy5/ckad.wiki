@@ -211,8 +211,11 @@ Create a YAML manifest for pod named `complex-pod`. Tha main application contain
 ***
 
 Create a YAML manifest for a pod named `data-ex`. The main app container named `main-app`, `image=busybox`. The container runs a command the writes a new file every `30s` in an infinity loop in the directory `/var/app/data`. The filename follows the pattern `{counter++}-data.txt`. The variable counter is incremented every interval and starts with the value of `1`. Modify the YAML manifest by adding a sidecar named `sc`. The sidecar container use the image of `busybox` and runs a command that counts the number of files produced by the `main-app` container every `30s` in an infinity loop. The command writes the number of files to standard output.  Define a Volume of type `emptyDir` mount the path `/var/app/data` for both containers. Create the pod, tail the logs of the sidecar container.
-[p.txt](https://github.com/oleksiy5/ckad/files/10575314/p.txt)
 
+
+[p.txt](https://github.com/oleksiy5/ckad/files/10575387/p.txt)
+
+`while true; do ls -1 /var/app/data/ | wc -l; sleep 2; done`
 
 `counter=1; while true; do filename="${counter}-data.txt";touch "/var/app/data/${filename}";counter=$((counter+1)) ; sleep 1; done`
 
