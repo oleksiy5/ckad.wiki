@@ -18,8 +18,8 @@ Install:
 install my nginx...
 
 https://artifacthub.io/packages/helm/bitnami/nginx
+https://www.youtube.com/watch?v=zka4lJbA-y4 << command s good
 
-https://artifacthub.io/packages/search?ts_query_web=dotnet&sort=relevance&page=1 
 ***
 
 Add a chart repository. Find a chart to install. Install a Helm chart.
@@ -27,10 +27,6 @@ Add a chart repository. Find a chart to install. Install a Helm chart.
 `helm repo add bitnami https://charts.bitnami.com/bitnami`
 
 `helm repo list`
-
-`helm search repo mysql`
-
-`helm install my-rel bitnami/mysql`
 
 
 
