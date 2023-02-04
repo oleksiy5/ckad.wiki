@@ -234,9 +234,11 @@ Create a YAML for pod named `loop`, that runs `busybox`. The container should ru
 
 Edit the pod `loop` change command to run in an endless loop. Each iteration should echo `date`.
 
+`k create ns rus`
 
+`k -n rus run ru --image=nginx:1.17.0 --port=80`
 
-
+`k -n rus get po -owide --no-headers  | awk '{print $6}' > ru_ip`
 
 
  
