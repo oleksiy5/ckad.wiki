@@ -2,7 +2,7 @@
 
 # Helm
 
-[install-helm](https://helm.sh/docs/intro/quickstart/#install-helm)
+[helm](https://kubernetes.io/blog/2016/10/helm-charts-making-it-simple-to-package-and-deploy-apps-on-kubernetes/)
 
 # Observability
 
