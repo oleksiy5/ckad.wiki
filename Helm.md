@@ -11,8 +11,9 @@
 
 Install:
 
+`snap install helm --classic`
 
-
+`helm version`
 
 ***
 ***
