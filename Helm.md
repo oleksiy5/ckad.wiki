@@ -27,9 +27,11 @@ Add a chart repository. Find a chart to install. Install a Helm chart.
 
 `helm repo list`
 
-`helm search repo drupal`
+`helm search repo mysql`
 
-`helm search repo drupal --versions`
+`helm install my-rel bitnami/mysql`
+
+
 
 
 
