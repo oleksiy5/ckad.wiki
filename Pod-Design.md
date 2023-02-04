@@ -219,7 +219,27 @@ Create a YAML manifest for a pod named `data-ex`. The main app container named `
 
 `counter=1; while true; do filename="${counter}-data.txt";touch "/var/app/data/${filename}";counter=$((counter+1)) ; sleep 1; done`
 
-(https://www.youtube.com/watch?v=0WOR4vLbuCs&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=20)
+***
+Crate namespace `rus`.
+
+Create pod named 'ru', `image=nginx:1.17.0`, `port=80`, pod should run in `rus` ns.
+
+Save pod IP into file `ru_ip`.
+
+Create a tmp pod `busybox`, execute `wget` on command on pod `ru`.
+
+Save logs from pod `ru` on `ru_log` file and env variable `DB_URL` and `DB_USER_NAME`.
+
+Create a YAML for pod named `loop`, that runs `busybox`. The container should run the command `for i in {1..10}; do echo "Welcome $i times"; done`. Save status and logs those pod to file `loop`.
+
+Edit the pod `loop` change command to run in an endless loop. Each iteration should echo `date`.
+
+
+
+
+
+
+ 
 
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
