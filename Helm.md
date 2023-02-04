@@ -21,6 +21,14 @@ Add a chart repository. Find a chart to install. Install a Helm chart.
 
 `helm repo add bitnami https://charts.bitnami.com/bitnami`
 
+`helm repo list`
+
+`helm search repo drupal`
+
+`helm search repo drupal --versions`
+
+
+
 ***
 ***
 https://www.youtube.com/watch?v=0-tjtenw5xI&list=PLfeid9nyFRy96tGhBXeSvHlSCEXyc4wwo&index=13
