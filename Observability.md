@@ -75,6 +75,8 @@ Inspect the status. How would you troubleshoot the pod to identify the root caus
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10593855/p.txt)
 
+`k describe po/web | grep -i -C 4 liveness:`
+
 _startupProbe_
 
 > Thanks to the startup probe, the application will have a maximum of 5 minutes (30 * 10 = 300s) to finish its startup. Once the startup probe has succeeded once, the liveness probe takes over to provide a fast response to container deadlocks. If the startup probe never succeeds, the container is killed after 300s and subject to the pod's restartPolicy.
