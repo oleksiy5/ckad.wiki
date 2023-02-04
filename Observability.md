@@ -73,8 +73,11 @@ Create a pod named `custom-cmd` with the image `busybox`. The container should r
 
 Inspect the status. How would you troubleshoot the pod to identify the root cause of the failure?
 
+[p.txt](https://github.com/oleksiy5/ckad/files/10593855/p.txt)
 
+_startupProbe_
 
+> Thanks to the startup probe, the application will have a maximum of 5 minutes (30 * 10 = 300s) to finish its startup. Once the startup probe has succeeded once, the liveness probe takes over to provide a fast response to container deadlocks. If the startup probe never succeeds, the container is killed after 300s and subject to the pod's restartPolicy.
 
 
 
