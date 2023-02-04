@@ -69,13 +69,11 @@ Retrieve the metric details of the probes of the pod.
 
 Retrieve the metrics of the Pod (CPU/memory) from the metrics server.
 
-Create a pod named `custom-cmd` with the image `busybox`. The container should run the command top-analyzer with the command-line flag --all. 
-
-Inspect the status. How would you troubleshoot the pod to identify the root cause of the failure?
-
 [p.txt](https://github.com/oleksiy5/ckad/files/10593855/p.txt)
 
 `k describe po/web | grep -i -C 4 liveness:`
+
+`k top pod web`
 
 _startupProbe_
 
