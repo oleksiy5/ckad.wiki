@@ -55,6 +55,29 @@ Create a readiness and liveness probe using command or exec.
 
 ***
 
+Define a new pod named `web` with the image `nginx`, port `80`.  Add startup probe of `httpGet`.
+
+For the container, declare a readiness probe of type httpGet. Wait `5`s before checking for the first time.
+
+For the container declare a liveness probe of type `httpGet`. Verify the root context endpoint can be called. Wait `10s` before checking for the first time. The probe should run the check every `30`s.
+
+Create the pod and follow the lifecycle phases of the pod during the process.
+
+Inspect the runtime details of the probes of the pod.
+
+Retrieve the metric details of the probes of the pod.
+
+Retrieve the metrics of the Pod (CPU/memory) from the metrics server.
+
+Create a pod named `custom-cmd` with the image `busybox`. The container should run the command top-analyzer with the command-line flag --all. 
+
+Inspect the status. How would you troubleshoot the pod to identify the root cause of the failure?
+
+
+
+
+
+
 
 ***
 ***
