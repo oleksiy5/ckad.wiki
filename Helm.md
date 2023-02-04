@@ -16,7 +16,7 @@ Install:
 `helm version`
 
 https://www.youtube.com/watch?v=x77NzZxj670&list=PLSwo-wAGP1b8svO5fbAr7ko2Buz6GuH1g
-
+https://artifacthub.io/packages/search?ts_query_web=dotnet&sort=relevance&page=1 
 ***
 
 Add a chart repository. Find a chart to install. Install a Helm chart.
