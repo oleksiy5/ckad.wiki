@@ -28,7 +28,11 @@ Add a chart repository. Find a chart to install. Install a Helm chart.
 
 `helm repo list`
 
-
+  75  helm repo list
+   76  helm repo ls
+   77  helm serach repo
+   78  helm search repo nginx
+   79  helm ls
 
 
 
