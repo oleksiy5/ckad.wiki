@@ -39,10 +39,31 @@ Add a chart repository. Find a chart to install. Install a Helm chart.
 
 See a list of installation. Upgrade the release from prev. task. Install a new chart which 2 replicas. Deleta all of installation.
 
+`h list`
 
+`h install web3 bitnami/nginx --version 12.0.1`
 
+`h search repo nginx --versions`
 
+`h upgrade web3 bitnami/nginx --version 13.2.23`
 
+***
+
+Create a new release named q20 of chart `bitnami/apache`, make sure it has `2` replicas.
+
+`h show values bitnami/apache`
+
+`h show values bitnami/apache | grep -i replicaCount`
+
+`h install q20 bitnami/apache --set replicaCount=2`
+
+***
+
+Delete the installations.
+
+`h ls`
+
+`h uninstall q20`
 
 https://artifacthub.io/packages/helm/bitnami/nginx
 https://www.youtube.com/watch?v=zka4lJbA-y4 << command s good
