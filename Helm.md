@@ -33,6 +33,16 @@ Add a chart repository. Find a chart to install. Install a Helm chart.
 
 `helm ls`
 
+`h ls -n default`
+
+***
+
+See a list of installation. Upgrade the release from prev. task. Install a new chart which 2 replicas. Deleta all of installation.
+
+
+
+
+
 
 https://artifacthub.io/packages/helm/bitnami/nginx
 https://www.youtube.com/watch?v=zka4lJbA-y4 << command s good
