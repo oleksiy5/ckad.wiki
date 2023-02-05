@@ -91,10 +91,18 @@ Play with chart.
 
 `helm upgrade web webapp1/  --values webapp1/Chart.yaml`
 
+[pvc.txt](https://github.com/oleksiy5/ckad/files/10610211/pvc.txt)
+
+`vim helm-webapp/webapp1/templates/deployment.yaml`, `#add pvc`
+
+`helm upgrade web webapp1/  --values webapp1/values.yaml`
+
+`k exec -it <podname> -- sh`, `#cd mount path, add file`
+
+`# remove pod, add new and check is file in PVC exists`
+
 `helm uninstall web1`
 
-add PVC and pv 
-[pvc.txt](https://github.com/oleksiy5/ckad/files/10610211/pvc.txt)
 
 https://www.youtube.com/watch?v=w51lDVuRWuk << charts 
 
