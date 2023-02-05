@@ -7,6 +7,8 @@
 
 [cheatsheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 
+[artifacthub.io](https://artifacthub.io)
+
 ***
 
 Install:
@@ -65,9 +67,7 @@ Delete the installations.
 
 `h uninstall q20`
 
-https://artifacthub.io/packages/helm/bitnami/nginx
-https://www.youtube.com/watch?v=zka4lJbA-y4 << command s good
-https://www.youtube.com/watch?v=puuieUIRyjw << also
+https://www.youtube.com/watch?v=w51lDVuRWuk << charts 
 
 ***
 ***
