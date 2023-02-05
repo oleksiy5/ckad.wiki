@@ -11,15 +11,12 @@
 
 Install:
 
-`snap install helm --classic`
+`curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3`
 
-`helm version`
+`chmod 700 get_helm.sh`
 
-install my nginx...
+`./get_helm.sh`
 
-https://artifacthub.io/packages/helm/bitnami/nginx
-https://www.youtube.com/watch?v=zka4lJbA-y4 << command s good
-https://www.youtube.com/watch?v=puuieUIRyjw << also
 ***
 
 Add a chart repository. Find a chart to install. Install a Helm chart.
@@ -28,13 +25,13 @@ Add a chart repository. Find a chart to install. Install a Helm chart.
 
 `helm repo list`
 
-  75  helm repo list
-   76  helm repo ls
-   77  helm serach repo
-   78  helm search repo nginx
-   79  helm ls
+`helm search repo nginx`
 
+`helm ls`
 
+https://artifacthub.io/packages/helm/bitnami/nginx
+https://www.youtube.com/watch?v=zka4lJbA-y4 << command s good
+https://www.youtube.com/watch?v=puuieUIRyjw << also
 
 ***
 ***
