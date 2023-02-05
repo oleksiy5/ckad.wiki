@@ -89,9 +89,12 @@ Play with chart.
 
 `helm history web`
 
-
+`helm upgrade web webapp1/  --values webapp1/Chart.yaml`
 
 `helm uninstall web1`
+
+add PVC and pv 
+[pvc.txt](https://github.com/oleksiy5/ckad/files/10610211/pvc.txt)
 
 https://www.youtube.com/watch?v=w51lDVuRWuk << charts 
 
