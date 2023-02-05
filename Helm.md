@@ -67,6 +67,26 @@ Delete the installations.
 
 `h uninstall q20`
 
+***
+
+Play with chart.
+
+git clone https://github.com/devopsjourney1/helm-webapp
+
+cd helm-webapp
+
+helm create webapp1
+
+helm install web webapp1/
+
+
+
+vim values.yaml
+
+helm upgrade web webapp1/  --values webapp1/values.yaml
+
+helm uninstall web
+
 https://www.youtube.com/watch?v=w51lDVuRWuk << charts 
 
 ***
