@@ -27,7 +27,12 @@ Add a chart repository. Find a chart to install. Install a Helm chart.
 
 `helm search repo nginx`
 
+`h show chart bitnami/nginx`
+
+`h install web bitnami/nginx`
+
 `helm ls`
+
 
 https://artifacthub.io/packages/helm/bitnami/nginx
 https://www.youtube.com/watch?v=zka4lJbA-y4 << command s good
