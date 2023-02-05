@@ -71,21 +71,27 @@ Delete the installations.
 
 Play with chart.
 
-git clone https://github.com/devopsjourney1/helm-webapp
+`git clone https://github.com/devopsjourney1/helm-webapp`
 
-cd helm-webapp
+`cd helm-webapp`
 
-helm create webapp1
+`helm create webapp1`
 
-helm install web webapp1/
+`helm install web webapp1/`
+
+`helm ls`
+
+`vim values.yaml`, `#change replicaCount parameter`
+
+`helm upgrade web webapp1/  --values webapp1/values.yaml`
+
+`helm ls`
+
+`helm history web`
 
 
 
-vim values.yaml
-
-helm upgrade web webapp1/  --values webapp1/values.yaml
-
-helm uninstall web
+`helm uninstall web1`
 
 https://www.youtube.com/watch?v=w51lDVuRWuk << charts 
 
