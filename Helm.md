@@ -107,6 +107,31 @@ Play with chart.
 
 `helm uninstall web1`
 
+***
+
+Install nginx , upgrade values.
+
+Mount PVC.
+
+h repo add bitnami https://charts.bitnami.com/bitnami
+
+helm search repo nginx --versions
+
+h install web bitnami/nginx --version 13.2.9
+
+h show chart bitnami/nginx --version 13.2.9
+
+h show values bitnami/nginx
+
+h show values bitnami/nginx | grep -i replicaCount:
+
+h upgrade web bitnami/nginx --set replicaCount=5
+
+h get values web
+
+<< securityContext nie chce sie przestawic
+
+
 
 https://www.youtube.com/watch?v=w51lDVuRWuk << charts 
 
