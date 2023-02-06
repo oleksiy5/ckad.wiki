@@ -11,7 +11,11 @@
 
 ***
 
-Install:
+_Helm Architecture_
+
+![obraz](https://user-images.githubusercontent.com/17309300/216876726-7b361f30-ddb0-4886-a13a-5df16b6e92e2.png)
+
+_Helm Install_
 
 `curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3`
 
