@@ -115,8 +115,6 @@ Play with chart.
 
 Install nginx , upgrade values.
 
-Mount PVC.
-
 `h repo add bitnami https://charts.bitnami.com/bitnami`
 
 `helm search repo nginx --versions`
@@ -132,6 +130,18 @@ Mount PVC.
 `h upgrade web bitnami/nginx --set replicaCount=5`
 
 `h get values web`
+
+*** 
+
+Install `nginx`, and upgrade values from [values.yaml](https://github.com/bitnami/charts/blob/main/bitnami/nginx/values.yaml).
+
+and mount PVC.
+
+`h install web my/nginx`
+
+`h upgrade web -f v.yaml my/nginx`
+
+
 
 << securityContext nie chce sie przestawic
 
