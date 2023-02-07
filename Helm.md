@@ -135,7 +135,7 @@ Install nginx , upgrade values.
 
 Install `nginx`, and upgrade values from [values.yaml](https://github.com/bitnami/charts/blob/main/bitnami/nginx/values.yaml).
 
-and mount PVC.
+and mount PVC ([pvc.txt](https://github.com/oleksiy5/ckad/files/10610211/pvc.txt)).
 
 `h install web my/nginx`
 
