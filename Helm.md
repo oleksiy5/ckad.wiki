@@ -142,8 +142,8 @@ and mount PVC ([pvc.txt](https://github.com/oleksiy5/ckad/files/10610211/pvc.txt
 `h upgrade web -f v.yaml my/nginx`
 
 
-
-<< securityContext nie chce sie przestawic
+then create my own chart
+https://www.youtube.com/watch?v=jUYNS90nq8U
 
 
 
