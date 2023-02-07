@@ -23,6 +23,10 @@ _Helm Install_
 
 `./get_helm.sh`
 
+`alias h=helm`
+
+`alias c=clear`
+
 ***
 
 Add a chart repository. Find a chart to install. Install a Helm chart.
