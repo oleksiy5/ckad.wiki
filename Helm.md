@@ -141,7 +141,7 @@ and mount PVC ([pvc.txt](https://github.com/oleksiy5/ckad/files/10610211/pvc.txt
 
 `h upgrade web -f v.yaml my/nginx`
 
-`h create myweb` << add apache , add PVC join and modyfi the works on services.
+`h create myweb` << add apache , add PVC join and modyfi the works on services. Do the same and write to memorise...
 
 
 then create my own chart
