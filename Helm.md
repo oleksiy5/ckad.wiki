@@ -133,6 +133,9 @@ Install nginx , upgrade values.
 
 *** 
 
+Create helm chart template. Configure apache image (v 2.4.54), and service. Add pv and PVC, josin to apache pod. 
+Then upgade version apache to 2.4.55.
+
 Install `nginx`, and upgrade values from [values.yaml](https://github.com/bitnami/charts/blob/main/bitnami/nginx/values.yaml).
 
 and mount PVC ([pvc.txt](https://github.com/oleksiy5/ckad/files/10610211/pvc.txt)).
