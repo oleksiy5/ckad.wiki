@@ -136,6 +136,10 @@ Install nginx , upgrade values.
 Create helm chart template. Configure apache image (v 2.4.54), and service. Add pv and PVC, josin to apache pod. 
 Then upgade version apache to 2.4.55.
 
+`h create myweb`
+
+
+
 https://artifacthub.io/packages/helm/bitnami/apache
 
 
