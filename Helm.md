@@ -152,19 +152,11 @@ Then upgrade version apache to `2.4.55`. After that rollback it.
 
 [myweb.tar](https://github.com/oleksiy5/ckad/blob/main/myweb.tar), [myweb2.tar](https://github.com/oleksiy5/ckad/blob/main/myweb2.tar)
 
+***
 
-https://artifacthub.io/packages/helm/bitnami/apache
+Take Chart from exercises above, then use it to upload `nginx` on clusetr. After that add to chart init container `busybox` which change file index.html to rekst `Hi I'm from init. v 1.0`.
 
 
-Install `nginx`, and upgrade values from [values.yaml](https://github.com/bitnami/charts/blob/main/bitnami/nginx/values.yaml).
-
-and mount PVC ([pvc.txt](https://github.com/oleksiy5/ckad/files/10610211/pvc.txt)).
-
-`h install web my/nginx`
-
-`h upgrade web -f v.yaml my/nginx`
-
-`h create myweb` << add apache , add PVC join and modyfi the works on services. Do the same and write to memorise...
 
 
 then create my own chart
