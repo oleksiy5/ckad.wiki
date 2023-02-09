@@ -134,7 +134,7 @@ Install nginx , upgrade values.
 *** 
 
 Create helm chart template. Configure apache image (v `2.4.54`), and service. Add PV and PVC. Attach PVC to `apache` pod. 
-Then upgrade version apache to `2.4.55`.
+Then upgrade version apache to `2.4.55`. After that rollback it.
 
 `h create myweb`
 
