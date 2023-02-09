@@ -140,8 +140,17 @@ Then upgrade version apache to `2.4.55`.
 
 ![obraz](https://user-images.githubusercontent.com/17309300/217710850-b71641ec-dd7a-4fa4-aab5-addadc1865b5.png)
 
-
 [bitnami/apache](https://artifacthub.io/packages/helm/bitnami/apache)
+
+`h install ap myweb/`, `#check version`
+
+`cp myweb myweb2 -r`, `change version from ..54 to ..55`
+
+`h upgrade ap myweb2/`
+
+`h rollback ap 2`
+
+
 
 
 modify : https://github.com/oleksiy5/ckad/blob/main/myweb(3).tar
