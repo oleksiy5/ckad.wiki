@@ -138,6 +138,9 @@ Then upgrade version apache to `2.4.55`.
 
 `h create myweb`
 
+![obraz](https://user-images.githubusercontent.com/17309300/217710850-b71641ec-dd7a-4fa4-aab5-addadc1865b5.png)
+
+
 
 
 modify : https://github.com/oleksiy5/ckad/blob/main/myweb(3).tar
