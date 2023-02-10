@@ -154,8 +154,9 @@ Then upgrade version apache to `2.4.55`. After that rollback it.
 
 ***
 
-Take Chart from exercises above, then use it to upload `nginx` on clusetr. After that add to chart init container `busybox` which change file index.html to rekst `Hi I'm from init. v 1.0`.
-
+Take Chart from exercises above, then use it to upload `nginx` on clusetr. Install and check is SVC response if not, try to fix it and upgrade release.
+After that add to chart init container `busybox` which change file index.html to rekst `Hi I'm from init. v 1.0`.
+ 
 
 
 
