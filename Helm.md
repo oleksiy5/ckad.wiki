@@ -177,6 +177,7 @@ Modyfy Chart from exercises above added config map with pair `k2=v2`. Then:
 
 Do the same exercise but with `secret`.
 
+[myweb6.tar](https://github.com/oleksiy5/ckad/blob/main/myweb6.tar)
 
 
 then create my own chart
