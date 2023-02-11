@@ -158,6 +158,8 @@ Take Chart from exercises above, then use it to upload `nginx` on clusetr. Insta
 After that add to chart init container `busybox` which change file `index.html` to tekst `Im from initCont :), v.2.1`, place this tasks on new variable on `values.yaml`.
 
 [myweb3.tar](https://github.com/oleksiy5/ckad/blob/main/myweb3.tar)
+
+[myweb4.tar](https://github.com/oleksiy5/ckad/blob/main/myweb4.tar)
  
 ***
 
