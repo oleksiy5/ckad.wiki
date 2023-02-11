@@ -161,7 +161,13 @@ After that add to chart init container `busybox` which change file `index.html` 
  
 ***
 
-Modyfy Chart from exercises above added config map with pair `k2=val2`, add this values to `env` variable into pod. 
+Modyfy Chart from exercises above added config map with pair `k2=v2`. Then:
+
+/1/ add this values to `env` variable into pod. 
+
+/2/ mount cm to values 
+
+/3/ update values from `v2` to `v22` in cm and check inside pod if this values changed.
 
 [myweb4.tar](https://github.com/oleksiy5/ckad/blob/main/myweb4.tar)
 
