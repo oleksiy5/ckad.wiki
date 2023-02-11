@@ -165,11 +165,11 @@ Modyfy Chart from exercises above added config map with pair `k2=v2`. Then:
 
 /1/ add this values to `env` variable into pod. 
 
+[myweb4.tar](https://github.com/oleksiy5/ckad/blob/main/myweb4.tar)
+
 /2/ mount cm to values 
 
 /3/ update values from `v2` to `v22` in cm and check inside pod if this values changed.
-
-[myweb4.tar](https://github.com/oleksiy5/ckad/blob/main/myweb4.tar)
 
 then create my own chart
 https://www.youtube.com/watch?v=jUYNS90nq8U
