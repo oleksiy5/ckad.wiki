@@ -158,13 +158,12 @@ Take Chart from exercises above, then use it to upload `nginx` on clusetr. Insta
 After that add to chart init container `busybox` which change file `index.html` to tekst `Im from initCont :), v.2.1`, place this tasks on new variable on `values.yaml`.
 
 [myweb3.tar](https://github.com/oleksiy5/ckad/blob/main/myweb3.tar)
-
-[myweb4.tar](https://github.com/oleksiy5/ckad/blob/main/myweb4.tar)
  
 ***
 
 Modyfy Chart from exercises above added config map with pair `k2=val2`, add this values to `env` variable into pod. 
 
+[myweb4.tar](https://github.com/oleksiy5/ckad/blob/main/myweb4.tar)
 
 then create my own chart
 https://www.youtube.com/watch?v=jUYNS90nq8U
