@@ -159,7 +159,9 @@ After that add to chart init container `busybox` which change file `index.html` 
 
 [myweb3.tar](https://github.com/oleksiy5/ckad/blob/main/myweb3.tar)
  
+***
 
+Modyfy Chart from exercises above added config map with pair `k2=val2`, add this values to `env` variable into pod. 
 
 
 then create my own chart
