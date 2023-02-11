@@ -173,6 +173,12 @@ Modyfy Chart from exercises above added config map with pair `k2=v2`. Then:
 
 [myweb5.tar](https://github.com/oleksiy5/ckad/blob/main/myweb5.tar)
 
+***
+
+Do the same exercise but with `secret`.
+
+
+
 then create my own chart
 https://www.youtube.com/watch?v=jUYNS90nq8U
 
