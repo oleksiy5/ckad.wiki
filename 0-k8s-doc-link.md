@@ -12,3 +12,8 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 
 ***
+
+[storage](https://kubernetes.io/docs/concepts/storage/)
+[pv, pvc](https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/) _template_
+
+
