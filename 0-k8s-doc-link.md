@@ -1,4 +1,5 @@
 ***
+[playground](https://killercoda.com/killer-shell-ckad/scenario/playground)
 
 [certified-kubernetes-application-developer-ckad](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/)
 
