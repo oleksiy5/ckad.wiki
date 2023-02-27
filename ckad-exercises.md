@@ -49,7 +49,7 @@ What works in Terminal: Ctrl+Shift+c and Ctrl+Shift+v
 What works in other apps like Firefox: Ctrl+c and Ctrl+v
 
 
-# Q1 _OK_
+# Q1 _OK 1,2_
 
 Create PV called `log-vol`. It should make use of a `storage class` name `manual`. It should use `RWX `at the access mode and have a size of `1Gi`. The volume should use the hostPath `/opt/volume/nginx`.
 
