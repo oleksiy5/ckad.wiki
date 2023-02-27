@@ -1,6 +1,6 @@
 ***
 
-(certified-kubernetes-application-developer-ckad)[https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/]
+[certified-kubernetes-application-developer-ckad](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/)
 
 ***
 
