@@ -30,6 +30,6 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 # Application Deployment
 
-`strategy`, `RollingUpdate`, `maxSurge`, `maxUnavailable` _you can't find in k8s docs_
+`strategy`, `RollingUpdate`, `maxSurge`, `maxUnavailable` _you can't find template in k8s docs_
 
 
