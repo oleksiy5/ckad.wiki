@@ -26,6 +26,10 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 [configure-pod-configmap](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/) _mount cm_
 
+[cpu-resource](https://kubernetes.io/docs/tasks/configure-pod-container/assign-cpu-resource/)
+
+[assign-memory-resource](https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/)
+
 ***
 
 # Application Deployment
