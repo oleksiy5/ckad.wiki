@@ -104,7 +104,7 @@ Finally, once all pods are updated, undo the update and go back to the previous 
 
 help [deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
-# Q4
+# Q4 _OK 1_
 
 Create a `redis` deployment with the following parameters:
 
@@ -123,7 +123,7 @@ Create a `redis` deployment with the following parameters:
 
 /b/ A configmap volume called `redis-config` at path `/redis-master`.
 
-/c/ The container should expose the port '6379'.
+/c/ The container should expose the port `6379`.
 
 
 
