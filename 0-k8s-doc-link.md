@@ -32,6 +32,8 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 [define-environment-variable-container](https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/)
 
+[security-context](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/) _capability_
+
 ***
 
 # Application Deployment
