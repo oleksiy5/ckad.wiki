@@ -3,6 +3,8 @@
 
 [certified-kubernetes-application-developer-ckad](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/)
 
+[kubectl-commands](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#run)
+
 ***
 
 # Helm
