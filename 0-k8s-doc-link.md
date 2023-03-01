@@ -44,4 +44,6 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 # Services and Networking
 
+[network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
+
 ...
