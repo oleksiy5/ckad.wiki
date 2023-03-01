@@ -140,7 +140,7 @@ _help_
 
 [configure-persistent-volume-storage](https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/)
 
-# q11
+# q11 <<
 
 Create a `redis` deployment using the image `redis:alpine` with `3 replica` and label `app=redis`. Expose it via a `ClusterIP` service called `redis` on port `6379`. Create a new `Ingress Type` NetworkPolicy called `redis-access` with allows only the pods with label `access=redis` to access the deployment. 
 
