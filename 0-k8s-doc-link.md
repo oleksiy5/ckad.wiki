@@ -42,6 +42,9 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 `strategy`, `RollingUpdate`, `maxSurge`, `maxUnavailable` _you can't find template in k8s docs_
 
+[taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
+
+
 # Services and Networking
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
