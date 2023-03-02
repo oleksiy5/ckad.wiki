@@ -19,6 +19,10 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 ***
 
+# Application Design and Build
+
+[job](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
+
 # Application Environment, Configuration and Security
 
 [storage](https://kubernetes.io/docs/concepts/storage/)
