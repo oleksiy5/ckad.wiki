@@ -11,7 +11,7 @@
 
 [helm](https://kubernetes.io/blog/2016/10/helm-charts-making-it-simple-to-package-and-deploy-apps-on-kubernetes/)
 
-# Observability
+# Application Observability and Maintenance
 
 _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe`
 
