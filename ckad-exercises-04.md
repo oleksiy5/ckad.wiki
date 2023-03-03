@@ -5,7 +5,7 @@
 
 [kubectl reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
-_all ok 1_
+_all ok 1, 2_
 
 # q1
 
