@@ -5,6 +5,8 @@
 
 [kubectl reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#-em-deployment-em-)
 
+_all ok 1_
+
 # q1
 
 Create namespace `mars`.
