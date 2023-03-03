@@ -43,6 +43,8 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 [security-context](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/) _capability_
 
+[configure-service-account](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/)
+
 ***
 
 # Application Deployment
