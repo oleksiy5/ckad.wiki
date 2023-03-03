@@ -39,6 +39,8 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 [cpu-resource](https://kubernetes.io/docs/tasks/configure-pod-container/assign-cpu-resource/)
 
+[manage-resources-containers](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)
+
 [assign-memory-resource](https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/)
 
 [define-environment-variable-container](https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/)
