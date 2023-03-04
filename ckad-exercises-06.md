@@ -15,6 +15,8 @@
 
 `k describe pod/name | grep -C 5 -i request`
 
+# all ok 1,2
+
 # q1
 
 Create a namespace called `brain` in your cluster. Run the following pods in this namespace:
