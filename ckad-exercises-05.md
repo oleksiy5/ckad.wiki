@@ -15,7 +15,9 @@
 
 `k describe pod/name | grep -C 5 -i request`
 
-# q1 _OK 1, 2_
+# all ok _OK 1_
+
+# q1 
 
 Create a Pod named `nginx` resources in the existing pod resources namespace. Specify a single container using `nginx:stable` image. Specify a resource request of `300m` cpus and `1Gi` of memory for the Pod's container.
 
