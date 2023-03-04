@@ -15,7 +15,7 @@
 
 `k describe pod/name | grep -C 5 -i request`
 
-# all ok _OK 1_
+# all ok _OK 1, 2_
 
 # q1 
 
