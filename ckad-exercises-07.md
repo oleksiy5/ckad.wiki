@@ -152,7 +152,7 @@ A deployment is falling on the cluster due to an incorrect image being specified
 
 `k -n animal set image deploy/hen nginy=nginx`
 
-# q5 _<<<_
+# q5 _ok 1,2 _
 
 Developers occasionally need to submit pods that run periodically.
 
@@ -165,6 +165,8 @@ Follow the steps below to create a pod that will start at a predetermined time a
 ## a5
 
 [cmd.txt](https://github.com/oleksiy5/ckad/files/10356815/cmd.txt)
+
+`k explain cronjob.spec.jobTemplate.spec.activeDeadlineSeconds`
 
 `k get cj -o wide`
 
