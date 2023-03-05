@@ -31,6 +31,9 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 # Application Environment, Configuration and Security
 
+[secret](https://kubernetes.io/docs/concepts/configuration/secret/)
+[secret env](https://kubernetes.io/docs/tasks/inject-data-application/distribute-credentials-secure/)
+
 [storage](https://kubernetes.io/docs/concepts/storage/)
 
 [pv, pvc](https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/) _template_
