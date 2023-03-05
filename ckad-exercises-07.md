@@ -58,7 +58,7 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 [log.txt](https://github.com/oleksiy5/ckad/files/10349304/log.txt)
 
-# q3 _<< stay on ingress policy !!!!_
+# q3 _OK 1_
 
 _setup env_
 
@@ -126,7 +126,7 @@ _help_
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
 
-# q4
+# q4 _OK 1_
 
 _setup env_
 
@@ -152,7 +152,7 @@ A deployment is falling on the cluster due to an incorrect image being specified
 
 `k -n animal set image deploy/hen nginy=nginx`
 
-# q5
+# q5 _<<<_
 
 Developers occasionally need to submit pods that run periodically.
 
