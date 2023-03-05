@@ -12,7 +12,7 @@
 `k describe pod/name | grep -C 5 -i request`
 
 
-# q1
+# q1 _OK 1_
 A web application requires a specific version of `redis` to be used as a cache.
 
 _Task_
@@ -34,7 +34,7 @@ The namespace has already been created
 `k -n web get po`
 
 
-# q2
+# q2 _OK 1_
 
 _setup env_
 
@@ -58,7 +58,7 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 [log.txt](https://github.com/oleksiy5/ckad/files/10349304/log.txt)
 
-# q3
+# q3 _<< stay on ingress policy !!!!_
 
 _setup env_
 
