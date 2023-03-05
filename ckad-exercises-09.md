@@ -34,7 +34,7 @@ using `COOL_VARIABLE` as the name for the environment variable inside the pod.
 k exec -it nginx-secret -- printenv | grep -i cool
 
 
-# q2
+# q2 _OK 1_
 
 _setup env_
 
