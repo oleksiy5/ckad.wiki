@@ -31,6 +31,9 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 # Application Environment, Configuration and Security
 
+[configure-service-account](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/)
+[service-accounts-admin](https://kubernetes.io/docs/reference/access-authn-authz/service-accounts-admin/)
+
 [secret](https://kubernetes.io/docs/concepts/configuration/secret/)
 [secret env](https://kubernetes.io/docs/tasks/inject-data-application/distribute-credentials-secure/)
 
