@@ -8,7 +8,7 @@
 [kubernetes-api OnePage](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#configmap-v1-core)
 
 
-# q1
+# q1 _ok 1_
 
 You are tasked to create a secret and consume the secret in a pod using environment variables as follow:
 
