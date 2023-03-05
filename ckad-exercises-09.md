@@ -65,7 +65,7 @@ Update the `app-deploy` in the `prod` namespace to run as the restricted service
 > serviceAccountName: sa-prod
 
 
-# q3
+# q3 _OK 1_
 
 _setup_
 
@@ -87,7 +87,7 @@ Please complete the following:
 /3/ Rollback the `app-deploy` to the previous version.
 
 
-## a3
+## a3 
 
 `k edit deploy/app-deploy`
 
