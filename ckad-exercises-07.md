@@ -12,7 +12,7 @@
 `k describe pod/name | grep -C 5 -i request`
 
 
-# q1 _OK 1_
+# q1 _OK 1, 2_
 A web application requires a specific version of `redis` to be used as a cache.
 
 _Task_
@@ -34,7 +34,7 @@ The namespace has already been created
 `k -n web get po`
 
 
-# q2 _OK 1_
+# q2 _OK 1, 2_
 
 _setup env_
 
@@ -58,7 +58,7 @@ Your task is is find crashed pod. Then write `pod name`, `namespace` and `crashe
 
 [log.txt](https://github.com/oleksiy5/ckad/files/10349304/log.txt)
 
-# q3 _OK 1_
+# q3 _OK 1, 2_
 
 _setup env_
 
@@ -126,7 +126,7 @@ _help_
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
 
-# q4 _OK 1_
+# q4 _OK 1, 2_
 
 _setup env_
 
