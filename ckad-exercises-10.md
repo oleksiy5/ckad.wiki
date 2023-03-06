@@ -7,6 +7,7 @@
 
 [kubernetes-api OnePage](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#configmap-v1-core)
 
+# _all Ok 1, 2_
 
 # q1
 
