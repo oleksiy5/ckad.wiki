@@ -8,7 +8,7 @@
 [kubernetes-api OnePage](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/#configmap-v1-core)
 
 
-# q1 _ok 1_
+# q1 _ok 1, 2_
 
 You are tasked to create a secret and consume the secret in a pod using environment variables as follow:
 
@@ -34,7 +34,7 @@ using `COOL_VARIABLE` as the name for the environment variable inside the pod.
 k exec -it nginx-secret -- printenv | grep -i cool
 
 
-# q2 _OK 1_
+# q2 _OK 1, 2_
 
 _setup env_
 
@@ -65,7 +65,7 @@ Update the `app-deploy` in the `prod` namespace to run as the restricted service
 > serviceAccountName: sa-prod
 
 
-# q3 _OK 1_
+# q3 _OK 1, 2_
 
 _setup_
 
