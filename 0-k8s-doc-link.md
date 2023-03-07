@@ -72,4 +72,4 @@ _todo diff requiredDuringSchedulingIgnoredDuringExecution vs preferredDuringSche
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
 
-...
+[ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
