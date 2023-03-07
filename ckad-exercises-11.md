@@ -83,7 +83,7 @@ _help_
 ***
 
 
-# resourcequotas
+# resourcequotas << TODO MORE DEEPLY
 
 `k api-resources | grep -i resource`
 
