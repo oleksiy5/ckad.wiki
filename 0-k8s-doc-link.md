@@ -27,6 +27,8 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 # Application Design and Build
 
+[init-containers](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/)
+
 [job](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
 
 # Application Environment, Configuration and Security
