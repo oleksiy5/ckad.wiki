@@ -72,6 +72,8 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 [affinity-and-anti-affinity](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#affinity-and-anti-affinity)
 _todo diff requiredDuringSchedulingIgnoredDuringExecution vs preferredDuringSchedulingIgnoredDuringExecution_
 
+[hpa](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)
+
 # Services and Networking
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
