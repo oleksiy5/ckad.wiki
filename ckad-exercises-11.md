@@ -14,7 +14,7 @@
 
 ***
 
-# _all ok 1_
+# _all ok 1, 2 <<to do od Canrary Deploy_
 
 ***
 
