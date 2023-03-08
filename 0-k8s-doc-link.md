@@ -31,6 +31,8 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 # Application Environment, Configuration and Security
 
+[custom-resource-definitions](https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/)
+
 [quota-memory-cpu-namespace](https://kubernetes.io/docs/tasks/administer-cluster/manage-resources/quota-memory-cpu-namespace/)
 
 [define-command-argument-container](https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/)
