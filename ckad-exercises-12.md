@@ -14,7 +14,7 @@
 
 ***
 
-# all ok 1
+# all ok 1, 2
 
 
 > josnpath expression
