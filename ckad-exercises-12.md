@@ -14,6 +14,9 @@
 
 ***
 
+# all ok 1
+
+
 > josnpath expression
 
 `k get po -ojsonpath='{range .items[*].spec.containers[*]}{.image} {.name} {"\n"}'`
