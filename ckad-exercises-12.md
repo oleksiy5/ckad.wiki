@@ -14,6 +14,10 @@
 
 ***
 
+> josnpath expression
+
+`k get po -ojsonpath='{range .items[*].spec.containers[*]}{.image} {.name} {"\n"}'`
+
 > List all the pods showing name and namespace with a json path expression
 
 `kubectl get pods -o=jsonpath="{.items[*]['metadata.name', 'metadata.namespace']}"`
