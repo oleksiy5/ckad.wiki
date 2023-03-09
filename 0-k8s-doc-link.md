@@ -53,6 +53,8 @@ _serach key_: `httpGet`, `liveness`, `readiness`, `startupProbe`, `livenessProbe
 
 [pv, pvc](https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/) _template_
 
+[pv task](https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/)
+
 [configure-pod-configmap](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/) _mount cm_
 
 [cpu-resource](https://kubernetes.io/docs/tasks/configure-pod-container/assign-cpu-resource/)
