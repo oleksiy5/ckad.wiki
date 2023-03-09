@@ -15,6 +15,8 @@ TO DO
 
 # General
 
+[kubectl](https://kubernetes.io/docs/reference/kubectl/)
+
 [jsonpath](https://kubernetes.io/docs/reference/kubectl/jsonpath/)
 
 [custom-cols](https://kubernetes.io/docs/reference/kubectl/#custom-columns)
