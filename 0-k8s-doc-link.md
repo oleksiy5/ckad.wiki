@@ -21,6 +21,8 @@ TO DO
 
 [custom-cols](https://kubernetes.io/docs/reference/kubectl/#custom-columns)
 
+[docekr cli](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/)
+
 # Helm
 
 [helm](https://kubernetes.io/blog/2016/10/helm-charts-making-it-simple-to-package-and-deploy-apps-on-kubernetes/)
