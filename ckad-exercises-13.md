@@ -107,8 +107,6 @@
 
 ***
 
- next to do  >>
-
 # Observability
 
 > Get the list of nodes in JSON format and store it in a file.
@@ -134,6 +132,9 @@
 `k get nodes -o jsonpath="{.items[*].status.nodeInfo.osImage}"`
 
 ***
+ next to do  >>
+ next to do  >>
+
 
 # Storage
 
