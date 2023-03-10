@@ -158,8 +158,7 @@
 `k exec -it busybox2 -- cat /etc/foo/passwd`
 
 ***
- next to do  >>
- next to do  >>
+
 # Security
 
 > Create busybox-user pod that runs sleep for 1 hour and has user ID set to 101. Check the UID from within the container.
@@ -173,6 +172,10 @@
 [p.txt](https://github.com/oleksiy5/ckad/files/10401016/p.txt)
 
 ***
+
+ next to do  >>
+ next to do  >>
+
 
 # rbac
 
