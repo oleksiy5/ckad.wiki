@@ -132,9 +132,6 @@
 `k get nodes -o jsonpath="{.items[*].status.nodeInfo.osImage}"`
 
 ***
- next to do  >>
- next to do  >>
-
 
 # Storage
 
@@ -159,7 +156,8 @@
 `k exec -it busybox2 -- cat /etc/foo/passwd`
 
 ***
-
+ next to do  >>
+ next to do  >>
 # Security
 
 > Create busybox-user pod that runs sleep for 1 hour and has user ID set to 101. Check the UID from within the container.
