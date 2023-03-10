@@ -10,7 +10,7 @@
 TO DO 
  - JSON query
  - TOKEN SA
-
+https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 ***
 
 # General
