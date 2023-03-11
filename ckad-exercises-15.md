@@ -12,31 +12,67 @@
 
 > Create an rabbitmq pod in a default namespace and verify the pod running.
 
+`k run rabbitmq --image rabbitmq`
+
 > Output the yaml file of the pod you just created without the cluster-specific information
+
+`k get po rabbitmq -oyaml`
 
 > Create the nginx pod with version 1.17.4 and expose it on port 80
 
+`k run nginx --image=nginx:1.17.4 --expose --port 80`
+
 > Change the Image version to 1.15-alpine for the pod you just created and verify the image version is updated
+
+`k set image po/nginx nginx=nginx:1.15-alpine`
 
 > Change the Image version back to 1.17.1 for the pod you just updated and observe the changes
 
+`k set image po/nginx nginx=nginx:1.17.1`
+
+`watch kubectl get po`
+
 > Check the Image version without the describe command
+
+`k get po nginx -oyaml | grep -i image`
 
 > Create a busybox pod with command sleep 3600
 
+`k run busybox --image=busybox  -- sleep 3600`
+
 > Check the connection of the nginx pod from the busybox pod 
+
+`k get po -owide` # get IP
+
+`k exec -it busybox -- sh`
+
+`wget -qO- 192.168.1.9`
 
 > Create a busybox pod and echo message ‘How are you’ and delete it manually
 
+`k run bb --image busybox -- echo 'Hola Spain!'`
+
+`k delete po/bb --grace-period 0 --force`
+
 > Create a busybox pod and echo message ‘How are you’ and have it deleted immediately
+
+...
 
 > Create an nginx pod and list the pod with different levels of verbosity
 
+`k get po -v 7`
+
 > List the nginx pod with custom columns POD_NAME and POD_STATUS
+
+`k get pod -o custom-columns=NAME:.metadata.name,STATUS:.status.conditions[].status,CONTAINER:.spec.containers[0].name,IMAGE:.spec.containers[0].image`
 
 > List all the pods sorted by name
 
+`k get po --sort-by={.metadata.name}`
+
 > List all the pods sorted by created timestamp
+
+`k get po --sort-by={.metadata.creationTimestamp}`
 
 # State Persistence (8%) 
 
