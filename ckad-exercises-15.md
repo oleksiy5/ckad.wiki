@@ -99,14 +99,6 @@
 
 `k exec -it redis -- sh`
 
-
-
-
-
-
-
-https://dev.to/vijaydaswani/ckad-exam-practice-exercise-state-persistence-ic8 
-
 *** 
 
 # Multi-Container Pods (10%) 
