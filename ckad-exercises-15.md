@@ -354,9 +354,10 @@ or
 
 
 
-https://dev.to/vijaydaswani/ckad-exam-practice-exercise-4fh2
-<< NEXT cnoiniu net tatsk
-
+>>>
+>>>
+todo to do
+(>>)
 ***
 
 # Observability (18%) 
