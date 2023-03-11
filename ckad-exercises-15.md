@@ -8,6 +8,8 @@
 
 > List all the pods showing name and namespace with a json path expression.
 
+`k get po -A -ojsonpath='{range .items[*]}{.metadata.name}{"\t"}{.metadata.namespace}{"\n"}{end}'`
+
 > Create an rabbitmq pod in a default namespace and verify the pod running.
 
 > Output the yaml file of the pod you just created without the cluster-specific information
