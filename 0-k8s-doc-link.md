@@ -23,6 +23,8 @@ https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 
 [docekr cli](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/)
 
+[kubernetes-api](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/)
+
 # Helm
 
 [helm](https://kubernetes.io/blog/2016/10/helm-charts-making-it-simple-to-package-and-deploy-apps-on-kubernetes/)
