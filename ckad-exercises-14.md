@@ -5,6 +5,8 @@
 
 ***
 
+# all OK 1
+
 # [Sidecars]
 
 [p.txt](https://github.com/oleksiy5/ckad/files/10416512/p.txt)
