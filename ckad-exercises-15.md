@@ -146,8 +146,7 @@
 `k exec -it busybox -c nginx -- sh`
 
 ***
->>>
->>> todo
+
 # Pod Design (20%) 
 
 > Get the pods with label information
