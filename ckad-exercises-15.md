@@ -351,16 +351,9 @@ or
 
 `k create cronjob busybox --schedule="*/1 * * * *"  --image=busybox -- sh -c "date; echo Hello I am from K8s cluster"`
 
-
-
->>>
->>>
-todo to do
-(>>)
 ***
 
 # Observability (18%) 
-
 
 > Create an nginx pod with containerPort 80 and it should only receive traffic only it checks the endpoint / on port 80 and verify and delete the pod
 
@@ -401,6 +394,10 @@ List all the events sorted by timestamp and put them into file.log and verify
 
 `k get events --sort-by=".metadata.creationTimestamp" > file.log`
 
+Filter events
+
+`k get events --field-selector type=Warning`
+
 Create a pod with an image alpine which executes this command ”while true; do echo ‘Hi I am from alpine’; sleep 5; done” and verify and follow the logs of the pod
 
 `k run alpine --image=alpine -- /bin/sh -c "while true; do echo 'Hi am from alpine'; sleep 5; done"`
@@ -416,6 +413,8 @@ Get the memory and CPU usage of all the pods and find out top 3 pods which have 
 `k top  pod --all-namespaces --sort-by=cpu | head -4 > cpu-usage.txt`
 
 ***
+
+to do todo >>
 
 # Services and Networking (13%)
 
