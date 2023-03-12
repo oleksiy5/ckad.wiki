@@ -414,8 +414,6 @@ Get the memory and CPU usage of all the pods and find out top 3 pods which have 
 
 ***
 
-to do todo >>
-
 # Services and Networking (13%)
 
 > Create an nginx pod with a yaml file with label my-nginx and expose the port 80
@@ -447,6 +445,8 @@ to do todo >>
 `k run bb6 -it --rm --image=busybox -- sh`
 
 `wget -qO- <svc ip>:80`
+
+to do todo >>
 
 > Create a NetworkPolicy which denies all ingress traffic
 
