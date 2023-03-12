@@ -4,6 +4,8 @@
 
 ***
 
+# all ok 1, enought
+
 # Core Concepts (13%) 
 
 > List all the pods showing name and namespace with a json path expression.
