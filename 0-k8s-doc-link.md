@@ -85,7 +85,7 @@ https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 [statefulset](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)
 [daemonset](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/)
 
-##tolerations
+## tolerations
 [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
 [affinity-and-anti-affinity](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#affinity-and-anti-affinity)
 
