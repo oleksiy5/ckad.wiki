@@ -81,7 +81,7 @@ https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 
 # Application Deployment
 
-`strategy`, `RollingUpdate`, `maxSurge`, `maxUnavailable` _you can't find template in k8s docs_
+[daemonset](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/)
 
 [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
 
