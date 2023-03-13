@@ -97,3 +97,7 @@ _todo diff requiredDuringSchedulingIgnoredDuringExecution vs preferredDuringSche
 [network-policies](https://kubernetes.io/docs/tasks/administer-cluster/declare-network-policy/)
 
 [ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+
+[service](https://kubernetes.io/docs/concepts/services-networking/service/)
+
+
