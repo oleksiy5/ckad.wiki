@@ -27,6 +27,8 @@ https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 
 [env-expose-pod](https://kubernetes.io/docs/tasks/inject-data-application/environment-variable-expose-pod-information/)
 
+[emptyDir](https://kubernetes.io/docs/concepts/storage/volumes/)
+
 [docekr cli](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/)
 https://docs.docker.com/get-started/02_our_app/ 
 [kubernetes-api](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/)
