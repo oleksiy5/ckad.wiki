@@ -13,7 +13,7 @@ TO DO
 https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 ***
 
-# General
+[cheatsheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 
 [kubectl](https://kubernetes.io/docs/reference/kubectl/)
 
@@ -25,23 +25,13 @@ https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 https://docs.docker.com/get-started/02_our_app/ 
 [kubernetes-api](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/)
 
-# Helm
-
 [helm](https://kubernetes.io/blog/2016/10/helm-charts-making-it-simple-to-package-and-deploy-apps-on-kubernetes/)
 
-# Application Observability and Maintenance
-
 [liveness, readiness](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
-
-***
-
-# Application Design and Build
 
 [init-containers](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/)
 
 [job](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
-
-# Application Environment, Configuration and Security
 
 [rbac](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)
 
@@ -77,22 +67,13 @@ https://docs.docker.com/get-started/02_our_app/
 
 [configure-service-account](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/)
 
-***
-
-# Application Deployment
-
-## workloads
 [statefulset](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)
 [daemonset](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/)
 
-## tolerations
 [taint-and-toleration](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/)
 [affinity-and-anti-affinity](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#affinity-and-anti-affinity)
 
-
 [hpa](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)
-
-# Services and Networking
 
 [network-policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
 
