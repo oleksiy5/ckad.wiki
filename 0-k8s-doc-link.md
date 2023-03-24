@@ -25,6 +25,8 @@ https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 
 [custom-cols](https://kubernetes.io/docs/reference/kubectl/#custom-columns)
 
+[env-expose-pod](https://kubernetes.io/docs/tasks/inject-data-application/environment-variable-expose-pod-information/)
+
 [docekr cli](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/)
 https://docs.docker.com/get-started/02_our_app/ 
 [kubernetes-api](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.26/)
