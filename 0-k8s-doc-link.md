@@ -15,6 +15,8 @@ https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 
 [reference](https://kubernetes.io/docs/reference/)
 
+[kubectl-commands](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#run)
+
 [cheatsheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 
 [kubectl](https://kubernetes.io/docs/reference/kubectl/)
