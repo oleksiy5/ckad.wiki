@@ -13,6 +13,8 @@ TO DO
 https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 ***
 
+[reference](https://kubernetes.io/docs/reference/)
+
 [cheatsheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 
 [kubectl](https://kubernetes.io/docs/reference/kubectl/)
