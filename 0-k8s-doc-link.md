@@ -47,8 +47,6 @@ https://docs.docker.com/get-started/02_our_app/
 
 [custom-resource-definitions](https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/)
 
-[quota-memory-cpu-namespace](https://kubernetes.io/docs/tasks/administer-cluster/manage-resources/quota-memory-cpu-namespace/)
-
 [define-command-argument-container](https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/)
 
 [configure-service-account](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/)
@@ -66,6 +64,8 @@ https://docs.docker.com/get-started/02_our_app/
 [pv task](https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/)
 
 [cpu-resource](https://kubernetes.io/docs/tasks/configure-pod-container/assign-cpu-resource/)
+[resource quota 1](https://kubernetes.io/docs/tasks/administer-cluster/manage-resources/quota-memory-cpu-namespace/)
+[resource quota 2](https://kubernetes.io/docs/concepts/policy/resource-quotas/)
 
 [manage-resources-containers](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)
 
