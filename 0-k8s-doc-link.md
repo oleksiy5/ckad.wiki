@@ -21,8 +21,8 @@ https://docs.tigera.io/calico/3.25/about/about-kubernetes-services
 
 [kubectl](https://kubernetes.io/docs/reference/kubectl/)
 
-[cj] (https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs/)
-[cj] (https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/)
+[cj](https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs/)
+[cj](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/)
 
 [jsonpath](https://kubernetes.io/docs/reference/kubectl/jsonpath/)
 
